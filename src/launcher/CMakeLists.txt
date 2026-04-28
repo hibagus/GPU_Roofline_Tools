@@ -8,5 +8,7 @@ add_sources(PROJECT_AMD_SRC
 
 add_sources(PROJECT_INTEL_SRC
             oneapi/kernel_launch_vector.cpp
+            oneapi/kernel_launch_xmx.cpp
             oneapi/kernel_device_init.cpp
+            oneapi/onemkl_launch.cpp
 )
