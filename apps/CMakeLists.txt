@@ -9,7 +9,7 @@ if("${GPU_RUNTIME}" STREQUAL "SYCL")
                             PROPERTIES
                             CXX_STANDARD 17)
     target_link_libraries(${INTEL_B70_BENCH_EXECUTABLE_NAME}
-                          PRIVATE ${PROJECT_INTEL_BENCH} external_argparse)
+                          PRIVATE ${PROJECT_INTEL_BENCH} external_argparse ${ONEMKL_LIBRARIES})
 else()
     # AMD MI300X GPU Benchmark
     set(AMD_MI300X_BENCH_EXECUTABLE_NAME "amd_mi300x_bench")

@@ -45,3 +45,10 @@ endif()
 
 # Propagate -fsycl to the linker as well (required for SYCL device linking)
 set(CMAKE_EXE_LINKER_FLAGS "${CMAKE_EXE_LINKER_FLAGS} ${SYCL_COMPILE_FLAGS}")
+
+# oneMKL — required for M_BLAS (GEMM) benchmarking.
+# The MKL CMake config ships with the Intel oneAPI Base Toolkit and sets up
+# the MKL::MKL imported target automatically.
+find_package(MKL CONFIG REQUIRED)
+message(STATUS "oneMKL found: ${MKL_VERSION}")
+set(ONEMKL_LIBRARIES MKL::MKL)
