@@ -10,7 +10,7 @@ int main(int argc, char *argv[])
 {
     std::cout << "[INFO] GPU Roofline Tools \n";
     std::cout << "[INFO] Version 1.0.0 (C)2024 Bagus Hanindhito \n";
-    std::cout << "[INFO] Built for Intel ARC Pro B70 (Xe2-HPG) GPUs\n";
+    std::cout << "[INFO] Built for Intel ARC Pro B70 (Xe2-HPG, 256 XVEs, 22.94 TFLOPS FP32)\n";
 
     initSYCLDevice();
 

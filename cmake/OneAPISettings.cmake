@@ -1,5 +1,11 @@
 # OneAPI / DPC++ build settings for Intel ARC Pro B70 (Xe2-HPG, Battlemage)
 #
+# ARC Pro B70 hardware:
+#   32 Xe-cores, 256 Xe Vector Engines (XVEs), 256 XMX engines
+#   Peak clock: 2800 MHz (boost) / 2280 MHz (base)
+#   FP32 peak: 22.94 TFLOPS  |  Int8 peak: 367 TOPS
+#   TBP: 230 W  |  PCIe 5.0 x16  |  Device ID: 0xE223
+#
 # Prerequisites:
 #   - Intel oneAPI Base Toolkit installed (icpx DPC++ compiler)
 #   - Intel GPU driver with level-zero or OpenCL runtime
@@ -16,12 +22,15 @@ if(NOT "${CMAKE_CXX_COMPILER_ID}" MATCHES "IntelLLVM|Clang")
         "Set CMAKE_CXX_COMPILER=icpx.")
 endif()
 
-# Target architecture label used in the executable target name
-set(GPU_ARCHITECTURE_SUPPORT_SYCL "bmg")  # Battlemage (ARC B-series)
+# ARC Pro B70 architecture: Battlemage G10 (BMG), Device ID 0xE223
+set(GPU_ARCHITECTURE_SUPPORT_SYCL "bmg")
 
 # Base SYCL flag — JIT compilation via SPIR-V, portable across Intel GPUs.
-# Switch the commented lines below for AOT compilation targeting B70 only:
-#   set(SYCL_COMPILE_FLAGS "-fsycl -fsycl-targets=spir64_gen -Xs \"-device ${GPU_ARCHITECTURE_SUPPORT_SYCL}\"")
+# For AOT compilation targeting ARC Pro B70 specifically, use one of:
+#   By architecture codename: -fsycl-targets=spir64_gen -Xs "-device ${GPU_ARCHITECTURE_SUPPORT_SYCL}"
+#   By PCI device ID:         -fsycl-targets=spir64_gen -Xs "-device 0xE223"
+#
+#   set(SYCL_COMPILE_FLAGS "-fsycl -fsycl-targets=spir64_gen -Xs \"-device 0xE223\"")
 set(SYCL_COMPILE_FLAGS "-fsycl")
 
 if("${CMAKE_BUILD_TYPE}" STREQUAL "Debug")

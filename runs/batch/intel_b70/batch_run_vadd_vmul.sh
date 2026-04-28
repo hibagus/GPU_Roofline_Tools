@@ -7,7 +7,7 @@ mkdir -p ../../outputs/intel_b70
 BIN=../../../bin/intel_b70_bench
 DEVICE=0
 MIN_WG=1
-MAX_WG=320   # 20 Xe2 cores × 16 XVEs
+MAX_WG=256   # 32 Xe-cores x 8 XVEs = 256 XVEs
 STEP_WG=1
 SG=16        # Xe2-HPG SIMD16 sub-group size
 

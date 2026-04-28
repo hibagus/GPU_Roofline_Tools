@@ -17,7 +17,7 @@ for OP in V_ADD1 V_ADD2 V_MUL1 V_MUL2 V_FMA1 V_FMA2 V_FMA3; do
       --max-subgroup 16 \
       --step-subgroup 1 \
       --min-workgroup 1 \
-      --max-workgroup 320 \
+      --max-workgroup 256 \
       --step-workgroup 1 \
       2>&1 | tee ../../outputs/intel_b70/${OP}_fp32_16sg_gpuWide.out
 done

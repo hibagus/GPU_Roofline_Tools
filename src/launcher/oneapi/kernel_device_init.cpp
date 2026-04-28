@@ -6,7 +6,10 @@
 #include <GPU_Roofline_Tools/utils/oneapi/syclcheck.sycl.h>
 #include <GPU_Roofline_Tools/utils/oneapi/syclinfo.sycl.h>
 
-// Intel ARC Pro B70 (Xe2-HPG): SIMD16 XVE, recommended sub-group size is 16.
+// Intel ARC Pro B70 (Xe2-HPG, Device ID 0xE223):
+//   32 Xe-cores, 256 Xe Vector Engines (XVEs), 256 XMX engines
+//   Each XVE executes SIMD16 → sub-group size 16
+//   Peak clock: 2800 MHz (boost) / 2280 MHz (base)
 #define INTEL_B70_SG_SIZE 16
 
 static std::vector<sycl::device> g_intel_gpus;
@@ -77,8 +80,8 @@ uint32_t getMaxWorkgroupSize()
     return (uint32_t)g_device->get_info<sycl::info::device::max_work_group_size>();
 }
 
-// Returns the preferred sub-group size for Intel ARC Pro B70.
-// Xe2-HPG XVE units execute SIMD16, making 16 the correct sub-group width.
+// Returns the sub-group size for Intel ARC Pro B70.
+// Xe2-HPG XVE executes SIMD16; 256 XVEs across 32 Xe-cores (8 Render Slices).
 uint32_t getSubGroupSize()
 {
     return INTEL_B70_SG_SIZE;
