@@ -4,21 +4,23 @@ cmake_minimum_required(VERSION 3.21 FATAL_ERROR)
 set(PROJECT_NAME "GPU_Roofline_Tools")
 project(${PROJECT_NAME} LANGUAGES CXX)
 
-# Choose between CUDA or HIP
-set(GPU_RUNTIME "HIP" CACHE STRING "Switches between HIP and CUDA")
-set(GPU_RUNTIMES "HIP" "CUDA")
+# Choose between CUDA, HIP, or SYCL (Intel oneAPI)
+set(GPU_RUNTIME "HIP" CACHE STRING "Switches between HIP, CUDA, and SYCL")
+set(GPU_RUNTIMES "HIP" "CUDA" "SYCL")
 set_property(CACHE GPU_RUNTIME PROPERTY STRINGS ${GPU_RUNTIMES})
 
 if(NOT "${GPU_RUNTIME}" IN_LIST GPU_RUNTIMES)
-    set(ERROR_MESSAGE "GPU_RUNTIME is set to \"${GPU_RUNTIME}\".\nGPU_RUNTIME must be either HIP or CUDA.")
+    set(ERROR_MESSAGE "GPU_RUNTIME is set to \"${GPU_RUNTIME}\".\nGPU_RUNTIME must be HIP, CUDA, or SYCL.")
     message(FATAL_ERROR ${ERROR_MESSAGE})
 endif()
 
-# Add HIP or CUDA language based on GPU_Runtime; Set standard to C++17
-enable_language(${GPU_RUNTIME})
-set(CMAKE_${GPU_RUNTIME}_STANDARD 17)
-set(CMAKE_${GPU_RUNTIME}_EXTENSIONS OFF)
-set(CMAKE_${GPU_RUNTIME}_STANDARD_REQUIRED ON)
+# SYCL uses plain C++ compiled with icpx -fsycl; no separate CMake language needed.
+if(NOT "${GPU_RUNTIME}" STREQUAL "SYCL")
+    enable_language(${GPU_RUNTIME})
+    set(CMAKE_${GPU_RUNTIME}_STANDARD 17)
+    set(CMAKE_${GPU_RUNTIME}_EXTENSIONS OFF)
+    set(CMAKE_${GPU_RUNTIME}_STANDARD_REQUIRED ON)
+endif()
 
 
 # prevent in source builds
@@ -28,7 +30,7 @@ endif()
 
 if("${GPU_RUNTIME}" STREQUAL "CUDA")
     find_package(CUDA REQUIRED)
-elseif ("${GPU_RUNTIME}" STREQUAL "HIP")
+elseif("${GPU_RUNTIME}" STREQUAL "HIP")
     find_package(ROCM CONFIG REQUIRED)
     if (${ROCM_FOUND})
         if(NOT DEFINED ROCM_ROOT)
@@ -36,6 +38,12 @@ elseif ("${GPU_RUNTIME}" STREQUAL "HIP")
         endif()
         list(APPEND CMAKE_PREFIX_PATH "${ROCM_ROOT}")
     endif()
+elseif("${GPU_RUNTIME}" STREQUAL "SYCL")
+    # oneAPI / DPC++ — no find_package needed; compiler flags handle everything.
+    # Require C++17 for SYCL standard compliance.
+    set(CMAKE_CXX_STANDARD 17)
+    set(CMAKE_CXX_EXTENSIONS OFF)
+    set(CMAKE_CXX_STANDARD_REQUIRED ON)
 endif()
 
 # GPU Runtime Selector
@@ -71,8 +79,10 @@ endif()
 # Runtime Settings
 if("${GPU_RUNTIME}" STREQUAL "CUDA")
     include(cmake/CudaSettings.cmake)
-elseif ("${GPU_RUNTIME}" STREQUAL "HIP")
+elseif("${GPU_RUNTIME}" STREQUAL "HIP")
     include(cmake/RocmSettings.cmake)
+elseif("${GPU_RUNTIME}" STREQUAL "SYCL")
+    include(cmake/OneAPISettings.cmake)
 endif()
 
 # interface library for external library
@@ -87,7 +97,8 @@ include_directories(${CMAKE_SOURCE_DIR}/include)
 #endif()
 
 # add project library
-set(PROJECT_AMD_BENCH "amdbenchlib" )
+set(PROJECT_AMD_BENCH   "amdbenchlib")
+set(PROJECT_INTEL_BENCH "intelb70benchlib")
 
 # Add Source Code and Apps
 add_subdirectory(src)

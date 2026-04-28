@@ -20,18 +20,28 @@ add_subdirectory(launcher)
 
 
 # Set library
-## PROJECT_AMD_BENCH
-add_library(${PROJECT_AMD_BENCH} STATIC ${PROJECT_AMD_SRC})
-set_target_properties(${PROJECT_AMD_BENCH}
-                        PROPERTIES
-                          CXX_STANDARD 17
-                          CXX_STANDARD_REQUIRED ON
-                          CXX_EXTENSIONS OFF
-                          HIP_STANDARD 17
-                          HIP_STANDARD_REQUIRED ON
-                          HIP_EXTENSIONS OFF
-                          HIP_SEPARABLE_COMPILATION ON
-                          HIP_ARCHITECTURES ${GPU_ARCHITECTURE_SUPPORT})
+if("${GPU_RUNTIME}" STREQUAL "SYCL")
+    ## PROJECT_INTEL_BENCH
+    add_library(${PROJECT_INTEL_BENCH} STATIC ${PROJECT_INTEL_SRC})
+    set_target_properties(${PROJECT_INTEL_BENCH}
+                            PROPERTIES
+                              CXX_STANDARD 17
+                              CXX_STANDARD_REQUIRED ON
+                              CXX_EXTENSIONS OFF)
+else()
+    ## PROJECT_AMD_BENCH
+    add_library(${PROJECT_AMD_BENCH} STATIC ${PROJECT_AMD_SRC})
+    set_target_properties(${PROJECT_AMD_BENCH}
+                            PROPERTIES
+                              CXX_STANDARD 17
+                              CXX_STANDARD_REQUIRED ON
+                              CXX_EXTENSIONS OFF
+                              HIP_STANDARD 17
+                              HIP_STANDARD_REQUIRED ON
+                              HIP_EXTENSIONS OFF
+                              HIP_SEPARABLE_COMPILATION ON
+                              HIP_ARCHITECTURES ${GPU_ARCHITECTURE_SUPPORT})
+endif()
 #target_link_libraries(${PROJECT_AMD_BENCH}
 #                      PRIVATE hip::device)
 #target_compile_definitions(${PROJECT_AMD_BENCH} PRIVATE __HIP_PLATFORM_AMD__)
