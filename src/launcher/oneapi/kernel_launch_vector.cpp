@@ -14,7 +14,7 @@
 #include <GPU_Roofline_Tools/utils/common/global.h>
 
 // Xe2-HPG (ARC Pro B70): SIMD16 XVEs → sub-group size 16.
-// This must be a literal for [[intel::reqd_sub_group_size]].
+// This must be a literal for [[sycl::reqd_sub_group_size]].
 #define INTEL_B70_SG_SIZE 16
 
 template<typename TCompute>
@@ -53,25 +53,25 @@ static metrics kernel_launch_vector_sycl(uint32_t n_subgroup, uint32_t n_workgro
     const TCompute constant1 = static_cast<TCompute>(0.0f);
     const TCompute constant2 = static_cast<TCompute>(0.0f);
 
-    sycl::nd_range<1> exec_range(sycl::range<1>(problem_size),
-                                 sycl::range<1>(wg_size));
+    sycl::nd_range<1> exec_range{sycl::range<1>(problem_size),
+                                 sycl::range<1>(wg_size)};
 
     // Dispatch kernel based on operation type.
-    // [[intel::reqd_sub_group_size(16)]] forces Xe2 SIMD16 execution.
+    // [[sycl::reqd_sub_group_size(16)]] forces Xe2 SIMD16 execution.
     sycl::event ev;
 
     if (op == V_ADD1) {
         ev = q.submit([&](sycl::handler& h) {
             TCompute B = constant1;
             h.parallel_for(exec_range,
-                [=](sycl::nd_item<1> item) [[intel::reqd_sub_group_size(INTEL_B70_SG_SIZE)]] {
+                [=](sycl::nd_item<1> item) [[sycl::reqd_sub_group_size(INTEL_B70_SG_SIZE)]] {
                     sycl_add_v1(item, dev_buf_A, B, dev_n_clockCount, n_subgroup);
                 });
         });
     } else if (op == V_ADD2) {
         ev = q.submit([&](sycl::handler& h) {
             h.parallel_for(exec_range,
-                [=](sycl::nd_item<1> item) [[intel::reqd_sub_group_size(INTEL_B70_SG_SIZE)]] {
+                [=](sycl::nd_item<1> item) [[sycl::reqd_sub_group_size(INTEL_B70_SG_SIZE)]] {
                     sycl_add_v2(item, dev_buf_A, dev_buf_B, dev_n_clockCount, n_subgroup);
                 });
         });
@@ -79,14 +79,14 @@ static metrics kernel_launch_vector_sycl(uint32_t n_subgroup, uint32_t n_workgro
         ev = q.submit([&](sycl::handler& h) {
             TCompute B = constant1;
             h.parallel_for(exec_range,
-                [=](sycl::nd_item<1> item) [[intel::reqd_sub_group_size(INTEL_B70_SG_SIZE)]] {
+                [=](sycl::nd_item<1> item) [[sycl::reqd_sub_group_size(INTEL_B70_SG_SIZE)]] {
                     sycl_mul_v1(item, dev_buf_A, B, dev_n_clockCount, n_subgroup);
                 });
         });
     } else if (op == V_MUL2) {
         ev = q.submit([&](sycl::handler& h) {
             h.parallel_for(exec_range,
-                [=](sycl::nd_item<1> item) [[intel::reqd_sub_group_size(INTEL_B70_SG_SIZE)]] {
+                [=](sycl::nd_item<1> item) [[sycl::reqd_sub_group_size(INTEL_B70_SG_SIZE)]] {
                     sycl_mul_v2(item, dev_buf_A, dev_buf_B, dev_n_clockCount, n_subgroup);
                 });
         });
@@ -95,7 +95,7 @@ static metrics kernel_launch_vector_sycl(uint32_t n_subgroup, uint32_t n_workgro
             TCompute B = constant1;
             TCompute C = constant2;
             h.parallel_for(exec_range,
-                [=](sycl::nd_item<1> item) [[intel::reqd_sub_group_size(INTEL_B70_SG_SIZE)]] {
+                [=](sycl::nd_item<1> item) [[sycl::reqd_sub_group_size(INTEL_B70_SG_SIZE)]] {
                     sycl_fma_v1(item, dev_buf_A, B, C, dev_n_clockCount, n_subgroup);
                 });
         });
@@ -103,14 +103,14 @@ static metrics kernel_launch_vector_sycl(uint32_t n_subgroup, uint32_t n_workgro
         ev = q.submit([&](sycl::handler& h) {
             TCompute B = constant1;
             h.parallel_for(exec_range,
-                [=](sycl::nd_item<1> item) [[intel::reqd_sub_group_size(INTEL_B70_SG_SIZE)]] {
+                [=](sycl::nd_item<1> item) [[sycl::reqd_sub_group_size(INTEL_B70_SG_SIZE)]] {
                     sycl_fma_v2(item, dev_buf_A, B, dev_buf_C, dev_n_clockCount, n_subgroup);
                 });
         });
     } else if (op == V_FMA3) {
         ev = q.submit([&](sycl::handler& h) {
             h.parallel_for(exec_range,
-                [=](sycl::nd_item<1> item) [[intel::reqd_sub_group_size(INTEL_B70_SG_SIZE)]] {
+                [=](sycl::nd_item<1> item) [[sycl::reqd_sub_group_size(INTEL_B70_SG_SIZE)]] {
                     sycl_fma_v3(item, dev_buf_A, dev_buf_B, dev_buf_C,
                                 dev_n_clockCount, n_subgroup);
                 });

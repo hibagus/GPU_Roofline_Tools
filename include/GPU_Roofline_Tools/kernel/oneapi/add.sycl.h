@@ -1,6 +1,9 @@
 #pragma once
 #include <sycl/sycl.hpp>
+#include <sycl/ext/oneapi/experimental/clock.hpp>
 #include <GPU_Roofline_Tools/utils/common/global.h>
+
+namespace sycl_clock = sycl::ext::oneapi::experimental;
 
 // V_ADD1: a = a + B  (scalar B, 1 buffer load)
 template<typename TCompute>
@@ -17,11 +20,11 @@ inline void sycl_add_v1(sycl::nd_item<1> item,
 
     TCompute a = buf_A[gid];
 
-    uint64_t start_time = sycl::ext::intel::experimental::device_clock();
+    uint64_t start_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
     #pragma unroll
     for (int iter = 0; iter < NUM_LOOPS; iter++)
         a = a + B;
-    uint64_t end_time = sycl::ext::intel::experimental::device_clock();
+    uint64_t end_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
 
     buf_A[gid] = a;
     if (lane_id == 0)
@@ -44,11 +47,11 @@ inline void sycl_add_v2(sycl::nd_item<1> item,
     TCompute a = buf_A[gid];
     TCompute b = buf_B[gid];
 
-    uint64_t start_time = sycl::ext::intel::experimental::device_clock();
+    uint64_t start_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
     #pragma unroll
     for (int iter = 0; iter < NUM_LOOPS; iter++)
         a = a + b;
-    uint64_t end_time = sycl::ext::intel::experimental::device_clock();
+    uint64_t end_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
 
     buf_A[gid] = a;
     if (lane_id == 0)
@@ -72,13 +75,13 @@ inline void sycl_add_v3(sycl::nd_item<1> item,
     TCompute b = buf_B[gid];
     TCompute c = buf_C[gid];
 
-    uint64_t start_time = sycl::ext::intel::experimental::device_clock();
+    uint64_t start_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
     #pragma unroll
     for (int iter = 0; iter < NUM_LOOPS; iter++) {
         a = a + b;
         c = c + b;
     }
-    uint64_t end_time = sycl::ext::intel::experimental::device_clock();
+    uint64_t end_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
 
     buf_A[gid] = a;
     buf_C[gid] = c;
