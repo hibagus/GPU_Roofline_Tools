@@ -34,10 +34,8 @@ static metrics kernel_launch_vector_sycl(uint32_t n_subgroup, uint32_t n_workgro
     TCompute* dev_buf_C = nullptr;
     uint64_t* dev_n_clockCount = nullptr;
 
-    // Host memory for clock data
-    uint64_t* n_clockCount = (uint64_t*)malloc(n_sg_total * sizeof(uint64_t));
-
-    syclErrchk(dev_n_clockCount = sycl::malloc_device<uint64_t>(n_sg_total, q));
+    // uint64_t* n_clockCount = (uint64_t*)malloc(n_sg_total * sizeof(uint64_t));
+    // syclErrchk(dev_n_clockCount = sycl::malloc_device<uint64_t>(n_sg_total, q));
 
     if (op == V_MUL1 || op == V_FMA1 || op == V_ADD1) {
         syclErrchk(dev_buf_A = sycl::malloc_device<TCompute>(problem_size, q));
@@ -124,36 +122,32 @@ static metrics kernel_launch_vector_sycl(uint32_t n_subgroup, uint32_t n_workgro
     uint64_t t_end   = ev.get_profiling_info<sycl::info::event_profiling::command_end>();
     double gpu_elapsed_time_ms = (double)(t_end - t_start) * 1.0e-6;
 
-    // Copy per-sub-group clock counts to host
-    syclErrchk(q.memcpy(n_clockCount, dev_n_clockCount,
-                        n_sg_total * sizeof(uint64_t)).wait());
-
-    // Compute clock statistics (avg, min, max, stdev)
-    double   average_clock = 0.0;
-    uint64_t max_clock     = n_clockCount[0];
-    uint64_t min_clock     = n_clockCount[0];
-    uint64_t sum_clock     = 0;
-
-    for (uint32_t i = 0; i < n_sg_total; i++) {
-        sum_clock += n_clockCount[i];
-        if (n_clockCount[i] < min_clock) min_clock = n_clockCount[i];
-        if (n_clockCount[i] > max_clock) max_clock = n_clockCount[i];
-    }
-    average_clock = (double)sum_clock / n_sg_total;
-
-    double square_sum_clock = 0.0;
-    for (uint32_t i = 0; i < n_sg_total; i++) {
-        double diff = (double)n_clockCount[i] - average_clock;
-        square_sum_clock += diff * diff;
-    }
-    double stdev_clock = sqrt(square_sum_clock / n_sg_total);
+    // Copy per-sub-group clock counts to host (disabled: device lacks ext_oneapi_clock_device)
+    // syclErrchk(q.memcpy(n_clockCount, dev_n_clockCount,
+    //                     n_sg_total * sizeof(uint64_t)).wait());
+    // double   average_clock = 0.0;
+    // uint64_t max_clock     = n_clockCount[0];
+    // uint64_t min_clock     = n_clockCount[0];
+    // uint64_t sum_clock     = 0;
+    // for (uint32_t i = 0; i < n_sg_total; i++) {
+    //     sum_clock += n_clockCount[i];
+    //     if (n_clockCount[i] < min_clock) min_clock = n_clockCount[i];
+    //     if (n_clockCount[i] > max_clock) max_clock = n_clockCount[i];
+    // }
+    // average_clock = (double)sum_clock / n_sg_total;
+    // double square_sum_clock = 0.0;
+    // for (uint32_t i = 0; i < n_sg_total; i++) {
+    //     double diff = (double)n_clockCount[i] - average_clock;
+    //     square_sum_clock += diff * diff;
+    // }
+    // double stdev_clock = sqrt(square_sum_clock / n_sg_total);
 
     // Free device memory
-    syclErrchk(sycl::free(dev_n_clockCount, q));
+    // syclErrchk(sycl::free(dev_n_clockCount, q));
     syclErrchk(sycl::free(dev_buf_A, q));
     if (dev_buf_B) { syclErrchk(sycl::free(dev_buf_B, q)); }
     if (dev_buf_C) { syclErrchk(sycl::free(dev_buf_C, q)); }
-    free(n_clockCount);
+    // free(n_clockCount);
 
     // Fill metrics (n_wf / wf_size reused for sub-group count / sub-group size)
     metrics run_metrics;
@@ -165,10 +159,10 @@ static metrics kernel_launch_vector_sycl(uint32_t n_subgroup, uint32_t n_workgro
     run_metrics.wg_size  = wg_size;
     run_metrics.time_ms  = gpu_elapsed_time_ms;
 
-    run_metrics.avg_clock   = average_clock;
-    run_metrics.max_clock   = max_clock;
-    run_metrics.min_clock   = min_clock;
-    run_metrics.stdev_clock = stdev_clock;
+    run_metrics.avg_clock   = 0;
+    run_metrics.max_clock   = 0;
+    run_metrics.min_clock   = 0;
+    run_metrics.stdev_clock = 0;
 
     if      (op == V_ADD1) { run_metrics.n_flops=(uint64_t)1*problem_size*NUM_LOOPS; run_metrics.n_bytes=(uint64_t)1*problem_size*sizeof(TCompute); }
     else if (op == V_ADD2) { run_metrics.n_flops=(uint64_t)1*problem_size*NUM_LOOPS; run_metrics.n_bytes=(uint64_t)2*problem_size*sizeof(TCompute); }

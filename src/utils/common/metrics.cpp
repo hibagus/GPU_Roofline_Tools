@@ -13,12 +13,12 @@ void metrics::print_csv()
     << n_flops     <<", "
     << n_bytes     <<", "
     << time_ms     <<", "
-    << gflop_per_s <<", "
-    << avg_clock   <<", "
-    << max_clock   <<", "
-    << min_clock   <<", "
-    << stdev_clock <<" "
-    << std::endl; 
+    << gflop_per_s <<" "
+    // << avg_clock   <<", "
+    // << max_clock   <<", "
+    // << min_clock   <<", "
+    // << stdev_clock <<" "
+    << std::endl;
 }
 
 void metrics::print_csv_header()
@@ -33,10 +33,10 @@ void metrics::print_csv_header()
     << "n_flops"     <<", "
     << "n_bytes"     <<", "
     << "time_ms"     <<", "
-    << "gflop/s"     <<", "
-    << "avg_clock"   <<", "
-    << "max_clock"   <<", "
-    << "min_clock"   <<", "
-    << "stdev_clock" <<" "
-    << std::endl;     
+    << "gflop/s"     <<" "
+    // << "avg_clock"   <<", "
+    // << "max_clock"   <<", "
+    // << "min_clock"   <<", "
+    // << "stdev_clock" <<" "
+    << std::endl;
 }

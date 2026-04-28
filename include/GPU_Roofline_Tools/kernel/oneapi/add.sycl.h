@@ -20,15 +20,14 @@ inline void sycl_add_v1(sycl::nd_item<1> item,
 
     TCompute a = buf_A[gid];
 
-    uint64_t start_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
+    // uint64_t start_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
     #pragma unroll
     for (int iter = 0; iter < NUM_LOOPS; iter++)
         a = a + B;
-    uint64_t end_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
+    // uint64_t end_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
 
     buf_A[gid] = a;
-    if (lane_id == 0)
-        dev_n_clockCount[sg_id] = end_time - start_time;
+    // if (lane_id == 0) dev_n_clockCount[sg_id] = end_time - start_time;
 }
 
 // V_ADD2: a = a + b  (2 buffer loads)

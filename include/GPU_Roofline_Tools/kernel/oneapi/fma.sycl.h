@@ -22,15 +22,14 @@ inline void sycl_fma_v3(sycl::nd_item<1> item,
     TCompute b = buf_B[gid];
     TCompute c = buf_C[gid];
 
-    uint64_t start_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
+    // uint64_t start_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
     #pragma unroll
     for (int iter = 0; iter < NUM_LOOPS; iter++)
         a = a * b + c;
-    uint64_t end_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
+    // uint64_t end_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
 
     buf_A[gid] = a;
-    if (lane_id == 0)
-        dev_n_clockCount[sg_id] = end_time - start_time;
+    // if (lane_id == 0) dev_n_clockCount[sg_id] = end_time - start_time;
 }
 
 // V_FMA2: a = a*B + c  (scalar B, 2 buffer loads)
@@ -49,15 +48,14 @@ inline void sycl_fma_v2(sycl::nd_item<1> item,
     TCompute a = buf_A[gid];
     TCompute c = buf_C[gid];
 
-    uint64_t start_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
+    // uint64_t start_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
     #pragma unroll
     for (int iter = 0; iter < NUM_LOOPS; iter++)
         a = a * B + c;
-    uint64_t end_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
+    // uint64_t end_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
 
     buf_A[gid] = a;
-    if (lane_id == 0)
-        dev_n_clockCount[sg_id] = end_time - start_time;
+    // if (lane_id == 0) dev_n_clockCount[sg_id] = end_time - start_time;
 }
 
 // V_FMA1: a = a*B + C  (2 scalar constants, 1 buffer load)
@@ -75,13 +73,12 @@ inline void sycl_fma_v1(sycl::nd_item<1> item,
 
     TCompute a = buf_A[gid];
 
-    uint64_t start_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
+    // uint64_t start_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
     #pragma unroll
     for (int iter = 0; iter < NUM_LOOPS; iter++)
         a = a * B + C;
-    uint64_t end_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
+    // uint64_t end_time = sycl_clock::clock<sycl_clock::clock_scope::device>();
 
     buf_A[gid] = a;
-    if (lane_id == 0)
-        dev_n_clockCount[sg_id] = end_time - start_time;
+    // if (lane_id == 0) dev_n_clockCount[sg_id] = end_time - start_time;
 }
