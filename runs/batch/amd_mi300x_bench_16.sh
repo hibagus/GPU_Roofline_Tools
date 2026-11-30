@@ -1,1 +1,0 @@
-../../bin/amd_mi300x_bench_16 --device $1 --blas_lib $2 --operations M_BLAS --matrix-mult-type $3 --matrix-accum-type $4 --matrix-scale-type $5 --dim-M $6 --dim-N $7 --dim-K $8 2>&1 | tee ../outputs/$9.out

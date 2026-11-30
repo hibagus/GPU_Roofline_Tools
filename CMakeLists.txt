@@ -14,6 +14,12 @@ if(NOT "${GPU_RUNTIME}" IN_LIST GPU_RUNTIMES)
     message(FATAL_ERROR ${ERROR_MESSAGE})
 endif()
 
+# Default NVIDIA targets (must be set before enable_language): Hopper, Blackwell B200 (sm_100a),
+# Blackwell Ultra B300 (sm_103a), RTX PRO 6000 (sm_120). Override with -DCMAKE_CUDA_ARCHITECTURES=...
+if("${GPU_RUNTIME}" STREQUAL "CUDA" AND NOT DEFINED CMAKE_CUDA_ARCHITECTURES)
+    set(CMAKE_CUDA_ARCHITECTURES "90;100a;103a;120" CACHE STRING "CUDA architectures")
+endif()
+
 # Add HIP or CUDA language based on GPU_Runtime; Set standard to C++17
 enable_language(${GPU_RUNTIME})
 set(CMAKE_${GPU_RUNTIME}_STANDARD 17)
@@ -27,7 +33,7 @@ if("${PROJECT_SOURCE_DIR}" STREQUAL "${PROJECT_BINARY_DIR}")
 endif()
 
 if("${GPU_RUNTIME}" STREQUAL "CUDA")
-    find_package(CUDA REQUIRED)
+    find_package(CUDAToolkit REQUIRED)
 elseif ("${GPU_RUNTIME}" STREQUAL "HIP")
     find_package(ROCM CONFIG REQUIRED)
     if (${ROCM_FOUND})
@@ -60,6 +66,9 @@ endif()
 
 # set to Release to enable optimization
 #        Debug for debugging
+if(NOT BUILD_MODE)
+    set(BUILD_MODE "Release")
+endif()
 if("${BUILD_MODE}" STREQUAL "Debug")
     set(CMAKE_BUILD_TYPE Debug)
 elseif("${BUILD_MODE}" STREQUAL "Release")
@@ -75,8 +84,10 @@ elseif ("${GPU_RUNTIME}" STREQUAL "HIP")
     include(cmake/RocmSettings.cmake)
 endif()
 
-# interface library for external library
-include(cmake/ExternalLibs.cmake)
+# interface library for external library (argparse, used by the ROCm benchmark)
+if("${GPU_RUNTIME}" STREQUAL "HIP")
+    include(cmake/ExternalLibs.cmake)
+endif()
 
 # add project include dirs for everything
 include_directories(${CMAKE_SOURCE_DIR}/include)
@@ -90,5 +101,12 @@ include_directories(${CMAKE_SOURCE_DIR}/include)
 set(PROJECT_AMD_BENCH "amdbenchlib" )
 
 # Add Source Code and Apps
-add_subdirectory(src)
+#   HIP : AMD CDNA (MI300X) benchmark library in src/ + apps/rocm
+#   CUDA: NVIDIA (Hopper, Blackwell B200/B300, RTX PRO 6000) standalone benchmarks in apps/cuda + tests/cuda
+if("${GPU_RUNTIME}" STREQUAL "HIP")
+    add_subdirectory(src)
+endif()
 add_subdirectory(apps)
+if("${GPU_RUNTIME}" STREQUAL "CUDA")
+    add_subdirectory(tests/cuda)
+endif()
