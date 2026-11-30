@@ -2,5 +2,10 @@ build/*
 bin/*
 libs/*
 runs/outputs/*
+runs/rocm/outputs/*
 profiler/outputs/*
+profiler/rocm/outputs/*
 monitors/outputs/*
+monitors/rocm/outputs/*
+results/
+__pycache__/
