@@ -4,13 +4,13 @@ cmake_minimum_required(VERSION 3.21 FATAL_ERROR)
 set(PROJECT_NAME "GPU_Roofline_Tools")
 project(${PROJECT_NAME} LANGUAGES CXX)
 
-# Choose between CUDA or HIP
-set(GPU_RUNTIME "HIP" CACHE STRING "Switches between HIP and CUDA")
-set(GPU_RUNTIMES "HIP" "CUDA")
+# Choose between HIP, CUDA or SYCL (Intel oneAPI, icpx)
+set(GPU_RUNTIME "HIP" CACHE STRING "Switches between HIP, CUDA and SYCL")
+set(GPU_RUNTIMES "HIP" "CUDA" "SYCL")
 set_property(CACHE GPU_RUNTIME PROPERTY STRINGS ${GPU_RUNTIMES})
 
 if(NOT "${GPU_RUNTIME}" IN_LIST GPU_RUNTIMES)
-    set(ERROR_MESSAGE "GPU_RUNTIME is set to \"${GPU_RUNTIME}\".\nGPU_RUNTIME must be either HIP or CUDA.")
+    set(ERROR_MESSAGE "GPU_RUNTIME is set to \"${GPU_RUNTIME}\".\nGPU_RUNTIME must be HIP, CUDA or SYCL.")
     message(FATAL_ERROR ${ERROR_MESSAGE})
 endif()
 
@@ -20,11 +20,18 @@ if("${GPU_RUNTIME}" STREQUAL "CUDA" AND NOT DEFINED CMAKE_CUDA_ARCHITECTURES)
     set(CMAKE_CUDA_ARCHITECTURES "90;100a;103a;120" CACHE STRING "CUDA architectures")
 endif()
 
-# Add HIP or CUDA language based on GPU_Runtime; Set standard to C++17
-enable_language(${GPU_RUNTIME})
-set(CMAKE_${GPU_RUNTIME}_STANDARD 17)
-set(CMAKE_${GPU_RUNTIME}_EXTENSIONS OFF)
-set(CMAKE_${GPU_RUNTIME}_STANDARD_REQUIRED ON)
+# Add HIP or CUDA language based on GPU_Runtime; Set standard to C++17.
+# SYCL is plain C++ compiled by icpx -fsycl (set in cmake/OneAPISettings.cmake), so it needs no extra language.
+if("${GPU_RUNTIME}" STREQUAL "SYCL")
+    set(CMAKE_CXX_STANDARD 17)
+    set(CMAKE_CXX_EXTENSIONS OFF)
+    set(CMAKE_CXX_STANDARD_REQUIRED ON)
+else()
+    enable_language(${GPU_RUNTIME})
+    set(CMAKE_${GPU_RUNTIME}_STANDARD 17)
+    set(CMAKE_${GPU_RUNTIME}_EXTENSIONS OFF)
+    set(CMAKE_${GPU_RUNTIME}_STANDARD_REQUIRED ON)
+endif()
 
 
 # prevent in source builds
@@ -82,10 +89,12 @@ if("${GPU_RUNTIME}" STREQUAL "CUDA")
     include(cmake/CudaSettings.cmake)
 elseif ("${GPU_RUNTIME}" STREQUAL "HIP")
     include(cmake/RocmSettings.cmake)
+elseif ("${GPU_RUNTIME}" STREQUAL "SYCL")
+    include(cmake/OneAPISettings.cmake)
 endif()
 
-# interface library for external library (argparse, used by the ROCm benchmark)
-if("${GPU_RUNTIME}" STREQUAL "HIP")
+# interface library for external library (argparse, used by the ROCm and oneAPI benchmarks)
+if("${GPU_RUNTIME}" STREQUAL "HIP" OR "${GPU_RUNTIME}" STREQUAL "SYCL")
     include(cmake/ExternalLibs.cmake)
 endif()
 
@@ -99,11 +108,13 @@ include_directories(${CMAKE_SOURCE_DIR}/include)
 
 # add project library
 set(PROJECT_AMD_BENCH "amdbenchlib" )
+set(PROJECT_INTEL_BENCH "intelbenchlib")
 
 # Add Source Code and Apps
 #   HIP : AMD CDNA (MI300X) benchmark library in src/ + apps/rocm
 #   CUDA: NVIDIA (Hopper, Blackwell B200/B300, RTX PRO 6000) standalone benchmarks in apps/cuda + tests/cuda
-if("${GPU_RUNTIME}" STREQUAL "HIP")
+#   SYCL: Intel Xe (Arc Pro B70, Xe2) benchmark library in src/ + apps/oneapi
+if("${GPU_RUNTIME}" STREQUAL "HIP" OR "${GPU_RUNTIME}" STREQUAL "SYCL")
     add_subdirectory(src)
 endif()
 add_subdirectory(apps)

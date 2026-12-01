@@ -9,3 +9,4 @@ monitors/outputs/*
 monitors/rocm/outputs/*
 results/
 __pycache__/
+runs/oneapi/outputs/*
