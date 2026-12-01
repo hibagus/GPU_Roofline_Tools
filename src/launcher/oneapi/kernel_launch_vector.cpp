@@ -13,23 +13,21 @@
 #include <GPU_Roofline_Tools/utils/common/metrics.h>
 #include <GPU_Roofline_Tools/utils/common/global.h>
 
-// Xe2 (Arc Pro B70) and Xe-HPC run sub-group 16 natively. It must be a literal for [[sycl::reqd_sub_group_size]].
-#define INTEL_XE_SG_SIZE 16
-
-// Launch one vector kernel with ILP independent chains per work-item. Returns the event of the launch.
-template<typename TCompute, int ILP>
+// Launch one vector kernel with ILP independent chains per work-item and sub-group size SG (16 or 32).
+// Xe2 runs fp32/fp64 natively at SIMD16; fp16 needs SIMD32 (sub-group 32) to fill the 512-bit XVE.
+template<typename TCompute, int ILP, int SG>
 static sycl::event launch_vector(sycl::queue& q, sycl::nd_range<1> r, optype op,
                                  TCompute* A, TCompute* B, TCompute* C, TCompute s1, TCompute s2)
 {
     return q.submit([&](sycl::handler& h) {
         switch (op) {
-        case V_ADD1: h.parallel_for(r, [=](sycl::nd_item<1> it) [[sycl::reqd_sub_group_size(INTEL_XE_SG_SIZE)]] { sycl_add_v1<TCompute, ILP>(it, A, s1); }); break;
-        case V_ADD2: h.parallel_for(r, [=](sycl::nd_item<1> it) [[sycl::reqd_sub_group_size(INTEL_XE_SG_SIZE)]] { sycl_add_v2<TCompute, ILP>(it, A, B); }); break;
-        case V_MUL1: h.parallel_for(r, [=](sycl::nd_item<1> it) [[sycl::reqd_sub_group_size(INTEL_XE_SG_SIZE)]] { sycl_mul_v1<TCompute, ILP>(it, A, s1); }); break;
-        case V_MUL2: h.parallel_for(r, [=](sycl::nd_item<1> it) [[sycl::reqd_sub_group_size(INTEL_XE_SG_SIZE)]] { sycl_mul_v2<TCompute, ILP>(it, A, B); }); break;
-        case V_FMA1: h.parallel_for(r, [=](sycl::nd_item<1> it) [[sycl::reqd_sub_group_size(INTEL_XE_SG_SIZE)]] { sycl_fma_v1<TCompute, ILP>(it, A, s1, s2); }); break;
-        case V_FMA2: h.parallel_for(r, [=](sycl::nd_item<1> it) [[sycl::reqd_sub_group_size(INTEL_XE_SG_SIZE)]] { sycl_fma_v2<TCompute, ILP>(it, A, s1, C); }); break;
-        case V_FMA3: h.parallel_for(r, [=](sycl::nd_item<1> it) [[sycl::reqd_sub_group_size(INTEL_XE_SG_SIZE)]] { sycl_fma_v3<TCompute, ILP>(it, A, B, C); }); break;
+        case V_ADD1: h.parallel_for(r, [=](sycl::nd_item<1> it) [[sycl::reqd_sub_group_size(SG)]] { sycl_add_v1<TCompute, ILP>(it, A, s1); }); break;
+        case V_ADD2: h.parallel_for(r, [=](sycl::nd_item<1> it) [[sycl::reqd_sub_group_size(SG)]] { sycl_add_v2<TCompute, ILP>(it, A, B); }); break;
+        case V_MUL1: h.parallel_for(r, [=](sycl::nd_item<1> it) [[sycl::reqd_sub_group_size(SG)]] { sycl_mul_v1<TCompute, ILP>(it, A, s1); }); break;
+        case V_MUL2: h.parallel_for(r, [=](sycl::nd_item<1> it) [[sycl::reqd_sub_group_size(SG)]] { sycl_mul_v2<TCompute, ILP>(it, A, B); }); break;
+        case V_FMA1: h.parallel_for(r, [=](sycl::nd_item<1> it) [[sycl::reqd_sub_group_size(SG)]] { sycl_fma_v1<TCompute, ILP>(it, A, s1, s2); }); break;
+        case V_FMA2: h.parallel_for(r, [=](sycl::nd_item<1> it) [[sycl::reqd_sub_group_size(SG)]] { sycl_fma_v2<TCompute, ILP>(it, A, s1, C); }); break;
+        case V_FMA3: h.parallel_for(r, [=](sycl::nd_item<1> it) [[sycl::reqd_sub_group_size(SG)]] { sycl_fma_v3<TCompute, ILP>(it, A, B, C); }); break;
         default: std::cerr << "[ERR!] Not a vector operation.\n"; std::exit(1);
         }
     });
@@ -68,13 +66,19 @@ static metrics kernel_launch_vector_sycl(uint32_t n_subgroup, uint32_t n_workgro
     sycl::nd_range<1> r{sycl::range<1>(problem_size), sycl::range<1>(wg_size)};
 
     sycl::event ev;
-    switch (ilp) {
-    case 1:  ev = launch_vector<TCompute, 1 >(q, r, op, dev_buf_A, dev_buf_B, dev_buf_C, s1, s2); break;
-    case 2:  ev = launch_vector<TCompute, 2 >(q, r, op, dev_buf_A, dev_buf_B, dev_buf_C, s1, s2); break;
-    case 4:  ev = launch_vector<TCompute, 4 >(q, r, op, dev_buf_A, dev_buf_B, dev_buf_C, s1, s2); break;
-    case 8:  ev = launch_vector<TCompute, 8 >(q, r, op, dev_buf_A, dev_buf_B, dev_buf_C, s1, s2); break;
-    case 16: ev = launch_vector<TCompute, 16>(q, r, op, dev_buf_A, dev_buf_B, dev_buf_C, s1, s2); break;
-    default: std::cerr << "[ERR!] ILP must be 1, 2, 4, 8 or 16.\n"; std::exit(1);
+    const uint32_t key = ilp * 100 + dev_sg_sz;
+    switch (key) {
+    case 116:  ev = launch_vector<TCompute, 1,  16>(q, r, op, dev_buf_A, dev_buf_B, dev_buf_C, s1, s2); break;
+    case 216:  ev = launch_vector<TCompute, 2,  16>(q, r, op, dev_buf_A, dev_buf_B, dev_buf_C, s1, s2); break;
+    case 416:  ev = launch_vector<TCompute, 4,  16>(q, r, op, dev_buf_A, dev_buf_B, dev_buf_C, s1, s2); break;
+    case 816:  ev = launch_vector<TCompute, 8,  16>(q, r, op, dev_buf_A, dev_buf_B, dev_buf_C, s1, s2); break;
+    case 1616: ev = launch_vector<TCompute, 16, 16>(q, r, op, dev_buf_A, dev_buf_B, dev_buf_C, s1, s2); break;
+    case 132:  ev = launch_vector<TCompute, 1,  32>(q, r, op, dev_buf_A, dev_buf_B, dev_buf_C, s1, s2); break;
+    case 232:  ev = launch_vector<TCompute, 2,  32>(q, r, op, dev_buf_A, dev_buf_B, dev_buf_C, s1, s2); break;
+    case 432:  ev = launch_vector<TCompute, 4,  32>(q, r, op, dev_buf_A, dev_buf_B, dev_buf_C, s1, s2); break;
+    case 832:  ev = launch_vector<TCompute, 8,  32>(q, r, op, dev_buf_A, dev_buf_B, dev_buf_C, s1, s2); break;
+    case 1632: ev = launch_vector<TCompute, 16, 32>(q, r, op, dev_buf_A, dev_buf_B, dev_buf_C, s1, s2); break;
+    default: std::cerr << "[ERR!] ILP must be 1, 2, 4, 8 or 16 and the sub-group size 16 or 32.\n"; std::exit(1);
     }
     syclErrchk(q.wait());
 

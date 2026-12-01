@@ -43,6 +43,13 @@ int main(int argc, char *argv[])
             .default_value(1)
             .metavar("ILP");
 
+    program.add_argument("--subgroup-size")
+            .help("Sub-group size for V_* ops: 16 (native fp32/fp64 SIMD16) or 32 (fp16 needs SIMD32 for full rate). "
+                  "M_WMMA always uses 16.")
+            .scan<'i', int>()
+            .default_value(16)
+            .metavar("SG_SIZE");
+
     // ================== Matrix data type (XMX / oneMKL) ==================
     program.add_argument("--matrix-mult-type")
             .help("XMX multiply type: bf16, fp16, tf32, int8 (M_WMMA); fp32, fp16, bf16 (M_BLAS).")
@@ -121,6 +128,7 @@ int main(int argc, char *argv[])
     uint64_t dim_N = program.get<uint64_t>("--dim-N");
 
     int ilp           = program.get<int>("--ilp");
+    int sg_size_opt   = program.get<int>("--subgroup-size");
     int min_subgroup  = program.get<int>("--min-subgroup");
     int max_subgroup  = program.get<int>("--max-subgroup");
     int step_subgroup = program.get<int>("--step-subgroup");
@@ -133,6 +141,9 @@ int main(int argc, char *argv[])
     setSYCLDevice(device);
     uint32_t dev_max_wg_sz = getMaxWorkgroupSize();
     uint32_t dev_sg_sz     = getSubGroupSize();
+    if (sg_size_opt != 16 && sg_size_opt != 32) { std::cerr << "[ERR!] Sub-group size must be 16 or 32!\n"; exit(1); }
+    if (sg_size_opt == 32 && str_operations.rfind("V_", 0) != 0) { std::cerr << "[ERR!] Sub-group size 32 is for V_* ops only!\n"; exit(1); }
+    if (str_operations.rfind("V_", 0) == 0) dev_sg_sz = (uint32_t)sg_size_opt;
 
     // Numerical validation
     if (min_workgroup  < 1) { std::cerr << "[ERR!] MIN_WG must be positive!\n";   exit(1); }

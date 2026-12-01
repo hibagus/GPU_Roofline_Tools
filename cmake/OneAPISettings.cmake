@@ -31,7 +31,9 @@ set(GPU_ARCHITECTURE_SUPPORT_SYCL "bmg")
 #   By PCI device ID:         -fsycl-targets=spir64_gen -Xs "-device 0xE223"
 #
 #   set(SYCL_COMPILE_FLAGS "-fsycl -fsycl-targets=spir64_gen -Xs \"-device 0xE223\"")
-set(SYCL_COMPILE_FLAGS "-fsycl")
+# -fp-model=precise: icpx defaults to fast math, which lets the compiler reassociate the dependent FMA/ADD/MUL
+# chains of the vector kernels (and fold iterations). The kernels use sycl::fma, so FMAs stay fused.
+set(SYCL_COMPILE_FLAGS "-fsycl -fp-model=precise")
 
 if("${CMAKE_BUILD_TYPE}" STREQUAL "Debug")
     set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} ${SYCL_COMPILE_FLAGS} -g")
