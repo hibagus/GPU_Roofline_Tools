@@ -1,0 +1,9 @@
+fma2_v0.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 45.87 med 45.87 max 45.87, out[0]=0x4800 checksum e0863e5200000000
+fma2_v1.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 42.83 med 42.84 max 42.86, out[0]=0x4800 checksum e0863e5200000000
+fma2_v2.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 45.87 med 45.87 max 45.87, out[0]=0x4800 checksum e0863e5200000000
+fma2_v0.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 45.87 med 45.87 max 45.87, out[0]=0x4800 checksum e0863e5200000000
+fma2_v1.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 42.83 med 42.85 max 42.86, out[0]=0x4800 checksum e0863e5200000000
+fma2_v2.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 45.87 med 45.87 max 45.87, out[0]=0x4800 checksum e0863e5200000000
+fma2_v0.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 45.87 med 45.87 max 45.87, out[0]=0x4800 checksum e0863e5200000000
+fma2_v1.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 42.84 med 42.85 max 42.86, out[0]=0x4800 checksum e0863e5200000000
+fma2_v2.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 45.86 med 45.87 max 45.87, out[0]=0x4800 checksum e0863e5200000000
