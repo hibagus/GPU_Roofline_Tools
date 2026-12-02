@@ -1,0 +1,6 @@
+L0_ss_ref k_float_sg16_ilp4_SS stock/k_float_sg16_ilp4_SS.asm
+L1_ss_22to17 k_float_sg16_ilp4_SS stock/k_float_sg16_ilp4_SS.asm 
+L2_ss_22to40 k_float_sg16_ilp4_SS stock/k_float_sg16_ilp4_SS.asm 22:40 23:41
+L3_ss_15to30 k_float_sg16_ilp4_SS stock/k_float_sg16_ilp4_SS.asm 15:30 16:31
+L4_sspad_ref k_float_sg16_ilp4_SS_pad stock/k_float_sg16_ilp4_SS_pad.asm
+L5_sspad_17to22 k_float_sg16_ilp4_SS_pad stock/k_float_sg16_ilp4_SS_pad.asm 

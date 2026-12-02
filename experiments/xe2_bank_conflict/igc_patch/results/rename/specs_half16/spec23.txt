@@ -1,0 +1,3 @@
+tri_E_b54 ilp4_VS_pad stock asm=v/tri_E_b54.src.asm
+tri_O_b54 ilp4_VS_pad stock asm=v/tri_O_b54.src.asm
+tri_E_b15 ilp4_VS_pad stock asm=v/tri_E_b15.src.asm

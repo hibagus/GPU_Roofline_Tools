@@ -1,0 +1,1580 @@
+Wed Dec  2 02:22:22 UTC 2026
+e6d5fdae3fc6a5226b949d4d37f68306738bdd648a5e2369f406c733b23a8b3b  probe_bmg_final.bin
+d124270751e0041cc5db322223c9cd81e2b134bffe77b11520f0e862d1958601  regress_bmg_final.bin
+bcd1d52f0007cb3584be127cda28f6967d39814f84557dda4337ddcca25340d1  variants2_bmg_final.bin
+52a3ab2bbc0d03c32897f6fb652353a72be8e4faa5c206edd69994d068c8c608  variants_bmg_final.bin
+28c37e14de711c4f2c8e02a6cd195875781adb1bdaf9368ec2240fb82efd9d09  fma2vs_final/k_bmg.bin
+13acd663feb0ba03981950c64156fded23c6919b9caa1f32affb897ab88b2958  fma2_final/k_bmg.bin
+FMA2VS stock r1 fma2vs_stock/k_bmg.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 34.89 med 34.90 max 34.90, out[0]=0x4800 checksum e0863e5200000000
+FREQ 2800
+FMA2VS final r1 fma2vs_final/k_bmg.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 45.87 med 45.87 max 45.87, out[0]=0x4800 checksum e0863e5200000000
+FREQ 2800
+FMA2 final r1 fma2_final/k_bmg.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 45.87 med 45.87 max 45.87, out[0]=0x4800 checksum e0863e5200000000
+PRB stock r1 k_half_sg16_ilp4_SS probe_bmg.bin k_half_sg16_ilp4_SS dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp4_SS probe_bmg_final.bin k_half_sg16_ilp4_SS dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB stock r1 k_half_sg16_ilp4_SS_pad probe_bmg.bin k_half_sg16_ilp4_SS_pad dev1 iters 6250000: TFLOPS min 21.70 med 21.70 max 21.70, checksum be28678481880000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp4_SS_pad probe_bmg_final.bin k_half_sg16_ilp4_SS_pad dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2633
+PRB stock r1 k_half_sg16_ilp4_SV probe_bmg.bin k_half_sg16_ilp4_SV dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp4_SV probe_bmg_final.bin k_half_sg16_ilp4_SV dev1 iters 6250000: TFLOPS min 22.85 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB stock r1 k_half_sg16_ilp4_SV_pad probe_bmg.bin k_half_sg16_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 21.80 med 21.80 max 21.80, checksum be28678481880000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp4_SV_pad probe_bmg_final.bin k_half_sg16_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 22.85 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB stock r1 k_half_sg16_ilp4_VV probe_bmg.bin k_half_sg16_ilp4_VV dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp4_VV probe_bmg_final.bin k_half_sg16_ilp4_VV dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB stock r1 k_half_sg16_ilp4_VV_pad probe_bmg.bin k_half_sg16_ilp4_VV_pad dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp4_VV_pad probe_bmg_final.bin k_half_sg16_ilp4_VV_pad dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB stock r1 k_half_sg16_ilp4_VS probe_bmg.bin k_half_sg16_ilp4_VS dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp4_VS probe_bmg_final.bin k_half_sg16_ilp4_VS dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB stock r1 k_half_sg16_ilp4_VS_pad probe_bmg.bin k_half_sg16_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 22.44 med 22.45 max 22.45, checksum be28678481880000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp4_VS_pad probe_bmg_final.bin k_half_sg16_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB stock r1 k_half_sg16_ilp8_SS probe_bmg.bin k_half_sg16_ilp8_SS dev1 iters 3125000: TFLOPS min 17.42 med 17.55 max 17.56, checksum d8670431f2900000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp8_SS probe_bmg_final.bin k_half_sg16_ilp8_SS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2633
+PRB stock r1 k_half_sg16_ilp8_SS_pad probe_bmg.bin k_half_sg16_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 22.52 med 22.55 max 22.56, checksum d8670431f2900000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp8_SS_pad probe_bmg_final.bin k_half_sg16_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+PRB stock r1 k_half_sg16_ilp8_SV probe_bmg.bin k_half_sg16_ilp8_SV dev1 iters 3125000: TFLOPS min 22.75 med 22.75 max 22.80, checksum d8670431f2900000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp8_SV probe_bmg_final.bin k_half_sg16_ilp8_SV dev1 iters 3125000: TFLOPS min 22.74 med 22.75 max 22.75, checksum d8670431f2900000
+FREQ 2800
+PRB stock r1 k_half_sg16_ilp8_SV_pad probe_bmg.bin k_half_sg16_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 22.37 med 22.41 max 22.43, checksum d8670431f2900000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp8_SV_pad probe_bmg_final.bin k_half_sg16_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 22.74 med 22.75 max 22.75, checksum d8670431f2900000
+FREQ 2800
+PRB stock r1 k_half_sg16_ilp8_VV probe_bmg.bin k_half_sg16_ilp8_VV dev1 iters 3125000: TFLOPS min 20.08 med 20.08 max 21.21, checksum d8670431f2900000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp8_VV probe_bmg_final.bin k_half_sg16_ilp8_VV dev1 iters 3125000: TFLOPS min 19.91 med 20.08 max 21.22, checksum d8670431f2900000
+FREQ 0
+PRB stock r1 k_half_sg16_ilp8_VV_pad probe_bmg.bin k_half_sg16_ilp8_VV_pad dev1 iters 3125000: TFLOPS min 19.74 med 19.90 max 21.22, checksum d8670431f2900000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp8_VV_pad probe_bmg_final.bin k_half_sg16_ilp8_VV_pad dev1 iters 3125000: TFLOPS min 19.74 med 20.08 max 21.22, checksum d8670431f2900000
+FREQ 2800
+PRB stock r1 k_half_sg16_ilp8_VS probe_bmg.bin k_half_sg16_ilp8_VS dev1 iters 3125000: TFLOPS min 17.55 med 18.42 max 18.42, checksum d8670431f2900000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp8_VS probe_bmg_final.bin k_half_sg16_ilp8_VS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+PRB stock r1 k_half_sg16_ilp8_VS_pad probe_bmg.bin k_half_sg16_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.75 med 22.78 max 22.78, checksum d8670431f2900000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp8_VS_pad probe_bmg_final.bin k_half_sg16_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 0
+PRB stock r1 k_half_sg16_ilp16_SS probe_bmg.bin k_half_sg16_ilp16_SS dev1 iters 1562500: TFLOPS min 21.99 med 21.99 max 21.99, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp16_SS probe_bmg_final.bin k_half_sg16_ilp16_SS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r1 k_half_sg16_ilp16_SS_pad probe_bmg.bin k_half_sg16_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 22.32 med 22.34 max 22.36, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp16_SS_pad probe_bmg_final.bin k_half_sg16_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2633
+PRB stock r1 k_half_sg16_ilp16_SV probe_bmg.bin k_half_sg16_ilp16_SV dev1 iters 1562500: TFLOPS min 22.39 med 22.41 max 22.42, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp16_SV probe_bmg_final.bin k_half_sg16_ilp16_SV dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r1 k_half_sg16_ilp16_SV_pad probe_bmg.bin k_half_sg16_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 20.04 med 20.04 max 20.04, checksum f2a5a0df63980000
+FREQ 0
+PRB final r1 k_half_sg16_ilp16_SV_pad probe_bmg_final.bin k_half_sg16_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r1 k_half_sg16_ilp16_VV probe_bmg.bin k_half_sg16_ilp16_VV dev1 iters 1562500: TFLOPS min 22.39 med 22.40 max 22.41, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp16_VV probe_bmg_final.bin k_half_sg16_ilp16_VV dev1 iters 1562500: TFLOPS min 22.40 med 22.40 max 22.42, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r1 k_half_sg16_ilp16_VV_pad probe_bmg.bin k_half_sg16_ilp16_VV_pad dev1 iters 1562500: TFLOPS min 22.24 med 22.24 max 22.24, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp16_VV_pad probe_bmg_final.bin k_half_sg16_ilp16_VV_pad dev1 iters 1562500: TFLOPS min 22.24 med 22.24 max 22.24, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r1 k_half_sg16_ilp16_VS probe_bmg.bin k_half_sg16_ilp16_VS dev1 iters 1562500: TFLOPS min 21.99 med 21.99 max 21.99, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp16_VS probe_bmg_final.bin k_half_sg16_ilp16_VS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r1 k_half_sg16_ilp16_VS_pad probe_bmg.bin k_half_sg16_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 22.38 med 22.38 max 22.38, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r1 k_half_sg16_ilp16_VS_pad probe_bmg_final.bin k_half_sg16_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2633
+PRB stock r1 k_float_sg16_ilp4_SV probe_bmg.bin k_float_sg16_ilp4_SV dev1 iters 6250000: TFLOPS min 16.06 med 16.06 max 16.08, checksum 1cc644adff800000
+FREQ 2800
+PRB final r1 k_float_sg16_ilp4_SV probe_bmg_final.bin k_float_sg16_ilp4_SV dev1 iters 6250000: TFLOPS min 19.68 med 19.68 max 19.68, checksum 1cc644adff800000
+FREQ 2800
+PRB stock r1 k_float_sg16_ilp4_VS probe_bmg.bin k_float_sg16_ilp4_VS dev1 iters 6250000: TFLOPS min 19.05 med 19.05 max 19.05, checksum 1cc644adff800000
+FREQ 2800
+PRB final r1 k_float_sg16_ilp4_VS probe_bmg_final.bin k_float_sg16_ilp4_VS dev1 iters 6250000: TFLOPS min 19.05 med 19.05 max 19.05, checksum 1cc644adff800000
+FREQ 2800
+PRB stock r1 k_float_sg16_ilp4_VS_pad probe_bmg.bin k_float_sg16_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 18.68 med 18.69 max 18.69, checksum 1cc644adff800000
+FREQ 2800
+PRB final r1 k_float_sg16_ilp4_VS_pad probe_bmg_final.bin k_float_sg16_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 19.68 med 19.68 max 19.68, checksum 1cc644adff800000
+FREQ 2800
+PRB stock r1 k_float_sg16_ilp8_SS probe_bmg.bin k_float_sg16_ilp8_SS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB final r1 k_float_sg16_ilp8_SS probe_bmg_final.bin k_float_sg16_ilp8_SS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r1 k_float_sg16_ilp8_SS_pad probe_bmg.bin k_float_sg16_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 22.87 med 22.87 max 22.91, checksum 29194aa189020000
+FREQ 2800
+PRB final r1 k_float_sg16_ilp8_SS_pad probe_bmg_final.bin k_float_sg16_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 22.87 med 22.87 max 22.92, checksum 29194aa189020000
+FREQ 2800
+PRB stock r1 k_float_sg16_ilp8_SV probe_bmg.bin k_float_sg16_ilp8_SV dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB final r1 k_float_sg16_ilp8_SV probe_bmg_final.bin k_float_sg16_ilp8_SV dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r1 k_float_sg16_ilp8_SV_pad probe_bmg.bin k_float_sg16_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 20.07 med 20.07 max 20.10, checksum 29194aa189020000
+FREQ 2800
+PRB final r1 k_float_sg16_ilp8_SV_pad probe_bmg_final.bin k_float_sg16_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r1 k_float_sg16_ilp8_VS probe_bmg.bin k_float_sg16_ilp8_VS dev1 iters 3125000: TFLOPS min 21.05 med 21.06 max 21.07, checksum 29194aa189020000
+FREQ 2633
+PRB final r1 k_float_sg16_ilp8_VS probe_bmg_final.bin k_float_sg16_ilp8_VS dev1 iters 3125000: TFLOPS min 22.86 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r1 k_float_sg16_ilp8_VS_pad probe_bmg.bin k_float_sg16_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB final r1 k_float_sg16_ilp8_VS_pad probe_bmg_final.bin k_float_sg16_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.86 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r1 k_float_sg16_ilp16_SS probe_bmg.bin k_float_sg16_ilp16_SS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB final r1 k_float_sg16_ilp16_SS probe_bmg_final.bin k_float_sg16_ilp16_SS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r1 k_float_sg16_ilp16_SS_pad probe_bmg.bin k_float_sg16_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB final r1 k_float_sg16_ilp16_SS_pad probe_bmg_final.bin k_float_sg16_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r1 k_float_sg16_ilp16_SV probe_bmg.bin k_float_sg16_ilp16_SV dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB final r1 k_float_sg16_ilp16_SV probe_bmg_final.bin k_float_sg16_ilp16_SV dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r1 k_float_sg16_ilp16_SV_pad probe_bmg.bin k_float_sg16_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 20.97 med 20.97 max 20.97, checksum 31195d7568020000
+FREQ 2800
+PRB final r1 k_float_sg16_ilp16_SV_pad probe_bmg_final.bin k_float_sg16_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r1 k_float_sg16_ilp16_VS probe_bmg.bin k_float_sg16_ilp16_VS dev1 iters 1562500: TFLOPS min 21.84 med 21.84 max 21.85, checksum 31195d7568020000
+FREQ 2800
+PRB final r1 k_float_sg16_ilp16_VS probe_bmg_final.bin k_float_sg16_ilp16_VS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r1 k_float_sg16_ilp16_VS_pad probe_bmg.bin k_float_sg16_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 22.77 med 22.78 max 22.81, checksum 31195d7568020000
+FREQ 2800
+PRB final r1 k_float_sg16_ilp16_VS_pad probe_bmg_final.bin k_float_sg16_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r1 k_half_sg32_ilp4_SV probe_bmg.bin k_half_sg32_ilp4_SV dev1 iters 6250000: TFLOPS min 42.39 med 42.47 max 42.48, checksum 91d3cb0903100000
+FREQ 2800
+PRB final r1 k_half_sg32_ilp4_SV probe_bmg_final.bin k_half_sg32_ilp4_SV dev1 iters 6250000: TFLOPS min 45.44 med 45.50 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+PRB stock r1 k_half_sg32_ilp4_SV_pad probe_bmg.bin k_half_sg32_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 45.77 med 45.78 max 45.78, checksum 91d3cb0903100000
+FREQ 2800
+PRB final r1 k_half_sg32_ilp4_SV_pad probe_bmg_final.bin k_half_sg32_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 45.67 med 45.71 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+PRB stock r1 k_half_sg32_ilp4_VS probe_bmg.bin k_half_sg32_ilp4_VS dev1 iters 6250000: TFLOPS min 45.78 med 45.86 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+PRB final r1 k_half_sg32_ilp4_VS probe_bmg_final.bin k_half_sg32_ilp4_VS dev1 iters 6250000: TFLOPS min 45.78 med 45.86 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+PRB stock r1 k_half_sg32_ilp4_VS_pad probe_bmg.bin k_half_sg32_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 42.38 med 42.55 max 42.67, checksum 91d3cb0903100000
+FREQ 2800
+PRB final r1 k_half_sg32_ilp4_VS_pad probe_bmg_final.bin k_half_sg32_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 45.78 med 45.78 max 45.78, checksum 91d3cb0903100000
+FREQ 2633
+PRB stock r1 k_half_sg32_ilp8_SS probe_bmg.bin k_half_sg32_ilp8_SS dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB final r1 k_half_sg32_ilp8_SS probe_bmg_final.bin k_half_sg32_ilp8_SS dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2633
+PRB stock r1 k_half_sg32_ilp8_SS_pad probe_bmg.bin k_half_sg32_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB final r1 k_half_sg32_ilp8_SS_pad probe_bmg_final.bin k_half_sg32_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 0
+PRB stock r1 k_half_sg32_ilp8_SV probe_bmg.bin k_half_sg32_ilp8_SV dev1 iters 3125000: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB final r1 k_half_sg32_ilp8_SV probe_bmg_final.bin k_half_sg32_ilp8_SV dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r1 k_half_sg32_ilp8_SV_pad probe_bmg.bin k_half_sg32_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 35.06 med 35.19 max 35.20, checksum 12e04063e5200000
+FREQ 2800
+PRB final r1 k_half_sg32_ilp8_SV_pad probe_bmg_final.bin k_half_sg32_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r1 k_half_sg32_ilp8_VS probe_bmg.bin k_half_sg32_ilp8_VS dev1 iters 3125000: TFLOPS min 41.72 med 41.74 max 41.75, checksum 12e04063e5200000
+FREQ 2800
+PRB final r1 k_half_sg32_ilp8_VS probe_bmg_final.bin k_half_sg32_ilp8_VS dev1 iters 3125000: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r1 k_half_sg32_ilp8_VS_pad probe_bmg.bin k_half_sg32_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB final r1 k_half_sg32_ilp8_VS_pad probe_bmg_final.bin k_half_sg32_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r1 k_half_sg32_ilp16_SS probe_bmg.bin k_half_sg32_ilp16_SS dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r1 k_half_sg32_ilp16_SS probe_bmg_final.bin k_half_sg32_ilp16_SS dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r1 k_half_sg32_ilp16_SS_pad probe_bmg.bin k_half_sg32_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r1 k_half_sg32_ilp16_SS_pad probe_bmg_final.bin k_half_sg32_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 45.87 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 0
+PRB stock r1 k_half_sg32_ilp16_SV probe_bmg.bin k_half_sg32_ilp16_SV dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r1 k_half_sg32_ilp16_SV probe_bmg_final.bin k_half_sg32_ilp16_SV dev1 iters 1562500: TFLOPS min 45.87 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r1 k_half_sg32_ilp16_SV_pad probe_bmg.bin k_half_sg32_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 37.63 med 37.63 max 37.64, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r1 k_half_sg32_ilp16_SV_pad probe_bmg_final.bin k_half_sg32_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r1 k_half_sg32_ilp16_VS probe_bmg.bin k_half_sg32_ilp16_VS dev1 iters 1562500: TFLOPS min 42.49 med 42.51 max 42.56, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r1 k_half_sg32_ilp16_VS probe_bmg_final.bin k_half_sg32_ilp16_VS dev1 iters 1562500: TFLOPS min 45.87 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r1 k_half_sg32_ilp16_VS_pad probe_bmg.bin k_half_sg32_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 45.87 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r1 k_half_sg32_ilp16_VS_pad probe_bmg_final.bin k_half_sg32_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 45.87 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r1 k_float_sg32_ilp4_SV_pad probe_bmg.bin k_float_sg32_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 19.61 med 19.62 max 19.62, checksum 1195095bff000000
+FREQ 2800
+PRB final r1 k_float_sg32_ilp4_SV_pad probe_bmg_final.bin k_float_sg32_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 22.80 med 22.82 max 22.82, checksum 1195095bff000000
+FREQ 2800
+PRB stock r1 k_float_sg32_ilp4_VS probe_bmg.bin k_float_sg32_ilp4_VS dev1 iters 6250000: TFLOPS min 22.80 med 22.81 max 22.82, checksum 1195095bff000000
+FREQ 2800
+PRB final r1 k_float_sg32_ilp4_VS probe_bmg_final.bin k_float_sg32_ilp4_VS dev1 iters 6250000: TFLOPS min 22.78 med 22.85 max 22.85, checksum 1195095bff000000
+FREQ 2800
+PRB stock r1 k_float_sg32_ilp4_VS_pad probe_bmg.bin k_float_sg32_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 22.72 med 22.72 max 22.79, checksum 1195095bff000000
+FREQ 2800
+PRB final r1 k_float_sg32_ilp4_VS_pad probe_bmg_final.bin k_float_sg32_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 22.80 med 22.83 max 22.87, checksum 1195095bff000000
+FREQ 2800
+PRB stock r1 k_float_sg32_ilp8_SV_pad probe_bmg.bin k_float_sg32_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 20.67 med 20.67 max 20.68, checksum 7681734312040000
+FREQ 2800
+PRB final r1 k_float_sg32_ilp8_SV_pad probe_bmg_final.bin k_float_sg32_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 22.89 med 22.92 max 22.92, checksum 7681734312040000
+FREQ 2800
+PRB stock r1 k_float_sg32_ilp8_VS probe_bmg.bin k_float_sg32_ilp8_VS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 2800
+PRB final r1 k_float_sg32_ilp8_VS probe_bmg_final.bin k_float_sg32_ilp8_VS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 2800
+PRB stock r1 k_float_sg32_ilp8_VS_pad probe_bmg.bin k_float_sg32_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 2800
+PRB final r1 k_float_sg32_ilp8_VS_pad probe_bmg_final.bin k_float_sg32_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 2800
+PRB stock r1 k_float_sg32_ilp16_SV_pad probe_bmg.bin k_float_sg32_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 22.13 med 22.18 max 22.20, checksum c0b298ead0040000
+FREQ 2800
+PRB final r1 k_float_sg32_ilp16_SV_pad probe_bmg_final.bin k_float_sg32_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum c0b298ead0040000
+FREQ 2800
+PRB stock r1 k_float_sg32_ilp16_VS probe_bmg.bin k_float_sg32_ilp16_VS dev1 iters 1562500: TFLOPS min 21.59 med 21.59 max 21.59, checksum c0b298ead0040000
+FREQ 2800
+PRB final r1 k_float_sg32_ilp16_VS probe_bmg_final.bin k_float_sg32_ilp16_VS dev1 iters 1562500: TFLOPS min 22.58 med 22.58 max 22.58, checksum c0b298ead0040000
+FREQ 2800
+REG stock r1 lid_mad regress_bmg.bin lid_mad dev1 iters 1000000: TFLOPS min 13.091 med 13.095 max 13.102, checksum 29db5d816efc0000
+FREQ 2800
+REG final r1 lid_mad regress_bmg_final.bin lid_mad dev1 iters 1000000: TFLOPS min 13.036 med 13.066 max 13.088, checksum 29db5d816efc0000
+FREQ 2800
+REG stock r1 saxpy_loop regress_bmg.bin saxpy_loop dev1 iters 200000: TFLOPS min 2.182 med 2.185 max 2.189, checksum 33ff1e9404d00000
+FREQ 2800
+REG final r1 saxpy_loop regress_bmg_final.bin saxpy_loop dev1 iters 200000: TFLOPS min 2.303 med 2.311 max 2.324, checksum 33ff1e9404d00000
+FREQ 2800
+REG stock r1 horner regress_bmg.bin horner dev1 iters 200000: TFLOPS min 20.776 med 21.118 max 21.154, checksum 3370ddaa0b140000
+FREQ 2800
+REG final r1 horner regress_bmg_final.bin horner dev1 iters 200000: TFLOPS min 22.717 med 22.731 max 22.852, checksum 3370ddaa0b140000
+FREQ 2800
+REG stock r1 dfma16 regress_bmg.bin dfma16 dev1 iters 50000: TFLOPS min 1.428 med 1.428 max 1.428, checksum 15b1dcfe38400000
+FREQ 2800
+REG final r1 dfma16 regress_bmg_final.bin dfma16 dev1 iters 50000: TFLOPS min 1.430 med 1.430 max 1.430, checksum 15b1dcfe38400000
+FREQ 2800
+VAR stock r1 k_half_sg16_ilp4_SV variants_bmg.bin k_half_sg16_ilp4_SV dev1 iters 1562500: TFLOPS min 21.91 med 21.91 max 21.91, checksum be28678481880000
+FREQ 2800
+VAR final r1 k_half_sg16_ilp4_SV variants_bmg_final.bin k_half_sg16_ilp4_SV dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum be28678481880000
+FREQ 2800
+VAR stock r1 k_half_sg16_ilp4_VS variants_bmg.bin k_half_sg16_ilp4_VS dev1 iters 1562500: TFLOPS min 21.82 med 22.93 max 22.93, checksum be28678481880000
+FREQ 2800
+VAR final r1 k_half_sg16_ilp4_VS variants_bmg_final.bin k_half_sg16_ilp4_VS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum be28678481880000
+FREQ 2800
+VAR stock r1 k_half_sg16_ilp8_SV variants_bmg.bin k_half_sg16_ilp8_SV dev1 iters 781250: TFLOPS min 22.31 med 22.32 max 22.32, checksum d8670431f2900000
+FREQ 2800
+VAR final r1 k_half_sg16_ilp8_SV variants_bmg_final.bin k_half_sg16_ilp8_SV dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+VAR stock r1 k_half_sg16_ilp8_VS variants_bmg.bin k_half_sg16_ilp8_VS dev1 iters 781250: TFLOPS min 20.17 med 20.53 max 20.68, checksum d8670431f2900000
+FREQ 2800
+VAR final r1 k_half_sg16_ilp8_VS variants_bmg_final.bin k_half_sg16_ilp8_VS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+VAR stock r1 k_half_sg16_ilp8_SS variants_bmg.bin k_half_sg16_ilp8_SS dev1 iters 781250: TFLOPS min 22.67 med 22.67 max 22.67, checksum d8670431f2900000
+FREQ 2800
+VAR final r1 k_half_sg16_ilp8_SS variants_bmg_final.bin k_half_sg16_ilp8_SS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+VAR stock r1 k_half_sg16_ilp16_SV variants_bmg.bin k_half_sg16_ilp16_SV dev1 iters 390625: TFLOPS min 22.75 med 22.76 max 22.76, checksum f2a5a0df63980000
+FREQ 2800
+VAR final r1 k_half_sg16_ilp16_SV variants_bmg_final.bin k_half_sg16_ilp16_SV dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+VAR stock r1 k_half_sg16_ilp16_VS variants_bmg.bin k_half_sg16_ilp16_VS dev1 iters 390625: TFLOPS min 20.67 med 20.81 max 20.97, checksum f2a5a0df63980000
+FREQ 2800
+VAR final r1 k_half_sg16_ilp16_VS variants_bmg_final.bin k_half_sg16_ilp16_VS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+VAR stock r1 k_half_sg16_ilp16_SS variants_bmg.bin k_half_sg16_ilp16_SS dev1 iters 390625: TFLOPS min 22.80 med 22.80 max 22.80, checksum f2a5a0df63980000
+FREQ 2800
+VAR final r1 k_half_sg16_ilp16_SS variants_bmg_final.bin k_half_sg16_ilp16_SS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+VAR stock r1 k_float_sg16_ilp4_SV variants_bmg.bin k_float_sg16_ilp4_SV dev1 iters 1562500: TFLOPS min 18.18 med 18.18 max 18.18, checksum 1cc644adff800000
+FREQ 2800
+VAR final r1 k_float_sg16_ilp4_SV variants_bmg_final.bin k_float_sg16_ilp4_SV dev1 iters 1562500: TFLOPS min 22.70 med 22.70 max 22.70, checksum 1cc644adff800000
+FREQ 2800
+VAR stock r1 k_float_sg16_ilp4_VS variants_bmg.bin k_float_sg16_ilp4_VS dev1 iters 1562500: TFLOPS min 22.64 med 22.65 max 22.65, checksum 1cc644adff800000
+FREQ 0
+VAR final r1 k_float_sg16_ilp4_VS variants_bmg_final.bin k_float_sg16_ilp4_VS dev1 iters 1562500: TFLOPS min 22.65 med 22.66 max 22.66, checksum 1cc644adff800000
+FREQ 2800
+VAR stock r1 k_float_sg16_ilp8_SV variants_bmg.bin k_float_sg16_ilp8_SV dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 0
+VAR final r1 k_float_sg16_ilp8_SV variants_bmg_final.bin k_float_sg16_ilp8_SV dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+VAR stock r1 k_float_sg16_ilp8_SS variants_bmg.bin k_float_sg16_ilp8_SS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+VAR final r1 k_float_sg16_ilp8_SS variants_bmg_final.bin k_float_sg16_ilp8_SS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+VAR stock r1 k_float_sg16_ilp16_SV variants_bmg.bin k_float_sg16_ilp16_SV dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+VAR final r1 k_float_sg16_ilp16_SV variants_bmg_final.bin k_float_sg16_ilp16_SV dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+VAR stock r1 k_float_sg16_ilp16_SS variants_bmg.bin k_float_sg16_ilp16_SS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+VAR final r1 k_float_sg16_ilp16_SS variants_bmg_final.bin k_float_sg16_ilp16_SS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+VAR stock r1 k_half_sg32_ilp4_SV variants_bmg.bin k_half_sg32_ilp4_SV dev1 iters 1562500: TFLOPS min 45.68 med 45.69 max 45.69, checksum 91d3cb0903100000
+FREQ 2800
+VAR final r1 k_half_sg32_ilp4_SV variants_bmg_final.bin k_half_sg32_ilp4_SV dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+VAR stock r1 k_half_sg32_ilp8_SV variants_bmg.bin k_half_sg32_ilp8_SV dev1 iters 781250: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+VAR final r1 k_half_sg32_ilp8_SV variants_bmg_final.bin k_half_sg32_ilp8_SV dev1 iters 781250: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+VAR stock r1 k_half_sg32_ilp8_VS variants_bmg.bin k_half_sg32_ilp8_VS dev1 iters 781250: TFLOPS min 34.89 med 34.89 max 34.90, checksum 12e04063e5200000
+FREQ 2800
+VAR final r1 k_half_sg32_ilp8_VS variants_bmg_final.bin k_half_sg32_ilp8_VS dev1 iters 781250: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+VAR stock r1 k_half_sg32_ilp8_SS variants_bmg.bin k_half_sg32_ilp8_SS dev1 iters 781250: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+VAR final r1 k_half_sg32_ilp8_SS variants_bmg_final.bin k_half_sg32_ilp8_SS dev1 iters 781250: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+VAR stock r1 k_half_sg32_ilp16_SV variants_bmg.bin k_half_sg32_ilp16_SV dev1 iters 390625: TFLOPS min 45.87 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR final r1 k_half_sg32_ilp16_SV variants_bmg_final.bin k_half_sg32_ilp16_SV dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR stock r1 k_half_sg32_ilp16_VS variants_bmg.bin k_half_sg32_ilp16_VS dev1 iters 390625: TFLOPS min 44.84 med 44.84 max 44.84, checksum 93ecb5bec7300000
+FREQ 2800
+VAR final r1 k_half_sg32_ilp16_VS variants_bmg_final.bin k_half_sg32_ilp16_VS dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR stock r1 k_half_sg32_ilp16_SS variants_bmg.bin k_half_sg32_ilp16_SS dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR final r1 k_half_sg32_ilp16_SS variants_bmg_final.bin k_half_sg32_ilp16_SS dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR stock r1 k_float_sg32_ilp4_VS variants_bmg.bin k_float_sg32_ilp4_VS dev1 iters 1562500: TFLOPS min 19.28 med 19.28 max 19.28, checksum 1195095bff000000
+FREQ 2800
+VAR final r1 k_float_sg32_ilp4_VS variants_bmg_final.bin k_float_sg32_ilp4_VS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 1195095bff000000
+FREQ 2800
+VAR stock r1 k_float_sg32_ilp8_VS variants_bmg.bin k_float_sg32_ilp8_VS dev1 iters 781250: TFLOPS min 20.79 med 20.79 max 20.79, checksum 7681734312040000
+FREQ 2800
+VAR final r1 k_float_sg32_ilp8_VS variants_bmg_final.bin k_float_sg32_ilp8_VS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 2800
+VAR stock r1 k_float_sg32_ilp16_VS variants_bmg.bin k_float_sg32_ilp16_VS dev1 iters 390625: TFLOPS min 22.89 med 22.89 max 22.89, checksum c0b298ead0040000
+FREQ 2800
+VAR final r1 k_float_sg32_ilp16_VS variants_bmg_final.bin k_float_sg32_ilp16_VS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum c0b298ead0040000
+FREQ 2800
+VAR stock r1 h_float_sg16_ilp32_SV variants2_bmg.bin h_float_sg16_ilp32_SV dev1 iters 390625: TFLOPS min 22.90 med 22.90 max 22.91, checksum 3d6c6368f1840000
+FREQ 2800
+VAR final r1 h_float_sg16_ilp32_SV variants2_bmg_final.bin h_float_sg16_ilp32_SV dev1 iters 390625: TFLOPS min 22.90 med 22.90 max 22.90, checksum 3d6c6368f1840000
+FREQ 2800
+VAR stock r1 h_float_sg16_ilp48_VS variants2_bmg.bin h_float_sg16_ilp48_VS dev1 iters 260416: TFLOPS min 22.62 med 22.62 max 22.64, checksum c16c6cd2e1040000
+FREQ 2800
+VAR final r1 h_float_sg16_ilp48_VS variants2_bmg_final.bin h_float_sg16_ilp48_VS dev1 iters 260416: TFLOPS min 22.93 med 22.93 max 22.93, checksum c16c6cd2e1040000
+FREQ 2800
+VAR stock r1 h_half_sg32_ilp32_SV variants2_bmg.bin h_half_sg32_ilp32_SV dev1 iters 390625: TFLOPS min 45.87 med 45.87 max 45.87, checksum 14f92b19a9400000
+FREQ 2800
+VAR final r1 h_half_sg32_ilp32_SV variants2_bmg_final.bin h_half_sg32_ilp32_SV dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 14f92b19a9400000
+FREQ 2800
+VAR stock r1 h_half_sg32_ilp32_VS variants2_bmg.bin h_half_sg32_ilp32_VS dev1 iters 390625: TFLOPS min 44.15 med 44.16 max 44.16, checksum 14f92b19a9400000
+FREQ 0
+VAR final r1 h_half_sg32_ilp32_VS variants2_bmg_final.bin h_half_sg32_ilp32_VS dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 14f92b19a9400000
+FREQ 2800
+VAR stock r1 h_half_sg32_ilp48_SV variants2_bmg.bin h_half_sg32_ilp48_SV dev1 iters 260416: TFLOPS min 40.10 med 40.12 max 40.13, checksum d57f65c71a480000
+FREQ 2800
+VAR final r1 h_half_sg32_ilp48_SV variants2_bmg_final.bin h_half_sg32_ilp48_SV dev1 iters 260416: TFLOPS min 44.65 med 44.65 max 44.67, checksum d57f65c71a480000
+FREQ 2800
+VAR stock r1 h_half_sg32_ilp48_VS variants2_bmg.bin h_half_sg32_ilp48_VS dev1 iters 260416: TFLOPS min 45.21 med 45.22 max 45.23, checksum d57f65c71a480000
+FREQ 0
+VAR final r1 h_half_sg32_ilp48_VS variants2_bmg_final.bin h_half_sg32_ilp48_VS dev1 iters 260416: TFLOPS min 44.76 med 44.77 max 44.78, checksum d57f65c71a480000
+FREQ 2800
+FMA2VS final r2 fma2vs_final/k_bmg.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 45.87 med 45.87 max 45.87, out[0]=0x4800 checksum e0863e5200000000
+FREQ 0
+FMA2VS stock r2 fma2vs_stock/k_bmg.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 34.89 med 34.89 max 34.90, out[0]=0x4800 checksum e0863e5200000000
+FREQ 0
+FMA2 final r2 fma2_final/k_bmg.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 45.87 med 45.87 max 45.87, out[0]=0x4800 checksum e0863e5200000000
+PRB final r2 k_half_sg16_ilp4_SS probe_bmg_final.bin k_half_sg16_ilp4_SS dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp4_SS probe_bmg.bin k_half_sg16_ilp4_SS dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp4_SS_pad probe_bmg_final.bin k_half_sg16_ilp4_SS_pad dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp4_SS_pad probe_bmg.bin k_half_sg16_ilp4_SS_pad dev1 iters 6250000: TFLOPS min 21.70 med 21.70 max 21.70, checksum be28678481880000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp4_SV probe_bmg_final.bin k_half_sg16_ilp4_SV dev1 iters 6250000: TFLOPS min 22.85 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp4_SV probe_bmg.bin k_half_sg16_ilp4_SV dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp4_SV_pad probe_bmg_final.bin k_half_sg16_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 22.85 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp4_SV_pad probe_bmg.bin k_half_sg16_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 21.80 med 21.80 max 21.81, checksum be28678481880000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp4_VV probe_bmg_final.bin k_half_sg16_ilp4_VV dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp4_VV probe_bmg.bin k_half_sg16_ilp4_VV dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp4_VV_pad probe_bmg_final.bin k_half_sg16_ilp4_VV_pad dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 0
+PRB stock r2 k_half_sg16_ilp4_VV_pad probe_bmg.bin k_half_sg16_ilp4_VV_pad dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp4_VS probe_bmg_final.bin k_half_sg16_ilp4_VS dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp4_VS probe_bmg.bin k_half_sg16_ilp4_VS dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp4_VS_pad probe_bmg_final.bin k_half_sg16_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp4_VS_pad probe_bmg.bin k_half_sg16_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 22.44 med 22.45 max 22.45, checksum be28678481880000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp8_SS probe_bmg_final.bin k_half_sg16_ilp8_SS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp8_SS probe_bmg.bin k_half_sg16_ilp8_SS dev1 iters 3125000: TFLOPS min 17.42 med 17.43 max 18.42, checksum d8670431f2900000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp8_SS_pad probe_bmg_final.bin k_half_sg16_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp8_SS_pad probe_bmg.bin k_half_sg16_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 22.59 med 22.63 max 22.64, checksum d8670431f2900000
+FREQ 0
+PRB final r2 k_half_sg16_ilp8_SV probe_bmg_final.bin k_half_sg16_ilp8_SV dev1 iters 3125000: TFLOPS min 22.75 med 22.80 max 22.89, checksum d8670431f2900000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp8_SV probe_bmg.bin k_half_sg16_ilp8_SV dev1 iters 3125000: TFLOPS min 22.74 med 22.75 max 22.76, checksum d8670431f2900000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp8_SV_pad probe_bmg_final.bin k_half_sg16_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 22.75 med 22.75 max 22.80, checksum d8670431f2900000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp8_SV_pad probe_bmg.bin k_half_sg16_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 22.40 med 22.40 max 22.41, checksum d8670431f2900000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp8_VV probe_bmg_final.bin k_half_sg16_ilp8_VV dev1 iters 3125000: TFLOPS min 18.75 med 18.75 max 19.91, checksum d8670431f2900000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp8_VV probe_bmg.bin k_half_sg16_ilp8_VV dev1 iters 3125000: TFLOPS min 19.91 med 19.91 max 20.08, checksum d8670431f2900000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp8_VV_pad probe_bmg_final.bin k_half_sg16_ilp8_VV_pad dev1 iters 3125000: TFLOPS min 19.78 med 19.91 max 19.91, checksum d8670431f2900000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp8_VV_pad probe_bmg.bin k_half_sg16_ilp8_VV_pad dev1 iters 3125000: TFLOPS min 19.90 med 19.91 max 21.06, checksum d8670431f2900000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp8_VS probe_bmg_final.bin k_half_sg16_ilp8_VS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp8_VS probe_bmg.bin k_half_sg16_ilp8_VS dev1 iters 3125000: TFLOPS min 17.42 med 17.42 max 18.43, checksum d8670431f2900000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp8_VS_pad probe_bmg_final.bin k_half_sg16_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp8_VS_pad probe_bmg.bin k_half_sg16_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.77 med 22.77 max 22.79, checksum d8670431f2900000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp16_SS probe_bmg_final.bin k_half_sg16_ilp16_SS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp16_SS probe_bmg.bin k_half_sg16_ilp16_SS dev1 iters 1562500: TFLOPS min 21.99 med 21.99 max 21.99, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp16_SS_pad probe_bmg_final.bin k_half_sg16_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp16_SS_pad probe_bmg.bin k_half_sg16_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 22.28 med 22.34 max 22.36, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp16_SV probe_bmg_final.bin k_half_sg16_ilp16_SV dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp16_SV probe_bmg.bin k_half_sg16_ilp16_SV dev1 iters 1562500: TFLOPS min 22.41 med 22.41 max 22.41, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp16_SV_pad probe_bmg_final.bin k_half_sg16_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp16_SV_pad probe_bmg.bin k_half_sg16_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 20.04 med 20.04 max 20.04, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp16_VV probe_bmg_final.bin k_half_sg16_ilp16_VV dev1 iters 1562500: TFLOPS min 22.40 med 22.41 max 22.41, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp16_VV probe_bmg.bin k_half_sg16_ilp16_VV dev1 iters 1562500: TFLOPS min 22.39 med 22.40 max 22.41, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp16_VV_pad probe_bmg_final.bin k_half_sg16_ilp16_VV_pad dev1 iters 1562500: TFLOPS min 22.24 med 22.24 max 22.24, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp16_VV_pad probe_bmg.bin k_half_sg16_ilp16_VV_pad dev1 iters 1562500: TFLOPS min 22.24 med 22.24 max 22.24, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp16_VS probe_bmg_final.bin k_half_sg16_ilp16_VS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 0
+PRB stock r2 k_half_sg16_ilp16_VS probe_bmg.bin k_half_sg16_ilp16_VS dev1 iters 1562500: TFLOPS min 21.99 med 21.99 max 21.99, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r2 k_half_sg16_ilp16_VS_pad probe_bmg_final.bin k_half_sg16_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r2 k_half_sg16_ilp16_VS_pad probe_bmg.bin k_half_sg16_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 22.38 med 22.38 max 22.38, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r2 k_float_sg16_ilp4_SV probe_bmg_final.bin k_float_sg16_ilp4_SV dev1 iters 6250000: TFLOPS min 19.68 med 19.68 max 19.68, checksum 1cc644adff800000
+FREQ 2800
+PRB stock r2 k_float_sg16_ilp4_SV probe_bmg.bin k_float_sg16_ilp4_SV dev1 iters 6250000: TFLOPS min 16.06 med 16.06 max 16.08, checksum 1cc644adff800000
+FREQ 2800
+PRB final r2 k_float_sg16_ilp4_VS probe_bmg_final.bin k_float_sg16_ilp4_VS dev1 iters 6250000: TFLOPS min 19.04 med 19.05 max 19.05, checksum 1cc644adff800000
+FREQ 2800
+PRB stock r2 k_float_sg16_ilp4_VS probe_bmg.bin k_float_sg16_ilp4_VS dev1 iters 6250000: TFLOPS min 19.04 med 19.04 max 19.05, checksum 1cc644adff800000
+FREQ 2800
+PRB final r2 k_float_sg16_ilp4_VS_pad probe_bmg_final.bin k_float_sg16_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 19.68 med 19.68 max 19.68, checksum 1cc644adff800000
+FREQ 2800
+PRB stock r2 k_float_sg16_ilp4_VS_pad probe_bmg.bin k_float_sg16_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 18.68 med 18.69 max 18.69, checksum 1cc644adff800000
+FREQ 2800
+PRB final r2 k_float_sg16_ilp8_SS probe_bmg_final.bin k_float_sg16_ilp8_SS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r2 k_float_sg16_ilp8_SS probe_bmg.bin k_float_sg16_ilp8_SS dev1 iters 3125000: TFLOPS min 22.91 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB final r2 k_float_sg16_ilp8_SS_pad probe_bmg_final.bin k_float_sg16_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 22.92 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r2 k_float_sg16_ilp8_SS_pad probe_bmg.bin k_float_sg16_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 22.87 med 22.87 max 22.87, checksum 29194aa189020000
+FREQ 0
+PRB final r2 k_float_sg16_ilp8_SV probe_bmg_final.bin k_float_sg16_ilp8_SV dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r2 k_float_sg16_ilp8_SV probe_bmg.bin k_float_sg16_ilp8_SV dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB final r2 k_float_sg16_ilp8_SV_pad probe_bmg_final.bin k_float_sg16_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r2 k_float_sg16_ilp8_SV_pad probe_bmg.bin k_float_sg16_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 20.05 med 20.06 max 20.07, checksum 29194aa189020000
+FREQ 2800
+PRB final r2 k_float_sg16_ilp8_VS probe_bmg_final.bin k_float_sg16_ilp8_VS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r2 k_float_sg16_ilp8_VS probe_bmg.bin k_float_sg16_ilp8_VS dev1 iters 3125000: TFLOPS min 21.05 med 21.06 max 21.08, checksum 29194aa189020000
+FREQ 2800
+PRB final r2 k_float_sg16_ilp8_VS_pad probe_bmg_final.bin k_float_sg16_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r2 k_float_sg16_ilp8_VS_pad probe_bmg.bin k_float_sg16_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB final r2 k_float_sg16_ilp16_SS probe_bmg_final.bin k_float_sg16_ilp16_SS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r2 k_float_sg16_ilp16_SS probe_bmg.bin k_float_sg16_ilp16_SS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB final r2 k_float_sg16_ilp16_SS_pad probe_bmg_final.bin k_float_sg16_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r2 k_float_sg16_ilp16_SS_pad probe_bmg.bin k_float_sg16_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB final r2 k_float_sg16_ilp16_SV probe_bmg_final.bin k_float_sg16_ilp16_SV dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r2 k_float_sg16_ilp16_SV probe_bmg.bin k_float_sg16_ilp16_SV dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB final r2 k_float_sg16_ilp16_SV_pad probe_bmg_final.bin k_float_sg16_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r2 k_float_sg16_ilp16_SV_pad probe_bmg.bin k_float_sg16_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 20.97 med 20.97 max 20.97, checksum 31195d7568020000
+FREQ 2633
+PRB final r2 k_float_sg16_ilp16_VS probe_bmg_final.bin k_float_sg16_ilp16_VS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r2 k_float_sg16_ilp16_VS probe_bmg.bin k_float_sg16_ilp16_VS dev1 iters 1562500: TFLOPS min 21.83 med 21.84 max 21.84, checksum 31195d7568020000
+FREQ 2800
+PRB final r2 k_float_sg16_ilp16_VS_pad probe_bmg_final.bin k_float_sg16_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r2 k_float_sg16_ilp16_VS_pad probe_bmg.bin k_float_sg16_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 22.79 med 22.79 max 22.80, checksum 31195d7568020000
+FREQ 2800
+PRB final r2 k_half_sg32_ilp4_SV probe_bmg_final.bin k_half_sg32_ilp4_SV dev1 iters 6250000: TFLOPS min 45.45 med 45.50 max 45.51, checksum 91d3cb0903100000
+FREQ 0
+PRB stock r2 k_half_sg32_ilp4_SV probe_bmg.bin k_half_sg32_ilp4_SV dev1 iters 6250000: TFLOPS min 42.32 med 42.42 max 42.53, checksum 91d3cb0903100000
+FREQ 2800
+PRB final r2 k_half_sg32_ilp4_SV_pad probe_bmg_final.bin k_half_sg32_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 45.56 med 45.71 max 45.78, checksum 91d3cb0903100000
+FREQ 2800
+PRB stock r2 k_half_sg32_ilp4_SV_pad probe_bmg.bin k_half_sg32_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 45.70 med 45.71 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+PRB final r2 k_half_sg32_ilp4_VS probe_bmg_final.bin k_half_sg32_ilp4_VS dev1 iters 6250000: TFLOPS min 45.78 med 45.86 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+PRB stock r2 k_half_sg32_ilp4_VS probe_bmg.bin k_half_sg32_ilp4_VS dev1 iters 6250000: TFLOPS min 45.69 med 45.86 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+PRB final r2 k_half_sg32_ilp4_VS_pad probe_bmg_final.bin k_half_sg32_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 45.52 med 45.78 max 45.78, checksum 91d3cb0903100000
+FREQ 2800
+PRB stock r2 k_half_sg32_ilp4_VS_pad probe_bmg.bin k_half_sg32_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 42.76 med 42.78 max 42.78, checksum 91d3cb0903100000
+FREQ 2800
+PRB final r2 k_half_sg32_ilp8_SS probe_bmg_final.bin k_half_sg32_ilp8_SS dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r2 k_half_sg32_ilp8_SS probe_bmg.bin k_half_sg32_ilp8_SS dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB final r2 k_half_sg32_ilp8_SS_pad probe_bmg_final.bin k_half_sg32_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r2 k_half_sg32_ilp8_SS_pad probe_bmg.bin k_half_sg32_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB final r2 k_half_sg32_ilp8_SV probe_bmg_final.bin k_half_sg32_ilp8_SV dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2633
+PRB stock r2 k_half_sg32_ilp8_SV probe_bmg.bin k_half_sg32_ilp8_SV dev1 iters 3125000: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB final r2 k_half_sg32_ilp8_SV_pad probe_bmg_final.bin k_half_sg32_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r2 k_half_sg32_ilp8_SV_pad probe_bmg.bin k_half_sg32_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 35.06 med 35.22 max 35.22, checksum 12e04063e5200000
+FREQ 2800
+PRB final r2 k_half_sg32_ilp8_VS probe_bmg_final.bin k_half_sg32_ilp8_VS dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r2 k_half_sg32_ilp8_VS probe_bmg.bin k_half_sg32_ilp8_VS dev1 iters 3125000: TFLOPS min 41.68 med 41.70 max 41.72, checksum 12e04063e5200000
+FREQ 2800
+PRB final r2 k_half_sg32_ilp8_VS_pad probe_bmg_final.bin k_half_sg32_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r2 k_half_sg32_ilp8_VS_pad probe_bmg.bin k_half_sg32_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB final r2 k_half_sg32_ilp16_SS probe_bmg_final.bin k_half_sg32_ilp16_SS dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r2 k_half_sg32_ilp16_SS probe_bmg.bin k_half_sg32_ilp16_SS dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r2 k_half_sg32_ilp16_SS_pad probe_bmg_final.bin k_half_sg32_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r2 k_half_sg32_ilp16_SS_pad probe_bmg.bin k_half_sg32_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r2 k_half_sg32_ilp16_SV probe_bmg_final.bin k_half_sg32_ilp16_SV dev1 iters 1562500: TFLOPS min 45.87 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r2 k_half_sg32_ilp16_SV probe_bmg.bin k_half_sg32_ilp16_SV dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r2 k_half_sg32_ilp16_SV_pad probe_bmg_final.bin k_half_sg32_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r2 k_half_sg32_ilp16_SV_pad probe_bmg.bin k_half_sg32_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 37.63 med 37.63 max 37.63, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r2 k_half_sg32_ilp16_VS probe_bmg_final.bin k_half_sg32_ilp16_VS dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r2 k_half_sg32_ilp16_VS probe_bmg.bin k_half_sg32_ilp16_VS dev1 iters 1562500: TFLOPS min 42.49 med 42.51 max 42.53, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r2 k_half_sg32_ilp16_VS_pad probe_bmg_final.bin k_half_sg32_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r2 k_half_sg32_ilp16_VS_pad probe_bmg.bin k_half_sg32_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r2 k_float_sg32_ilp4_SV_pad probe_bmg_final.bin k_float_sg32_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 22.81 med 22.81 max 22.81, checksum 1195095bff000000
+FREQ 2633
+PRB stock r2 k_float_sg32_ilp4_SV_pad probe_bmg.bin k_float_sg32_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 19.62 med 19.63 max 19.63, checksum 1195095bff000000
+FREQ 2800
+PRB final r2 k_float_sg32_ilp4_VS probe_bmg_final.bin k_float_sg32_ilp4_VS dev1 iters 6250000: TFLOPS min 22.82 med 22.83 max 22.87, checksum 1195095bff000000
+FREQ 2800
+PRB stock r2 k_float_sg32_ilp4_VS probe_bmg.bin k_float_sg32_ilp4_VS dev1 iters 6250000: TFLOPS min 22.79 med 22.83 max 22.86, checksum 1195095bff000000
+FREQ 2800
+PRB final r2 k_float_sg32_ilp4_VS_pad probe_bmg_final.bin k_float_sg32_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 22.81 med 22.82 max 22.83, checksum 1195095bff000000
+FREQ 0
+PRB stock r2 k_float_sg32_ilp4_VS_pad probe_bmg.bin k_float_sg32_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 22.77 med 22.79 max 22.80, checksum 1195095bff000000
+FREQ 2800
+PRB final r2 k_float_sg32_ilp8_SV_pad probe_bmg_final.bin k_float_sg32_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 22.90 med 22.92 max 22.93, checksum 7681734312040000
+FREQ 2800
+PRB stock r2 k_float_sg32_ilp8_SV_pad probe_bmg.bin k_float_sg32_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 20.67 med 20.67 max 20.68, checksum 7681734312040000
+FREQ 2800
+PRB final r2 k_float_sg32_ilp8_VS probe_bmg_final.bin k_float_sg32_ilp8_VS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 2800
+PRB stock r2 k_float_sg32_ilp8_VS probe_bmg.bin k_float_sg32_ilp8_VS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 0
+PRB final r2 k_float_sg32_ilp8_VS_pad probe_bmg_final.bin k_float_sg32_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 2800
+PRB stock r2 k_float_sg32_ilp8_VS_pad probe_bmg.bin k_float_sg32_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 2800
+PRB final r2 k_float_sg32_ilp16_SV_pad probe_bmg_final.bin k_float_sg32_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum c0b298ead0040000
+FREQ 2800
+PRB stock r2 k_float_sg32_ilp16_SV_pad probe_bmg.bin k_float_sg32_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 22.18 med 22.23 max 22.23, checksum c0b298ead0040000
+FREQ 2800
+PRB final r2 k_float_sg32_ilp16_VS probe_bmg_final.bin k_float_sg32_ilp16_VS dev1 iters 1562500: TFLOPS min 22.58 med 22.58 max 22.58, checksum c0b298ead0040000
+FREQ 2800
+PRB stock r2 k_float_sg32_ilp16_VS probe_bmg.bin k_float_sg32_ilp16_VS dev1 iters 1562500: TFLOPS min 21.59 med 21.59 max 21.59, checksum c0b298ead0040000
+FREQ 2800
+REG final r2 lid_mad regress_bmg_final.bin lid_mad dev1 iters 1000000: TFLOPS min 13.028 med 13.038 max 13.075, checksum 29db5d816efc0000
+FREQ 2800
+REG stock r2 lid_mad regress_bmg.bin lid_mad dev1 iters 1000000: TFLOPS min 13.089 med 13.093 max 13.094, checksum 29db5d816efc0000
+FREQ 2800
+REG final r2 saxpy_loop regress_bmg_final.bin saxpy_loop dev1 iters 200000: TFLOPS min 2.301 med 2.309 max 2.325, checksum 33ff1e9404d00000
+FREQ 2800
+REG stock r2 saxpy_loop regress_bmg.bin saxpy_loop dev1 iters 200000: TFLOPS min 2.176 med 2.182 max 2.188, checksum 33ff1e9404d00000
+FREQ 2800
+REG final r2 horner regress_bmg_final.bin horner dev1 iters 200000: TFLOPS min 22.331 med 22.749 max 22.906, checksum 3370ddaa0b140000
+FREQ 2800
+REG stock r2 horner regress_bmg.bin horner dev1 iters 200000: TFLOPS min 20.879 med 21.088 max 21.188, checksum 3370ddaa0b140000
+FREQ 2800
+REG final r2 dfma16 regress_bmg_final.bin dfma16 dev1 iters 50000: TFLOPS min 1.430 med 1.430 max 1.430, checksum 15b1dcfe38400000
+FREQ 2633
+REG stock r2 dfma16 regress_bmg.bin dfma16 dev1 iters 50000: TFLOPS min 1.428 med 1.428 max 1.428, checksum 15b1dcfe38400000
+FREQ 2800
+VAR final r2 k_half_sg16_ilp4_SV variants_bmg_final.bin k_half_sg16_ilp4_SV dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum be28678481880000
+FREQ 2800
+VAR stock r2 k_half_sg16_ilp4_SV variants_bmg.bin k_half_sg16_ilp4_SV dev1 iters 1562500: TFLOPS min 21.91 med 21.91 max 21.91, checksum be28678481880000
+FREQ 2800
+VAR final r2 k_half_sg16_ilp4_VS variants_bmg_final.bin k_half_sg16_ilp4_VS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum be28678481880000
+FREQ 2800
+VAR stock r2 k_half_sg16_ilp4_VS variants_bmg.bin k_half_sg16_ilp4_VS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum be28678481880000
+FREQ 2800
+VAR final r2 k_half_sg16_ilp8_SV variants_bmg_final.bin k_half_sg16_ilp8_SV dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+VAR stock r2 k_half_sg16_ilp8_SV variants_bmg.bin k_half_sg16_ilp8_SV dev1 iters 781250: TFLOPS min 22.31 med 22.31 max 22.32, checksum d8670431f2900000
+FREQ 2800
+VAR final r2 k_half_sg16_ilp8_VS variants_bmg_final.bin k_half_sg16_ilp8_VS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+VAR stock r2 k_half_sg16_ilp8_VS variants_bmg.bin k_half_sg16_ilp8_VS dev1 iters 781250: TFLOPS min 20.06 med 20.48 max 20.49, checksum d8670431f2900000
+FREQ 2633
+VAR final r2 k_half_sg16_ilp8_SS variants_bmg_final.bin k_half_sg16_ilp8_SS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+VAR stock r2 k_half_sg16_ilp8_SS variants_bmg.bin k_half_sg16_ilp8_SS dev1 iters 781250: TFLOPS min 22.67 med 22.67 max 22.67, checksum d8670431f2900000
+FREQ 2800
+VAR final r2 k_half_sg16_ilp16_SV variants_bmg_final.bin k_half_sg16_ilp16_SV dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+VAR stock r2 k_half_sg16_ilp16_SV variants_bmg.bin k_half_sg16_ilp16_SV dev1 iters 390625: TFLOPS min 22.75 med 22.76 max 22.76, checksum f2a5a0df63980000
+FREQ 2800
+VAR final r2 k_half_sg16_ilp16_VS variants_bmg_final.bin k_half_sg16_ilp16_VS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+VAR stock r2 k_half_sg16_ilp16_VS variants_bmg.bin k_half_sg16_ilp16_VS dev1 iters 390625: TFLOPS min 20.35 med 20.65 max 20.82, checksum f2a5a0df63980000
+FREQ 2800
+VAR final r2 k_half_sg16_ilp16_SS variants_bmg_final.bin k_half_sg16_ilp16_SS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+VAR stock r2 k_half_sg16_ilp16_SS variants_bmg.bin k_half_sg16_ilp16_SS dev1 iters 390625: TFLOPS min 22.80 med 22.80 max 22.80, checksum f2a5a0df63980000
+FREQ 2800
+VAR final r2 k_float_sg16_ilp4_SV variants_bmg_final.bin k_float_sg16_ilp4_SV dev1 iters 1562500: TFLOPS min 22.70 med 22.70 max 22.70, checksum 1cc644adff800000
+FREQ 2800
+VAR stock r2 k_float_sg16_ilp4_SV variants_bmg.bin k_float_sg16_ilp4_SV dev1 iters 1562500: TFLOPS min 18.18 med 18.18 max 18.18, checksum 1cc644adff800000
+FREQ 2800
+VAR final r2 k_float_sg16_ilp4_VS variants_bmg_final.bin k_float_sg16_ilp4_VS dev1 iters 1562500: TFLOPS min 22.65 med 22.65 max 22.65, checksum 1cc644adff800000
+FREQ 2800
+VAR stock r2 k_float_sg16_ilp4_VS variants_bmg.bin k_float_sg16_ilp4_VS dev1 iters 1562500: TFLOPS min 22.65 med 22.65 max 22.65, checksum 1cc644adff800000
+FREQ 2800
+VAR final r2 k_float_sg16_ilp8_SV variants_bmg_final.bin k_float_sg16_ilp8_SV dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+VAR stock r2 k_float_sg16_ilp8_SV variants_bmg.bin k_float_sg16_ilp8_SV dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+VAR final r2 k_float_sg16_ilp8_SS variants_bmg_final.bin k_float_sg16_ilp8_SS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+VAR stock r2 k_float_sg16_ilp8_SS variants_bmg.bin k_float_sg16_ilp8_SS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+VAR final r2 k_float_sg16_ilp16_SV variants_bmg_final.bin k_float_sg16_ilp16_SV dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+VAR stock r2 k_float_sg16_ilp16_SV variants_bmg.bin k_float_sg16_ilp16_SV dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+VAR final r2 k_float_sg16_ilp16_SS variants_bmg_final.bin k_float_sg16_ilp16_SS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+VAR stock r2 k_float_sg16_ilp16_SS variants_bmg.bin k_float_sg16_ilp16_SS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+VAR final r2 k_half_sg32_ilp4_SV variants_bmg_final.bin k_half_sg32_ilp4_SV dev1 iters 1562500: TFLOPS min 45.87 med 45.87 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+VAR stock r2 k_half_sg32_ilp4_SV variants_bmg.bin k_half_sg32_ilp4_SV dev1 iters 1562500: TFLOPS min 45.68 med 45.69 max 45.69, checksum 91d3cb0903100000
+FREQ 2800
+VAR final r2 k_half_sg32_ilp8_SV variants_bmg_final.bin k_half_sg32_ilp8_SV dev1 iters 781250: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2633
+VAR stock r2 k_half_sg32_ilp8_SV variants_bmg.bin k_half_sg32_ilp8_SV dev1 iters 781250: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+VAR final r2 k_half_sg32_ilp8_VS variants_bmg_final.bin k_half_sg32_ilp8_VS dev1 iters 781250: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+VAR stock r2 k_half_sg32_ilp8_VS variants_bmg.bin k_half_sg32_ilp8_VS dev1 iters 781250: TFLOPS min 34.86 med 34.88 max 34.90, checksum 12e04063e5200000
+FREQ 2800
+VAR final r2 k_half_sg32_ilp8_SS variants_bmg_final.bin k_half_sg32_ilp8_SS dev1 iters 781250: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+VAR stock r2 k_half_sg32_ilp8_SS variants_bmg.bin k_half_sg32_ilp8_SS dev1 iters 781250: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+VAR final r2 k_half_sg32_ilp16_SV variants_bmg_final.bin k_half_sg32_ilp16_SV dev1 iters 390625: TFLOPS min 45.87 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR stock r2 k_half_sg32_ilp16_SV variants_bmg.bin k_half_sg32_ilp16_SV dev1 iters 390625: TFLOPS min 45.87 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR final r2 k_half_sg32_ilp16_VS variants_bmg_final.bin k_half_sg32_ilp16_VS dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR stock r2 k_half_sg32_ilp16_VS variants_bmg.bin k_half_sg32_ilp16_VS dev1 iters 390625: TFLOPS min 44.84 med 44.84 max 44.84, checksum 93ecb5bec7300000
+FREQ 2633
+VAR final r2 k_half_sg32_ilp16_SS variants_bmg_final.bin k_half_sg32_ilp16_SS dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR stock r2 k_half_sg32_ilp16_SS variants_bmg.bin k_half_sg32_ilp16_SS dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR final r2 k_float_sg32_ilp4_VS variants_bmg_final.bin k_float_sg32_ilp4_VS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 1195095bff000000
+FREQ 2800
+VAR stock r2 k_float_sg32_ilp4_VS variants_bmg.bin k_float_sg32_ilp4_VS dev1 iters 1562500: TFLOPS min 19.28 med 19.28 max 19.28, checksum 1195095bff000000
+FREQ 2800
+VAR final r2 k_float_sg32_ilp8_VS variants_bmg_final.bin k_float_sg32_ilp8_VS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 0
+VAR stock r2 k_float_sg32_ilp8_VS variants_bmg.bin k_float_sg32_ilp8_VS dev1 iters 781250: TFLOPS min 20.79 med 20.79 max 20.79, checksum 7681734312040000
+FREQ 2800
+VAR final r2 k_float_sg32_ilp16_VS variants_bmg_final.bin k_float_sg32_ilp16_VS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum c0b298ead0040000
+FREQ 2800
+VAR stock r2 k_float_sg32_ilp16_VS variants_bmg.bin k_float_sg32_ilp16_VS dev1 iters 390625: TFLOPS min 22.89 med 22.89 max 22.89, checksum c0b298ead0040000
+FREQ 2800
+VAR final r2 h_float_sg16_ilp32_SV variants2_bmg_final.bin h_float_sg16_ilp32_SV dev1 iters 390625: TFLOPS min 22.90 med 22.91 max 22.91, checksum 3d6c6368f1840000
+FREQ 2800
+VAR stock r2 h_float_sg16_ilp32_SV variants2_bmg.bin h_float_sg16_ilp32_SV dev1 iters 390625: TFLOPS min 22.90 med 22.91 max 22.91, checksum 3d6c6368f1840000
+FREQ 2800
+VAR final r2 h_float_sg16_ilp48_VS variants2_bmg_final.bin h_float_sg16_ilp48_VS dev1 iters 260416: TFLOPS min 22.93 med 22.93 max 22.93, checksum c16c6cd2e1040000
+FREQ 2800
+VAR stock r2 h_float_sg16_ilp48_VS variants2_bmg.bin h_float_sg16_ilp48_VS dev1 iters 260416: TFLOPS min 22.64 med 22.64 max 22.65, checksum c16c6cd2e1040000
+FREQ 2800
+VAR final r2 h_half_sg32_ilp32_SV variants2_bmg_final.bin h_half_sg32_ilp32_SV dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 14f92b19a9400000
+FREQ 2800
+VAR stock r2 h_half_sg32_ilp32_SV variants2_bmg.bin h_half_sg32_ilp32_SV dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 14f92b19a9400000
+FREQ 2800
+VAR final r2 h_half_sg32_ilp32_VS variants2_bmg_final.bin h_half_sg32_ilp32_VS dev1 iters 390625: TFLOPS min 45.87 med 45.87 max 45.87, checksum 14f92b19a9400000
+FREQ 2800
+VAR stock r2 h_half_sg32_ilp32_VS variants2_bmg.bin h_half_sg32_ilp32_VS dev1 iters 390625: TFLOPS min 44.15 med 44.16 max 44.16, checksum 14f92b19a9400000
+FREQ 2800
+VAR final r2 h_half_sg32_ilp48_SV variants2_bmg_final.bin h_half_sg32_ilp48_SV dev1 iters 260416: TFLOPS min 44.64 med 44.65 max 44.68, checksum d57f65c71a480000
+FREQ 2800
+VAR stock r2 h_half_sg32_ilp48_SV variants2_bmg.bin h_half_sg32_ilp48_SV dev1 iters 260416: TFLOPS min 40.10 med 40.11 max 40.12, checksum d57f65c71a480000
+FREQ 2800
+VAR final r2 h_half_sg32_ilp48_VS variants2_bmg_final.bin h_half_sg32_ilp48_VS dev1 iters 260416: TFLOPS min 44.76 med 44.76 max 44.77, checksum d57f65c71a480000
+FREQ 2800
+VAR stock r2 h_half_sg32_ilp48_VS variants2_bmg.bin h_half_sg32_ilp48_VS dev1 iters 260416: TFLOPS min 45.19 med 45.22 max 45.22, checksum d57f65c71a480000
+FREQ 2800
+FMA2VS stock r3 fma2vs_stock/k_bmg.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 34.89 med 34.90 max 34.90, out[0]=0x4800 checksum e0863e5200000000
+FREQ 2800
+FMA2VS final r3 fma2vs_final/k_bmg.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 45.87 med 45.87 max 45.87, out[0]=0x4800 checksum e0863e5200000000
+FREQ 2800
+FMA2 final r3 fma2_final/k_bmg.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 45.87 med 45.87 max 45.87, out[0]=0x4800 checksum e0863e5200000000
+PRB stock r3 k_half_sg16_ilp4_SS probe_bmg.bin k_half_sg16_ilp4_SS dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 0
+PRB final r3 k_half_sg16_ilp4_SS probe_bmg_final.bin k_half_sg16_ilp4_SS dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB stock r3 k_half_sg16_ilp4_SS_pad probe_bmg.bin k_half_sg16_ilp4_SS_pad dev1 iters 6250000: TFLOPS min 21.70 med 21.70 max 21.70, checksum be28678481880000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp4_SS_pad probe_bmg_final.bin k_half_sg16_ilp4_SS_pad dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB stock r3 k_half_sg16_ilp4_SV probe_bmg.bin k_half_sg16_ilp4_SV dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp4_SV probe_bmg_final.bin k_half_sg16_ilp4_SV dev1 iters 6250000: TFLOPS min 22.85 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB stock r3 k_half_sg16_ilp4_SV_pad probe_bmg.bin k_half_sg16_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 21.80 med 21.80 max 21.80, checksum be28678481880000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp4_SV_pad probe_bmg_final.bin k_half_sg16_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 22.85 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2633
+PRB stock r3 k_half_sg16_ilp4_VV probe_bmg.bin k_half_sg16_ilp4_VV dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp4_VV probe_bmg_final.bin k_half_sg16_ilp4_VV dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB stock r3 k_half_sg16_ilp4_VV_pad probe_bmg.bin k_half_sg16_ilp4_VV_pad dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp4_VV_pad probe_bmg_final.bin k_half_sg16_ilp4_VV_pad dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB stock r3 k_half_sg16_ilp4_VS probe_bmg.bin k_half_sg16_ilp4_VS dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp4_VS probe_bmg_final.bin k_half_sg16_ilp4_VS dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2633
+PRB stock r3 k_half_sg16_ilp4_VS_pad probe_bmg.bin k_half_sg16_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 22.44 med 22.45 max 22.45, checksum be28678481880000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp4_VS_pad probe_bmg_final.bin k_half_sg16_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB stock r3 k_half_sg16_ilp8_SS probe_bmg.bin k_half_sg16_ilp8_SS dev1 iters 3125000: TFLOPS min 17.42 med 17.45 max 17.56, checksum d8670431f2900000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp8_SS probe_bmg_final.bin k_half_sg16_ilp8_SS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2633
+PRB stock r3 k_half_sg16_ilp8_SS_pad probe_bmg.bin k_half_sg16_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 22.53 med 22.55 max 22.66, checksum d8670431f2900000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp8_SS_pad probe_bmg_final.bin k_half_sg16_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+PRB stock r3 k_half_sg16_ilp8_SV probe_bmg.bin k_half_sg16_ilp8_SV dev1 iters 3125000: TFLOPS min 22.75 med 22.75 max 22.75, checksum d8670431f2900000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp8_SV probe_bmg_final.bin k_half_sg16_ilp8_SV dev1 iters 3125000: TFLOPS min 22.75 med 22.80 max 22.93, checksum d8670431f2900000
+FREQ 2800
+PRB stock r3 k_half_sg16_ilp8_SV_pad probe_bmg.bin k_half_sg16_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 22.38 med 22.40 max 22.41, checksum d8670431f2900000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp8_SV_pad probe_bmg_final.bin k_half_sg16_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 22.75 med 22.75 max 22.80, checksum d8670431f2900000
+FREQ 2800
+PRB stock r3 k_half_sg16_ilp8_VV probe_bmg.bin k_half_sg16_ilp8_VV dev1 iters 3125000: TFLOPS min 19.75 med 20.08 max 21.22, checksum d8670431f2900000
+FREQ 2633
+PRB final r3 k_half_sg16_ilp8_VV probe_bmg_final.bin k_half_sg16_ilp8_VV dev1 iters 3125000: TFLOPS min 19.92 med 20.08 max 20.08, checksum d8670431f2900000
+FREQ 2800
+PRB stock r3 k_half_sg16_ilp8_VV_pad probe_bmg.bin k_half_sg16_ilp8_VV_pad dev1 iters 3125000: TFLOPS min 19.75 med 21.06 max 21.41, checksum d8670431f2900000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp8_VV_pad probe_bmg_final.bin k_half_sg16_ilp8_VV_pad dev1 iters 3125000: TFLOPS min 19.91 med 20.07 max 21.22, checksum d8670431f2900000
+FREQ 2800
+PRB stock r3 k_half_sg16_ilp8_VS probe_bmg.bin k_half_sg16_ilp8_VS dev1 iters 3125000: TFLOPS min 17.41 med 17.43 max 18.09, checksum d8670431f2900000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp8_VS probe_bmg_final.bin k_half_sg16_ilp8_VS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 0
+PRB stock r3 k_half_sg16_ilp8_VS_pad probe_bmg.bin k_half_sg16_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.77 med 22.77 max 22.78, checksum d8670431f2900000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp8_VS_pad probe_bmg_final.bin k_half_sg16_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.91 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+PRB stock r3 k_half_sg16_ilp16_SS probe_bmg.bin k_half_sg16_ilp16_SS dev1 iters 1562500: TFLOPS min 21.99 med 21.99 max 21.99, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp16_SS probe_bmg_final.bin k_half_sg16_ilp16_SS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r3 k_half_sg16_ilp16_SS_pad probe_bmg.bin k_half_sg16_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 22.30 med 22.30 max 22.33, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp16_SS_pad probe_bmg_final.bin k_half_sg16_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r3 k_half_sg16_ilp16_SV probe_bmg.bin k_half_sg16_ilp16_SV dev1 iters 1562500: TFLOPS min 22.40 med 22.40 max 22.41, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp16_SV probe_bmg_final.bin k_half_sg16_ilp16_SV dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2633
+PRB stock r3 k_half_sg16_ilp16_SV_pad probe_bmg.bin k_half_sg16_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 20.04 med 20.04 max 20.04, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp16_SV_pad probe_bmg_final.bin k_half_sg16_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r3 k_half_sg16_ilp16_VV probe_bmg.bin k_half_sg16_ilp16_VV dev1 iters 1562500: TFLOPS min 22.39 med 22.40 max 22.41, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp16_VV probe_bmg_final.bin k_half_sg16_ilp16_VV dev1 iters 1562500: TFLOPS min 22.39 med 22.40 max 22.41, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r3 k_half_sg16_ilp16_VV_pad probe_bmg.bin k_half_sg16_ilp16_VV_pad dev1 iters 1562500: TFLOPS min 22.24 med 22.24 max 22.24, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp16_VV_pad probe_bmg_final.bin k_half_sg16_ilp16_VV_pad dev1 iters 1562500: TFLOPS min 22.24 med 22.24 max 22.24, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r3 k_half_sg16_ilp16_VS probe_bmg.bin k_half_sg16_ilp16_VS dev1 iters 1562500: TFLOPS min 21.97 med 21.99 max 21.99, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r3 k_half_sg16_ilp16_VS probe_bmg_final.bin k_half_sg16_ilp16_VS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r3 k_half_sg16_ilp16_VS_pad probe_bmg.bin k_half_sg16_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 22.27 med 22.38 max 22.38, checksum f2a5a0df63980000
+FREQ 2633
+PRB final r3 k_half_sg16_ilp16_VS_pad probe_bmg_final.bin k_half_sg16_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r3 k_float_sg16_ilp4_SV probe_bmg.bin k_float_sg16_ilp4_SV dev1 iters 6250000: TFLOPS min 16.04 med 16.06 max 16.08, checksum 1cc644adff800000
+FREQ 2800
+PRB final r3 k_float_sg16_ilp4_SV probe_bmg_final.bin k_float_sg16_ilp4_SV dev1 iters 6250000: TFLOPS min 19.68 med 19.68 max 19.69, checksum 1cc644adff800000
+FREQ 2800
+PRB stock r3 k_float_sg16_ilp4_VS probe_bmg.bin k_float_sg16_ilp4_VS dev1 iters 6250000: TFLOPS min 19.04 med 19.05 max 19.05, checksum 1cc644adff800000
+FREQ 2633
+PRB final r3 k_float_sg16_ilp4_VS probe_bmg_final.bin k_float_sg16_ilp4_VS dev1 iters 6250000: TFLOPS min 19.05 med 19.05 max 19.05, checksum 1cc644adff800000
+FREQ 2800
+PRB stock r3 k_float_sg16_ilp4_VS_pad probe_bmg.bin k_float_sg16_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 18.68 med 18.69 max 18.69, checksum 1cc644adff800000
+FREQ 2800
+PRB final r3 k_float_sg16_ilp4_VS_pad probe_bmg_final.bin k_float_sg16_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 19.68 med 19.68 max 19.68, checksum 1cc644adff800000
+FREQ 2800
+PRB stock r3 k_float_sg16_ilp8_SS probe_bmg.bin k_float_sg16_ilp8_SS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB final r3 k_float_sg16_ilp8_SS probe_bmg_final.bin k_float_sg16_ilp8_SS dev1 iters 3125000: TFLOPS min 22.90 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r3 k_float_sg16_ilp8_SS_pad probe_bmg.bin k_float_sg16_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 22.87 med 22.87 max 22.87, checksum 29194aa189020000
+FREQ 2800
+PRB final r3 k_float_sg16_ilp8_SS_pad probe_bmg_final.bin k_float_sg16_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r3 k_float_sg16_ilp8_SV probe_bmg.bin k_float_sg16_ilp8_SV dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB final r3 k_float_sg16_ilp8_SV probe_bmg_final.bin k_float_sg16_ilp8_SV dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2633
+PRB stock r3 k_float_sg16_ilp8_SV_pad probe_bmg.bin k_float_sg16_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 20.06 med 20.07 max 20.07, checksum 29194aa189020000
+FREQ 2800
+PRB final r3 k_float_sg16_ilp8_SV_pad probe_bmg_final.bin k_float_sg16_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r3 k_float_sg16_ilp8_VS probe_bmg.bin k_float_sg16_ilp8_VS dev1 iters 3125000: TFLOPS min 21.04 med 21.05 max 21.05, checksum 29194aa189020000
+FREQ 2800
+PRB final r3 k_float_sg16_ilp8_VS probe_bmg_final.bin k_float_sg16_ilp8_VS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r3 k_float_sg16_ilp8_VS_pad probe_bmg.bin k_float_sg16_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB final r3 k_float_sg16_ilp8_VS_pad probe_bmg_final.bin k_float_sg16_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r3 k_float_sg16_ilp16_SS probe_bmg.bin k_float_sg16_ilp16_SS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB final r3 k_float_sg16_ilp16_SS probe_bmg_final.bin k_float_sg16_ilp16_SS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 0
+PRB stock r3 k_float_sg16_ilp16_SS_pad probe_bmg.bin k_float_sg16_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB final r3 k_float_sg16_ilp16_SS_pad probe_bmg_final.bin k_float_sg16_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r3 k_float_sg16_ilp16_SV probe_bmg.bin k_float_sg16_ilp16_SV dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB final r3 k_float_sg16_ilp16_SV probe_bmg_final.bin k_float_sg16_ilp16_SV dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r3 k_float_sg16_ilp16_SV_pad probe_bmg.bin k_float_sg16_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 20.97 med 20.97 max 20.97, checksum 31195d7568020000
+FREQ 2800
+PRB final r3 k_float_sg16_ilp16_SV_pad probe_bmg_final.bin k_float_sg16_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r3 k_float_sg16_ilp16_VS probe_bmg.bin k_float_sg16_ilp16_VS dev1 iters 1562500: TFLOPS min 21.83 med 21.84 max 21.85, checksum 31195d7568020000
+FREQ 2800
+PRB final r3 k_float_sg16_ilp16_VS probe_bmg_final.bin k_float_sg16_ilp16_VS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r3 k_float_sg16_ilp16_VS_pad probe_bmg.bin k_float_sg16_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 22.78 med 22.78 max 22.80, checksum 31195d7568020000
+FREQ 2800
+PRB final r3 k_float_sg16_ilp16_VS_pad probe_bmg_final.bin k_float_sg16_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r3 k_half_sg32_ilp4_SV probe_bmg.bin k_half_sg32_ilp4_SV dev1 iters 6250000: TFLOPS min 42.38 med 42.47 max 42.49, checksum 91d3cb0903100000
+FREQ 2800
+PRB final r3 k_half_sg32_ilp4_SV probe_bmg_final.bin k_half_sg32_ilp4_SV dev1 iters 6250000: TFLOPS min 45.51 med 45.72 max 45.73, checksum 91d3cb0903100000
+FREQ 2800
+PRB stock r3 k_half_sg32_ilp4_SV_pad probe_bmg.bin k_half_sg32_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 45.69 med 45.71 max 45.71, checksum 91d3cb0903100000
+FREQ 2800
+PRB final r3 k_half_sg32_ilp4_SV_pad probe_bmg_final.bin k_half_sg32_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 45.78 med 45.78 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+PRB stock r3 k_half_sg32_ilp4_VS probe_bmg.bin k_half_sg32_ilp4_VS dev1 iters 6250000: TFLOPS min 45.78 med 45.86 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+PRB final r3 k_half_sg32_ilp4_VS probe_bmg_final.bin k_half_sg32_ilp4_VS dev1 iters 6250000: TFLOPS min 45.78 med 45.86 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+PRB stock r3 k_half_sg32_ilp4_VS_pad probe_bmg.bin k_half_sg32_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 42.60 med 42.71 max 42.76, checksum 91d3cb0903100000
+FREQ 2800
+PRB final r3 k_half_sg32_ilp4_VS_pad probe_bmg_final.bin k_half_sg32_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 45.78 med 45.86 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+PRB stock r3 k_half_sg32_ilp8_SS probe_bmg.bin k_half_sg32_ilp8_SS dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB final r3 k_half_sg32_ilp8_SS probe_bmg_final.bin k_half_sg32_ilp8_SS dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r3 k_half_sg32_ilp8_SS_pad probe_bmg.bin k_half_sg32_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB final r3 k_half_sg32_ilp8_SS_pad probe_bmg_final.bin k_half_sg32_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r3 k_half_sg32_ilp8_SV probe_bmg.bin k_half_sg32_ilp8_SV dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB final r3 k_half_sg32_ilp8_SV probe_bmg_final.bin k_half_sg32_ilp8_SV dev1 iters 3125000: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r3 k_half_sg32_ilp8_SV_pad probe_bmg.bin k_half_sg32_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 35.11 med 35.19 max 35.21, checksum 12e04063e5200000
+FREQ 2800
+PRB final r3 k_half_sg32_ilp8_SV_pad probe_bmg_final.bin k_half_sg32_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r3 k_half_sg32_ilp8_VS probe_bmg.bin k_half_sg32_ilp8_VS dev1 iters 3125000: TFLOPS min 41.67 med 41.71 max 41.74, checksum 12e04063e5200000
+FREQ 2800
+PRB final r3 k_half_sg32_ilp8_VS probe_bmg_final.bin k_half_sg32_ilp8_VS dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r3 k_half_sg32_ilp8_VS_pad probe_bmg.bin k_half_sg32_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB final r3 k_half_sg32_ilp8_VS_pad probe_bmg_final.bin k_half_sg32_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r3 k_half_sg32_ilp16_SS probe_bmg.bin k_half_sg32_ilp16_SS dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r3 k_half_sg32_ilp16_SS probe_bmg_final.bin k_half_sg32_ilp16_SS dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r3 k_half_sg32_ilp16_SS_pad probe_bmg.bin k_half_sg32_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r3 k_half_sg32_ilp16_SS_pad probe_bmg_final.bin k_half_sg32_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r3 k_half_sg32_ilp16_SV probe_bmg.bin k_half_sg32_ilp16_SV dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r3 k_half_sg32_ilp16_SV probe_bmg_final.bin k_half_sg32_ilp16_SV dev1 iters 1562500: TFLOPS min 45.87 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r3 k_half_sg32_ilp16_SV_pad probe_bmg.bin k_half_sg32_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 37.62 med 37.63 max 37.63, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r3 k_half_sg32_ilp16_SV_pad probe_bmg_final.bin k_half_sg32_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r3 k_half_sg32_ilp16_VS probe_bmg.bin k_half_sg32_ilp16_VS dev1 iters 1562500: TFLOPS min 42.51 med 42.51 max 42.53, checksum 93ecb5bec7300000
+FREQ 0
+PRB final r3 k_half_sg32_ilp16_VS probe_bmg_final.bin k_half_sg32_ilp16_VS dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r3 k_half_sg32_ilp16_VS_pad probe_bmg.bin k_half_sg32_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r3 k_half_sg32_ilp16_VS_pad probe_bmg_final.bin k_half_sg32_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r3 k_float_sg32_ilp4_SV_pad probe_bmg.bin k_float_sg32_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 19.60 med 19.62 max 19.63, checksum 1195095bff000000
+FREQ 2800
+PRB final r3 k_float_sg32_ilp4_SV_pad probe_bmg_final.bin k_float_sg32_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 22.77 med 22.80 max 22.88, checksum 1195095bff000000
+FREQ 2800
+PRB stock r3 k_float_sg32_ilp4_VS probe_bmg.bin k_float_sg32_ilp4_VS dev1 iters 6250000: TFLOPS min 22.80 med 22.80 max 22.82, checksum 1195095bff000000
+FREQ 2800
+PRB final r3 k_float_sg32_ilp4_VS probe_bmg_final.bin k_float_sg32_ilp4_VS dev1 iters 6250000: TFLOPS min 22.80 med 22.80 max 22.86, checksum 1195095bff000000
+FREQ 2800
+PRB stock r3 k_float_sg32_ilp4_VS_pad probe_bmg.bin k_float_sg32_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 22.72 med 22.73 max 22.75, checksum 1195095bff000000
+FREQ 2800
+PRB final r3 k_float_sg32_ilp4_VS_pad probe_bmg_final.bin k_float_sg32_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 22.75 med 22.83 max 22.86, checksum 1195095bff000000
+FREQ 0
+PRB stock r3 k_float_sg32_ilp8_SV_pad probe_bmg.bin k_float_sg32_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 20.67 med 20.67 max 20.72, checksum 7681734312040000
+FREQ 2800
+PRB final r3 k_float_sg32_ilp8_SV_pad probe_bmg_final.bin k_float_sg32_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 22.91 med 22.92 max 22.93, checksum 7681734312040000
+FREQ 2800
+PRB stock r3 k_float_sg32_ilp8_VS probe_bmg.bin k_float_sg32_ilp8_VS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 0
+PRB final r3 k_float_sg32_ilp8_VS probe_bmg_final.bin k_float_sg32_ilp8_VS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 2800
+PRB stock r3 k_float_sg32_ilp8_VS_pad probe_bmg.bin k_float_sg32_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 2800
+PRB final r3 k_float_sg32_ilp8_VS_pad probe_bmg_final.bin k_float_sg32_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 2800
+PRB stock r3 k_float_sg32_ilp16_SV_pad probe_bmg.bin k_float_sg32_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 22.17 med 22.18 max 22.23, checksum c0b298ead0040000
+FREQ 2800
+PRB final r3 k_float_sg32_ilp16_SV_pad probe_bmg_final.bin k_float_sg32_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum c0b298ead0040000
+FREQ 2800
+PRB stock r3 k_float_sg32_ilp16_VS probe_bmg.bin k_float_sg32_ilp16_VS dev1 iters 1562500: TFLOPS min 21.59 med 21.59 max 21.59, checksum c0b298ead0040000
+FREQ 2800
+PRB final r3 k_float_sg32_ilp16_VS probe_bmg_final.bin k_float_sg32_ilp16_VS dev1 iters 1562500: TFLOPS min 22.58 med 22.58 max 22.58, checksum c0b298ead0040000
+FREQ 2800
+REG stock r3 lid_mad regress_bmg.bin lid_mad dev1 iters 1000000: TFLOPS min 13.088 med 13.096 max 13.097, checksum 29db5d816efc0000
+FREQ 2800
+REG final r3 lid_mad regress_bmg_final.bin lid_mad dev1 iters 1000000: TFLOPS min 13.002 med 13.004 max 13.072, checksum 29db5d816efc0000
+FREQ 2800
+REG stock r3 saxpy_loop regress_bmg.bin saxpy_loop dev1 iters 200000: TFLOPS min 2.179 med 2.183 max 2.187, checksum 33ff1e9404d00000
+FREQ 2800
+REG final r3 saxpy_loop regress_bmg_final.bin saxpy_loop dev1 iters 200000: TFLOPS min 2.301 med 2.308 max 2.324, checksum 33ff1e9404d00000
+FREQ 2800
+REG stock r3 horner regress_bmg.bin horner dev1 iters 200000: TFLOPS min 21.032 med 21.121 max 21.180, checksum 3370ddaa0b140000
+FREQ 2800
+REG final r3 horner regress_bmg_final.bin horner dev1 iters 200000: TFLOPS min 22.682 med 22.721 max 22.862, checksum 3370ddaa0b140000
+FREQ 2800
+REG stock r3 dfma16 regress_bmg.bin dfma16 dev1 iters 50000: TFLOPS min 1.428 med 1.428 max 1.428, checksum 15b1dcfe38400000
+FREQ 2800
+REG final r3 dfma16 regress_bmg_final.bin dfma16 dev1 iters 50000: TFLOPS min 1.430 med 1.430 max 1.430, checksum 15b1dcfe38400000
+FREQ 2800
+VAR stock r3 k_half_sg16_ilp4_SV variants_bmg.bin k_half_sg16_ilp4_SV dev1 iters 1562500: TFLOPS min 21.91 med 21.91 max 21.91, checksum be28678481880000
+FREQ 2800
+VAR final r3 k_half_sg16_ilp4_SV variants_bmg_final.bin k_half_sg16_ilp4_SV dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum be28678481880000
+FREQ 2800
+VAR stock r3 k_half_sg16_ilp4_VS variants_bmg.bin k_half_sg16_ilp4_VS dev1 iters 1562500: TFLOPS min 21.82 med 22.93 max 22.93, checksum be28678481880000
+FREQ 2800
+VAR final r3 k_half_sg16_ilp4_VS variants_bmg_final.bin k_half_sg16_ilp4_VS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum be28678481880000
+FREQ 2800
+VAR stock r3 k_half_sg16_ilp8_SV variants_bmg.bin k_half_sg16_ilp8_SV dev1 iters 781250: TFLOPS min 22.31 med 22.31 max 22.31, checksum d8670431f2900000
+FREQ 2800
+VAR final r3 k_half_sg16_ilp8_SV variants_bmg_final.bin k_half_sg16_ilp8_SV dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+VAR stock r3 k_half_sg16_ilp8_VS variants_bmg.bin k_half_sg16_ilp8_VS dev1 iters 781250: TFLOPS min 19.93 med 20.31 max 21.25, checksum d8670431f2900000
+FREQ 2800
+VAR final r3 k_half_sg16_ilp8_VS variants_bmg_final.bin k_half_sg16_ilp8_VS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+VAR stock r3 k_half_sg16_ilp8_SS variants_bmg.bin k_half_sg16_ilp8_SS dev1 iters 781250: TFLOPS min 22.67 med 22.67 max 22.67, checksum d8670431f2900000
+FREQ 2800
+VAR final r3 k_half_sg16_ilp8_SS variants_bmg_final.bin k_half_sg16_ilp8_SS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+VAR stock r3 k_half_sg16_ilp16_SV variants_bmg.bin k_half_sg16_ilp16_SV dev1 iters 390625: TFLOPS min 22.75 med 22.76 max 22.76, checksum f2a5a0df63980000
+FREQ 2800
+VAR final r3 k_half_sg16_ilp16_SV variants_bmg_final.bin k_half_sg16_ilp16_SV dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+VAR stock r3 k_half_sg16_ilp16_VS variants_bmg.bin k_half_sg16_ilp16_VS dev1 iters 390625: TFLOPS min 20.37 med 20.51 max 20.82, checksum f2a5a0df63980000
+FREQ 2800
+VAR final r3 k_half_sg16_ilp16_VS variants_bmg_final.bin k_half_sg16_ilp16_VS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+VAR stock r3 k_half_sg16_ilp16_SS variants_bmg.bin k_half_sg16_ilp16_SS dev1 iters 390625: TFLOPS min 22.80 med 22.80 max 22.80, checksum f2a5a0df63980000
+FREQ 2800
+VAR final r3 k_half_sg16_ilp16_SS variants_bmg_final.bin k_half_sg16_ilp16_SS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+VAR stock r3 k_float_sg16_ilp4_SV variants_bmg.bin k_float_sg16_ilp4_SV dev1 iters 1562500: TFLOPS min 18.18 med 18.18 max 18.18, checksum 1cc644adff800000
+FREQ 2800
+VAR final r3 k_float_sg16_ilp4_SV variants_bmg_final.bin k_float_sg16_ilp4_SV dev1 iters 1562500: TFLOPS min 22.70 med 22.70 max 22.70, checksum 1cc644adff800000
+FREQ 2800
+VAR stock r3 k_float_sg16_ilp4_VS variants_bmg.bin k_float_sg16_ilp4_VS dev1 iters 1562500: TFLOPS min 22.65 med 22.65 max 22.66, checksum 1cc644adff800000
+FREQ 2800
+VAR final r3 k_float_sg16_ilp4_VS variants_bmg_final.bin k_float_sg16_ilp4_VS dev1 iters 1562500: TFLOPS min 22.65 med 22.65 max 22.65, checksum 1cc644adff800000
+FREQ 2800
+VAR stock r3 k_float_sg16_ilp8_SV variants_bmg.bin k_float_sg16_ilp8_SV dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+VAR final r3 k_float_sg16_ilp8_SV variants_bmg_final.bin k_float_sg16_ilp8_SV dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+VAR stock r3 k_float_sg16_ilp8_SS variants_bmg.bin k_float_sg16_ilp8_SS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+VAR final r3 k_float_sg16_ilp8_SS variants_bmg_final.bin k_float_sg16_ilp8_SS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+VAR stock r3 k_float_sg16_ilp16_SV variants_bmg.bin k_float_sg16_ilp16_SV dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+VAR final r3 k_float_sg16_ilp16_SV variants_bmg_final.bin k_float_sg16_ilp16_SV dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+VAR stock r3 k_float_sg16_ilp16_SS variants_bmg.bin k_float_sg16_ilp16_SS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+VAR final r3 k_float_sg16_ilp16_SS variants_bmg_final.bin k_float_sg16_ilp16_SS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+VAR stock r3 k_half_sg32_ilp4_SV variants_bmg.bin k_half_sg32_ilp4_SV dev1 iters 1562500: TFLOPS min 45.67 med 45.69 max 45.69, checksum 91d3cb0903100000
+FREQ 2800
+VAR final r3 k_half_sg32_ilp4_SV variants_bmg_final.bin k_half_sg32_ilp4_SV dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+VAR stock r3 k_half_sg32_ilp8_SV variants_bmg.bin k_half_sg32_ilp8_SV dev1 iters 781250: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+VAR final r3 k_half_sg32_ilp8_SV variants_bmg_final.bin k_half_sg32_ilp8_SV dev1 iters 781250: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+VAR stock r3 k_half_sg32_ilp8_VS variants_bmg.bin k_half_sg32_ilp8_VS dev1 iters 781250: TFLOPS min 34.89 med 34.89 max 34.89, checksum 12e04063e5200000
+FREQ 2800
+VAR final r3 k_half_sg32_ilp8_VS variants_bmg_final.bin k_half_sg32_ilp8_VS dev1 iters 781250: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+VAR stock r3 k_half_sg32_ilp8_SS variants_bmg.bin k_half_sg32_ilp8_SS dev1 iters 781250: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+VAR final r3 k_half_sg32_ilp8_SS variants_bmg_final.bin k_half_sg32_ilp8_SS dev1 iters 781250: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+VAR stock r3 k_half_sg32_ilp16_SV variants_bmg.bin k_half_sg32_ilp16_SV dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR final r3 k_half_sg32_ilp16_SV variants_bmg_final.bin k_half_sg32_ilp16_SV dev1 iters 390625: TFLOPS min 45.87 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR stock r3 k_half_sg32_ilp16_VS variants_bmg.bin k_half_sg32_ilp16_VS dev1 iters 390625: TFLOPS min 44.84 med 44.84 max 44.84, checksum 93ecb5bec7300000
+FREQ 2800
+VAR final r3 k_half_sg32_ilp16_VS variants_bmg_final.bin k_half_sg32_ilp16_VS dev1 iters 390625: TFLOPS min 45.87 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR stock r3 k_half_sg32_ilp16_SS variants_bmg.bin k_half_sg32_ilp16_SS dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR final r3 k_half_sg32_ilp16_SS variants_bmg_final.bin k_half_sg32_ilp16_SS dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR stock r3 k_float_sg32_ilp4_VS variants_bmg.bin k_float_sg32_ilp4_VS dev1 iters 1562500: TFLOPS min 19.28 med 19.28 max 19.28, checksum 1195095bff000000
+FREQ 2800
+VAR final r3 k_float_sg32_ilp4_VS variants_bmg_final.bin k_float_sg32_ilp4_VS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 1195095bff000000
+FREQ 2800
+VAR stock r3 k_float_sg32_ilp8_VS variants_bmg.bin k_float_sg32_ilp8_VS dev1 iters 781250: TFLOPS min 20.79 med 20.79 max 20.79, checksum 7681734312040000
+FREQ 2800
+VAR final r3 k_float_sg32_ilp8_VS variants_bmg_final.bin k_float_sg32_ilp8_VS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 2800
+VAR stock r3 k_float_sg32_ilp16_VS variants_bmg.bin k_float_sg32_ilp16_VS dev1 iters 390625: TFLOPS min 22.89 med 22.89 max 22.89, checksum c0b298ead0040000
+FREQ 2800
+VAR final r3 k_float_sg32_ilp16_VS variants_bmg_final.bin k_float_sg32_ilp16_VS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum c0b298ead0040000
+FREQ 2800
+VAR stock r3 h_float_sg16_ilp32_SV variants2_bmg.bin h_float_sg16_ilp32_SV dev1 iters 390625: TFLOPS min 22.90 med 22.90 max 22.90, checksum 3d6c6368f1840000
+FREQ 2800
+VAR final r3 h_float_sg16_ilp32_SV variants2_bmg_final.bin h_float_sg16_ilp32_SV dev1 iters 390625: TFLOPS min 22.90 med 22.90 max 22.91, checksum 3d6c6368f1840000
+FREQ 2800
+VAR stock r3 h_float_sg16_ilp48_VS variants2_bmg.bin h_float_sg16_ilp48_VS dev1 iters 260416: TFLOPS min 22.63 med 22.63 max 22.64, checksum c16c6cd2e1040000
+FREQ 2800
+VAR final r3 h_float_sg16_ilp48_VS variants2_bmg_final.bin h_float_sg16_ilp48_VS dev1 iters 260416: TFLOPS min 22.93 med 22.93 max 22.93, checksum c16c6cd2e1040000
+FREQ 2800
+VAR stock r3 h_half_sg32_ilp32_SV variants2_bmg.bin h_half_sg32_ilp32_SV dev1 iters 390625: TFLOPS min 45.87 med 45.87 max 45.87, checksum 14f92b19a9400000
+FREQ 2800
+VAR final r3 h_half_sg32_ilp32_SV variants2_bmg_final.bin h_half_sg32_ilp32_SV dev1 iters 390625: TFLOPS min 45.87 med 45.87 max 45.87, checksum 14f92b19a9400000
+FREQ 2800
+VAR stock r3 h_half_sg32_ilp32_VS variants2_bmg.bin h_half_sg32_ilp32_VS dev1 iters 390625: TFLOPS min 44.15 med 44.16 max 44.17, checksum 14f92b19a9400000
+FREQ 2800
+VAR final r3 h_half_sg32_ilp32_VS variants2_bmg_final.bin h_half_sg32_ilp32_VS dev1 iters 390625: TFLOPS min 45.87 med 45.87 max 45.87, checksum 14f92b19a9400000
+FREQ 2800
+VAR stock r3 h_half_sg32_ilp48_SV variants2_bmg.bin h_half_sg32_ilp48_SV dev1 iters 260416: TFLOPS min 40.12 med 40.14 max 40.14, checksum d57f65c71a480000
+FREQ 2800
+VAR final r3 h_half_sg32_ilp48_SV variants2_bmg_final.bin h_half_sg32_ilp48_SV dev1 iters 260416: TFLOPS min 44.67 med 44.69 max 44.69, checksum d57f65c71a480000
+FREQ 2800
+VAR stock r3 h_half_sg32_ilp48_VS variants2_bmg.bin h_half_sg32_ilp48_VS dev1 iters 260416: TFLOPS min 45.14 med 45.22 max 45.23, checksum d57f65c71a480000
+FREQ 2800
+VAR final r3 h_half_sg32_ilp48_VS variants2_bmg_final.bin h_half_sg32_ilp48_VS dev1 iters 260416: TFLOPS min 44.76 med 44.77 max 44.78, checksum d57f65c71a480000
+FREQ 2800
+FMA2VS final r4 fma2vs_final/k_bmg.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 45.87 med 45.87 max 45.87, out[0]=0x4800 checksum e0863e5200000000
+FREQ 2800
+FMA2VS stock r4 fma2vs_stock/k_bmg.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 34.84 med 34.89 max 34.90, out[0]=0x4800 checksum e0863e5200000000
+FREQ 2800
+FMA2 final r4 fma2_final/k_bmg.bin dev1 pci 0000:ae:00.0 iters 1048576: TFLOPS min 45.87 med 45.87 max 45.87, out[0]=0x4800 checksum e0863e5200000000
+PRB final r4 k_half_sg16_ilp4_SS probe_bmg_final.bin k_half_sg16_ilp4_SS dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp4_SS probe_bmg.bin k_half_sg16_ilp4_SS dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp4_SS_pad probe_bmg_final.bin k_half_sg16_ilp4_SS_pad dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp4_SS_pad probe_bmg.bin k_half_sg16_ilp4_SS_pad dev1 iters 6250000: TFLOPS min 21.70 med 21.70 max 21.70, checksum be28678481880000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp4_SV probe_bmg_final.bin k_half_sg16_ilp4_SV dev1 iters 6250000: TFLOPS min 22.85 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp4_SV probe_bmg.bin k_half_sg16_ilp4_SV dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp4_SV_pad probe_bmg_final.bin k_half_sg16_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 22.85 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp4_SV_pad probe_bmg.bin k_half_sg16_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 21.80 med 21.80 max 21.80, checksum be28678481880000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp4_VV probe_bmg_final.bin k_half_sg16_ilp4_VV dev1 iters 6250000: TFLOPS min 22.85 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp4_VV probe_bmg.bin k_half_sg16_ilp4_VV dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp4_VV_pad probe_bmg_final.bin k_half_sg16_ilp4_VV_pad dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 0
+PRB stock r4 k_half_sg16_ilp4_VV_pad probe_bmg.bin k_half_sg16_ilp4_VV_pad dev1 iters 6250000: TFLOPS min 22.84 med 22.85 max 22.85, checksum be28678481880000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp4_VS probe_bmg_final.bin k_half_sg16_ilp4_VS dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp4_VS probe_bmg.bin k_half_sg16_ilp4_VS dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp4_VS_pad probe_bmg_final.bin k_half_sg16_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 22.90 med 22.90 max 22.90, checksum be28678481880000
+FREQ 0
+PRB stock r4 k_half_sg16_ilp4_VS_pad probe_bmg.bin k_half_sg16_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 22.44 med 22.45 max 22.45, checksum be28678481880000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp8_SS probe_bmg_final.bin k_half_sg16_ilp8_SS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp8_SS probe_bmg.bin k_half_sg16_ilp8_SS dev1 iters 3125000: TFLOPS min 17.55 med 18.11 max 18.42, checksum d8670431f2900000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp8_SS_pad probe_bmg_final.bin k_half_sg16_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp8_SS_pad probe_bmg.bin k_half_sg16_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 22.50 med 22.57 max 22.58, checksum d8670431f2900000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp8_SV probe_bmg_final.bin k_half_sg16_ilp8_SV dev1 iters 3125000: TFLOPS min 22.75 med 22.75 max 22.89, checksum d8670431f2900000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp8_SV probe_bmg.bin k_half_sg16_ilp8_SV dev1 iters 3125000: TFLOPS min 22.74 med 22.75 max 22.75, checksum d8670431f2900000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp8_SV_pad probe_bmg_final.bin k_half_sg16_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 22.75 med 22.76 max 22.80, checksum d8670431f2900000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp8_SV_pad probe_bmg.bin k_half_sg16_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 22.37 med 22.39 max 22.41, checksum d8670431f2900000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp8_VV probe_bmg_final.bin k_half_sg16_ilp8_VV dev1 iters 3125000: TFLOPS min 19.74 med 19.75 max 21.22, checksum d8670431f2900000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp8_VV probe_bmg.bin k_half_sg16_ilp8_VV dev1 iters 3125000: TFLOPS min 19.75 med 19.91 max 19.94, checksum d8670431f2900000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp8_VV_pad probe_bmg_final.bin k_half_sg16_ilp8_VV_pad dev1 iters 3125000: TFLOPS min 19.75 med 19.91 max 21.22, checksum d8670431f2900000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp8_VV_pad probe_bmg.bin k_half_sg16_ilp8_VV_pad dev1 iters 3125000: TFLOPS min 19.97 med 20.07 max 21.05, checksum d8670431f2900000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp8_VS probe_bmg_final.bin k_half_sg16_ilp8_VS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp8_VS probe_bmg.bin k_half_sg16_ilp8_VS dev1 iters 3125000: TFLOPS min 17.30 med 17.42 max 17.82, checksum d8670431f2900000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp8_VS_pad probe_bmg_final.bin k_half_sg16_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp8_VS_pad probe_bmg.bin k_half_sg16_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.77 med 22.77 max 22.78, checksum d8670431f2900000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp16_SS probe_bmg_final.bin k_half_sg16_ilp16_SS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp16_SS probe_bmg.bin k_half_sg16_ilp16_SS dev1 iters 1562500: TFLOPS min 21.99 med 21.99 max 21.99, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp16_SS_pad probe_bmg_final.bin k_half_sg16_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp16_SS_pad probe_bmg.bin k_half_sg16_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 22.30 med 22.31 max 22.33, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp16_SV probe_bmg_final.bin k_half_sg16_ilp16_SV dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp16_SV probe_bmg.bin k_half_sg16_ilp16_SV dev1 iters 1562500: TFLOPS min 22.40 med 22.41 max 22.42, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp16_SV_pad probe_bmg_final.bin k_half_sg16_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp16_SV_pad probe_bmg.bin k_half_sg16_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 20.04 med 20.04 max 20.04, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp16_VV probe_bmg_final.bin k_half_sg16_ilp16_VV dev1 iters 1562500: TFLOPS min 22.40 med 22.40 max 22.40, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp16_VV probe_bmg.bin k_half_sg16_ilp16_VV dev1 iters 1562500: TFLOPS min 22.40 med 22.40 max 22.40, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp16_VV_pad probe_bmg_final.bin k_half_sg16_ilp16_VV_pad dev1 iters 1562500: TFLOPS min 22.24 med 22.24 max 22.24, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp16_VV_pad probe_bmg.bin k_half_sg16_ilp16_VV_pad dev1 iters 1562500: TFLOPS min 22.24 med 22.24 max 22.24, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp16_VS probe_bmg_final.bin k_half_sg16_ilp16_VS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp16_VS probe_bmg.bin k_half_sg16_ilp16_VS dev1 iters 1562500: TFLOPS min 21.97 med 21.99 max 21.99, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r4 k_half_sg16_ilp16_VS_pad probe_bmg_final.bin k_half_sg16_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+PRB stock r4 k_half_sg16_ilp16_VS_pad probe_bmg.bin k_half_sg16_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 22.27 med 22.38 max 22.38, checksum f2a5a0df63980000
+FREQ 2800
+PRB final r4 k_float_sg16_ilp4_SV probe_bmg_final.bin k_float_sg16_ilp4_SV dev1 iters 6250000: TFLOPS min 19.68 med 19.68 max 19.68, checksum 1cc644adff800000
+FREQ 2800
+PRB stock r4 k_float_sg16_ilp4_SV probe_bmg.bin k_float_sg16_ilp4_SV dev1 iters 6250000: TFLOPS min 16.06 med 16.06 max 16.06, checksum 1cc644adff800000
+FREQ 2800
+PRB final r4 k_float_sg16_ilp4_VS probe_bmg_final.bin k_float_sg16_ilp4_VS dev1 iters 6250000: TFLOPS min 19.05 med 19.05 max 19.05, checksum 1cc644adff800000
+FREQ 2800
+PRB stock r4 k_float_sg16_ilp4_VS probe_bmg.bin k_float_sg16_ilp4_VS dev1 iters 6250000: TFLOPS min 19.05 med 19.05 max 19.05, checksum 1cc644adff800000
+FREQ 2800
+PRB final r4 k_float_sg16_ilp4_VS_pad probe_bmg_final.bin k_float_sg16_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 19.68 med 19.68 max 19.69, checksum 1cc644adff800000
+FREQ 2800
+PRB stock r4 k_float_sg16_ilp4_VS_pad probe_bmg.bin k_float_sg16_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 18.68 med 18.68 max 18.69, checksum 1cc644adff800000
+FREQ 2800
+PRB final r4 k_float_sg16_ilp8_SS probe_bmg_final.bin k_float_sg16_ilp8_SS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r4 k_float_sg16_ilp8_SS probe_bmg.bin k_float_sg16_ilp8_SS dev1 iters 3125000: TFLOPS min 22.88 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB final r4 k_float_sg16_ilp8_SS_pad probe_bmg_final.bin k_float_sg16_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 22.87 med 22.92 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r4 k_float_sg16_ilp8_SS_pad probe_bmg.bin k_float_sg16_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 22.87 med 22.87 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB final r4 k_float_sg16_ilp8_SV probe_bmg_final.bin k_float_sg16_ilp8_SV dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r4 k_float_sg16_ilp8_SV probe_bmg.bin k_float_sg16_ilp8_SV dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB final r4 k_float_sg16_ilp8_SV_pad probe_bmg_final.bin k_float_sg16_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2633
+PRB stock r4 k_float_sg16_ilp8_SV_pad probe_bmg.bin k_float_sg16_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 20.06 med 20.07 max 20.10, checksum 29194aa189020000
+FREQ 2800
+PRB final r4 k_float_sg16_ilp8_VS probe_bmg_final.bin k_float_sg16_ilp8_VS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r4 k_float_sg16_ilp8_VS probe_bmg.bin k_float_sg16_ilp8_VS dev1 iters 3125000: TFLOPS min 21.05 med 21.06 max 21.07, checksum 29194aa189020000
+FREQ 2800
+PRB final r4 k_float_sg16_ilp8_VS_pad probe_bmg_final.bin k_float_sg16_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB stock r4 k_float_sg16_ilp8_VS_pad probe_bmg.bin k_float_sg16_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.86 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+PRB final r4 k_float_sg16_ilp16_SS probe_bmg_final.bin k_float_sg16_ilp16_SS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r4 k_float_sg16_ilp16_SS probe_bmg.bin k_float_sg16_ilp16_SS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB final r4 k_float_sg16_ilp16_SS_pad probe_bmg_final.bin k_float_sg16_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r4 k_float_sg16_ilp16_SS_pad probe_bmg.bin k_float_sg16_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB final r4 k_float_sg16_ilp16_SV probe_bmg_final.bin k_float_sg16_ilp16_SV dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r4 k_float_sg16_ilp16_SV probe_bmg.bin k_float_sg16_ilp16_SV dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB final r4 k_float_sg16_ilp16_SV_pad probe_bmg_final.bin k_float_sg16_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r4 k_float_sg16_ilp16_SV_pad probe_bmg.bin k_float_sg16_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 20.97 med 20.97 max 20.97, checksum 31195d7568020000
+FREQ 2800
+PRB final r4 k_float_sg16_ilp16_VS probe_bmg_final.bin k_float_sg16_ilp16_VS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r4 k_float_sg16_ilp16_VS probe_bmg.bin k_float_sg16_ilp16_VS dev1 iters 1562500: TFLOPS min 21.81 med 21.84 max 21.85, checksum 31195d7568020000
+FREQ 2800
+PRB final r4 k_float_sg16_ilp16_VS_pad probe_bmg_final.bin k_float_sg16_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+PRB stock r4 k_float_sg16_ilp16_VS_pad probe_bmg.bin k_float_sg16_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 22.77 med 22.78 max 22.79, checksum 31195d7568020000
+FREQ 2800
+PRB final r4 k_half_sg32_ilp4_SV probe_bmg_final.bin k_half_sg32_ilp4_SV dev1 iters 6250000: TFLOPS min 45.51 med 45.52 max 45.78, checksum 91d3cb0903100000
+FREQ 2800
+PRB stock r4 k_half_sg32_ilp4_SV probe_bmg.bin k_half_sg32_ilp4_SV dev1 iters 6250000: TFLOPS min 42.40 med 42.44 max 42.50, checksum 91d3cb0903100000
+FREQ 2800
+PRB final r4 k_half_sg32_ilp4_SV_pad probe_bmg_final.bin k_half_sg32_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+PRB stock r4 k_half_sg32_ilp4_SV_pad probe_bmg.bin k_half_sg32_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 45.69 med 45.70 max 45.78, checksum 91d3cb0903100000
+FREQ 2800
+PRB final r4 k_half_sg32_ilp4_VS probe_bmg_final.bin k_half_sg32_ilp4_VS dev1 iters 6250000: TFLOPS min 45.78 med 45.86 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+PRB stock r4 k_half_sg32_ilp4_VS probe_bmg.bin k_half_sg32_ilp4_VS dev1 iters 6250000: TFLOPS min 45.78 med 45.87 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+PRB final r4 k_half_sg32_ilp4_VS_pad probe_bmg_final.bin k_half_sg32_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 45.77 med 45.79 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+PRB stock r4 k_half_sg32_ilp4_VS_pad probe_bmg.bin k_half_sg32_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 42.54 med 42.70 max 42.72, checksum 91d3cb0903100000
+FREQ 2800
+PRB final r4 k_half_sg32_ilp8_SS probe_bmg_final.bin k_half_sg32_ilp8_SS dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r4 k_half_sg32_ilp8_SS probe_bmg.bin k_half_sg32_ilp8_SS dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB final r4 k_half_sg32_ilp8_SS_pad probe_bmg_final.bin k_half_sg32_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r4 k_half_sg32_ilp8_SS_pad probe_bmg.bin k_half_sg32_ilp8_SS_pad dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB final r4 k_half_sg32_ilp8_SV probe_bmg_final.bin k_half_sg32_ilp8_SV dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r4 k_half_sg32_ilp8_SV probe_bmg.bin k_half_sg32_ilp8_SV dev1 iters 3125000: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB final r4 k_half_sg32_ilp8_SV_pad probe_bmg_final.bin k_half_sg32_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r4 k_half_sg32_ilp8_SV_pad probe_bmg.bin k_half_sg32_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 35.19 med 35.20 max 35.20, checksum 12e04063e5200000
+FREQ 2800
+PRB final r4 k_half_sg32_ilp8_VS probe_bmg_final.bin k_half_sg32_ilp8_VS dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r4 k_half_sg32_ilp8_VS probe_bmg.bin k_half_sg32_ilp8_VS dev1 iters 3125000: TFLOPS min 41.68 med 41.71 max 41.76, checksum 12e04063e5200000
+FREQ 0
+PRB final r4 k_half_sg32_ilp8_VS_pad probe_bmg_final.bin k_half_sg32_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB stock r4 k_half_sg32_ilp8_VS_pad probe_bmg.bin k_half_sg32_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+PRB final r4 k_half_sg32_ilp16_SS probe_bmg_final.bin k_half_sg32_ilp16_SS dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r4 k_half_sg32_ilp16_SS probe_bmg.bin k_half_sg32_ilp16_SS dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r4 k_half_sg32_ilp16_SS_pad probe_bmg_final.bin k_half_sg32_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r4 k_half_sg32_ilp16_SS_pad probe_bmg.bin k_half_sg32_ilp16_SS_pad dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r4 k_half_sg32_ilp16_SV probe_bmg_final.bin k_half_sg32_ilp16_SV dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r4 k_half_sg32_ilp16_SV probe_bmg.bin k_half_sg32_ilp16_SV dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r4 k_half_sg32_ilp16_SV_pad probe_bmg_final.bin k_half_sg32_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r4 k_half_sg32_ilp16_SV_pad probe_bmg.bin k_half_sg32_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 37.63 med 37.63 max 37.63, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r4 k_half_sg32_ilp16_VS probe_bmg_final.bin k_half_sg32_ilp16_VS dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r4 k_half_sg32_ilp16_VS probe_bmg.bin k_half_sg32_ilp16_VS dev1 iters 1562500: TFLOPS min 42.52 med 42.53 max 42.54, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r4 k_half_sg32_ilp16_VS_pad probe_bmg_final.bin k_half_sg32_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB stock r4 k_half_sg32_ilp16_VS_pad probe_bmg.bin k_half_sg32_ilp16_VS_pad dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+PRB final r4 k_float_sg32_ilp4_SV_pad probe_bmg_final.bin k_float_sg32_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 22.80 med 22.81 max 22.82, checksum 1195095bff000000
+FREQ 2800
+PRB stock r4 k_float_sg32_ilp4_SV_pad probe_bmg.bin k_float_sg32_ilp4_SV_pad dev1 iters 6250000: TFLOPS min 19.62 med 19.62 max 19.63, checksum 1195095bff000000
+FREQ 2800
+PRB final r4 k_float_sg32_ilp4_VS probe_bmg_final.bin k_float_sg32_ilp4_VS dev1 iters 6250000: TFLOPS min 22.80 med 22.84 max 22.84, checksum 1195095bff000000
+FREQ 2800
+PRB stock r4 k_float_sg32_ilp4_VS probe_bmg.bin k_float_sg32_ilp4_VS dev1 iters 6250000: TFLOPS min 22.80 med 22.82 max 22.84, checksum 1195095bff000000
+FREQ 2800
+PRB final r4 k_float_sg32_ilp4_VS_pad probe_bmg_final.bin k_float_sg32_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 22.74 med 22.82 max 22.87, checksum 1195095bff000000
+FREQ 2800
+PRB stock r4 k_float_sg32_ilp4_VS_pad probe_bmg.bin k_float_sg32_ilp4_VS_pad dev1 iters 6250000: TFLOPS min 22.70 med 22.77 max 22.77, checksum 1195095bff000000
+FREQ 2800
+PRB final r4 k_float_sg32_ilp8_SV_pad probe_bmg_final.bin k_float_sg32_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 22.90 med 22.91 max 22.92, checksum 7681734312040000
+FREQ 0
+PRB stock r4 k_float_sg32_ilp8_SV_pad probe_bmg.bin k_float_sg32_ilp8_SV_pad dev1 iters 3125000: TFLOPS min 20.67 med 20.67 max 20.68, checksum 7681734312040000
+FREQ 2800
+PRB final r4 k_float_sg32_ilp8_VS probe_bmg_final.bin k_float_sg32_ilp8_VS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 2800
+PRB stock r4 k_float_sg32_ilp8_VS probe_bmg.bin k_float_sg32_ilp8_VS dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 2800
+PRB final r4 k_float_sg32_ilp8_VS_pad probe_bmg_final.bin k_float_sg32_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.92 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 2800
+PRB stock r4 k_float_sg32_ilp8_VS_pad probe_bmg.bin k_float_sg32_ilp8_VS_pad dev1 iters 3125000: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 2800
+PRB final r4 k_float_sg32_ilp16_SV_pad probe_bmg_final.bin k_float_sg32_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum c0b298ead0040000
+FREQ 2800
+PRB stock r4 k_float_sg32_ilp16_SV_pad probe_bmg.bin k_float_sg32_ilp16_SV_pad dev1 iters 1562500: TFLOPS min 21.99 med 22.19 max 22.23, checksum c0b298ead0040000
+FREQ 2800
+PRB final r4 k_float_sg32_ilp16_VS probe_bmg_final.bin k_float_sg32_ilp16_VS dev1 iters 1562500: TFLOPS min 22.58 med 22.58 max 22.58, checksum c0b298ead0040000
+FREQ 2800
+PRB stock r4 k_float_sg32_ilp16_VS probe_bmg.bin k_float_sg32_ilp16_VS dev1 iters 1562500: TFLOPS min 21.59 med 21.59 max 21.59, checksum c0b298ead0040000
+FREQ 2800
+REG final r4 lid_mad regress_bmg_final.bin lid_mad dev1 iters 1000000: TFLOPS min 13.032 med 13.072 max 13.075, checksum 29db5d816efc0000
+FREQ 2800
+REG stock r4 lid_mad regress_bmg.bin lid_mad dev1 iters 1000000: TFLOPS min 13.092 med 13.093 max 13.096, checksum 29db5d816efc0000
+FREQ 2800
+REG final r4 saxpy_loop regress_bmg_final.bin saxpy_loop dev1 iters 200000: TFLOPS min 2.302 med 2.310 max 2.323, checksum 33ff1e9404d00000
+FREQ 2800
+REG stock r4 saxpy_loop regress_bmg.bin saxpy_loop dev1 iters 200000: TFLOPS min 2.176 med 2.181 max 2.186, checksum 33ff1e9404d00000
+FREQ 2800
+REG final r4 horner regress_bmg_final.bin horner dev1 iters 200000: TFLOPS min 22.664 med 22.847 max 22.918, checksum 3370ddaa0b140000
+FREQ 2800
+REG stock r4 horner regress_bmg.bin horner dev1 iters 200000: TFLOPS min 20.957 med 21.030 max 21.217, checksum 3370ddaa0b140000
+FREQ 2800
+REG final r4 dfma16 regress_bmg_final.bin dfma16 dev1 iters 50000: TFLOPS min 1.430 med 1.430 max 1.430, checksum 15b1dcfe38400000
+FREQ 2800
+REG stock r4 dfma16 regress_bmg.bin dfma16 dev1 iters 50000: TFLOPS min 1.428 med 1.428 max 1.428, checksum 15b1dcfe38400000
+FREQ 2800
+VAR final r4 k_half_sg16_ilp4_SV variants_bmg_final.bin k_half_sg16_ilp4_SV dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum be28678481880000
+FREQ 2800
+VAR stock r4 k_half_sg16_ilp4_SV variants_bmg.bin k_half_sg16_ilp4_SV dev1 iters 1562500: TFLOPS min 21.91 med 21.91 max 21.91, checksum be28678481880000
+FREQ 2800
+VAR final r4 k_half_sg16_ilp4_VS variants_bmg_final.bin k_half_sg16_ilp4_VS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum be28678481880000
+FREQ 2800
+VAR stock r4 k_half_sg16_ilp4_VS variants_bmg.bin k_half_sg16_ilp4_VS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum be28678481880000
+FREQ 2800
+VAR final r4 k_half_sg16_ilp8_SV variants_bmg_final.bin k_half_sg16_ilp8_SV dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+VAR stock r4 k_half_sg16_ilp8_SV variants_bmg.bin k_half_sg16_ilp8_SV dev1 iters 781250: TFLOPS min 22.30 med 22.31 max 22.32, checksum d8670431f2900000
+FREQ 2800
+VAR final r4 k_half_sg16_ilp8_VS variants_bmg_final.bin k_half_sg16_ilp8_VS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+VAR stock r4 k_half_sg16_ilp8_VS variants_bmg.bin k_half_sg16_ilp8_VS dev1 iters 781250: TFLOPS min 19.45 med 20.32 max 20.68, checksum d8670431f2900000
+FREQ 2800
+VAR final r4 k_half_sg16_ilp8_SS variants_bmg_final.bin k_half_sg16_ilp8_SS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum d8670431f2900000
+FREQ 2800
+VAR stock r4 k_half_sg16_ilp8_SS variants_bmg.bin k_half_sg16_ilp8_SS dev1 iters 781250: TFLOPS min 22.67 med 22.67 max 22.67, checksum d8670431f2900000
+FREQ 2800
+VAR final r4 k_half_sg16_ilp16_SV variants_bmg_final.bin k_half_sg16_ilp16_SV dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+VAR stock r4 k_half_sg16_ilp16_SV variants_bmg.bin k_half_sg16_ilp16_SV dev1 iters 390625: TFLOPS min 22.75 med 22.76 max 22.76, checksum f2a5a0df63980000
+FREQ 2800
+VAR final r4 k_half_sg16_ilp16_VS variants_bmg_final.bin k_half_sg16_ilp16_VS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+VAR stock r4 k_half_sg16_ilp16_VS variants_bmg.bin k_half_sg16_ilp16_VS dev1 iters 390625: TFLOPS min 20.51 med 20.82 max 20.82, checksum f2a5a0df63980000
+FREQ 2800
+VAR final r4 k_half_sg16_ilp16_SS variants_bmg_final.bin k_half_sg16_ilp16_SS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum f2a5a0df63980000
+FREQ 2800
+VAR stock r4 k_half_sg16_ilp16_SS variants_bmg.bin k_half_sg16_ilp16_SS dev1 iters 390625: TFLOPS min 22.80 med 22.80 max 22.80, checksum f2a5a0df63980000
+FREQ 2800
+VAR final r4 k_float_sg16_ilp4_SV variants_bmg_final.bin k_float_sg16_ilp4_SV dev1 iters 1562500: TFLOPS min 22.70 med 22.70 max 22.70, checksum 1cc644adff800000
+FREQ 2800
+VAR stock r4 k_float_sg16_ilp4_SV variants_bmg.bin k_float_sg16_ilp4_SV dev1 iters 1562500: TFLOPS min 18.18 med 18.18 max 18.18, checksum 1cc644adff800000
+FREQ 2800
+VAR final r4 k_float_sg16_ilp4_VS variants_bmg_final.bin k_float_sg16_ilp4_VS dev1 iters 1562500: TFLOPS min 22.65 med 22.65 max 22.66, checksum 1cc644adff800000
+FREQ 2800
+VAR stock r4 k_float_sg16_ilp4_VS variants_bmg.bin k_float_sg16_ilp4_VS dev1 iters 1562500: TFLOPS min 22.65 med 22.65 max 22.66, checksum 1cc644adff800000
+FREQ 2800
+VAR final r4 k_float_sg16_ilp8_SV variants_bmg_final.bin k_float_sg16_ilp8_SV dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+VAR stock r4 k_float_sg16_ilp8_SV variants_bmg.bin k_float_sg16_ilp8_SV dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+VAR final r4 k_float_sg16_ilp8_SS variants_bmg_final.bin k_float_sg16_ilp8_SS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+VAR stock r4 k_float_sg16_ilp8_SS variants_bmg.bin k_float_sg16_ilp8_SS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 29194aa189020000
+FREQ 2800
+VAR final r4 k_float_sg16_ilp16_SV variants_bmg_final.bin k_float_sg16_ilp16_SV dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+VAR stock r4 k_float_sg16_ilp16_SV variants_bmg.bin k_float_sg16_ilp16_SV dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+VAR final r4 k_float_sg16_ilp16_SS variants_bmg_final.bin k_float_sg16_ilp16_SS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+VAR stock r4 k_float_sg16_ilp16_SS variants_bmg.bin k_float_sg16_ilp16_SS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum 31195d7568020000
+FREQ 2800
+VAR final r4 k_half_sg32_ilp4_SV variants_bmg_final.bin k_half_sg32_ilp4_SV dev1 iters 1562500: TFLOPS min 45.86 med 45.87 max 45.87, checksum 91d3cb0903100000
+FREQ 2800
+VAR stock r4 k_half_sg32_ilp4_SV variants_bmg.bin k_half_sg32_ilp4_SV dev1 iters 1562500: TFLOPS min 45.67 med 45.69 max 45.69, checksum 91d3cb0903100000
+FREQ 2800
+VAR final r4 k_half_sg32_ilp8_SV variants_bmg_final.bin k_half_sg32_ilp8_SV dev1 iters 781250: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+VAR stock r4 k_half_sg32_ilp8_SV variants_bmg.bin k_half_sg32_ilp8_SV dev1 iters 781250: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+VAR final r4 k_half_sg32_ilp8_VS variants_bmg_final.bin k_half_sg32_ilp8_VS dev1 iters 781250: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+VAR stock r4 k_half_sg32_ilp8_VS variants_bmg.bin k_half_sg32_ilp8_VS dev1 iters 781250: TFLOPS min 34.87 med 34.89 max 34.89, checksum 12e04063e5200000
+FREQ 2800
+VAR final r4 k_half_sg32_ilp8_SS variants_bmg_final.bin k_half_sg32_ilp8_SS dev1 iters 781250: TFLOPS min 45.86 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 2800
+VAR stock r4 k_half_sg32_ilp8_SS variants_bmg.bin k_half_sg32_ilp8_SS dev1 iters 781250: TFLOPS min 45.87 med 45.87 max 45.87, checksum 12e04063e5200000
+FREQ 0
+VAR final r4 k_half_sg32_ilp16_SV variants_bmg_final.bin k_half_sg32_ilp16_SV dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR stock r4 k_half_sg32_ilp16_SV variants_bmg.bin k_half_sg32_ilp16_SV dev1 iters 390625: TFLOPS min 45.87 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR final r4 k_half_sg32_ilp16_VS variants_bmg_final.bin k_half_sg32_ilp16_VS dev1 iters 390625: TFLOPS min 45.87 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR stock r4 k_half_sg32_ilp16_VS variants_bmg.bin k_half_sg32_ilp16_VS dev1 iters 390625: TFLOPS min 44.84 med 44.84 max 44.84, checksum 93ecb5bec7300000
+FREQ 2633
+VAR final r4 k_half_sg32_ilp16_SS variants_bmg_final.bin k_half_sg32_ilp16_SS dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR stock r4 k_half_sg32_ilp16_SS variants_bmg.bin k_half_sg32_ilp16_SS dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 93ecb5bec7300000
+FREQ 2800
+VAR final r4 k_float_sg32_ilp4_VS variants_bmg_final.bin k_float_sg32_ilp4_VS dev1 iters 1562500: TFLOPS min 22.93 med 22.93 max 22.93, checksum 1195095bff000000
+FREQ 2800
+VAR stock r4 k_float_sg32_ilp4_VS variants_bmg.bin k_float_sg32_ilp4_VS dev1 iters 1562500: TFLOPS min 19.28 med 19.28 max 19.28, checksum 1195095bff000000
+FREQ 2800
+VAR final r4 k_float_sg32_ilp8_VS variants_bmg_final.bin k_float_sg32_ilp8_VS dev1 iters 781250: TFLOPS min 22.93 med 22.93 max 22.93, checksum 7681734312040000
+FREQ 2800
+VAR stock r4 k_float_sg32_ilp8_VS variants_bmg.bin k_float_sg32_ilp8_VS dev1 iters 781250: TFLOPS min 20.79 med 20.79 max 20.80, checksum 7681734312040000
+FREQ 2800
+VAR final r4 k_float_sg32_ilp16_VS variants_bmg_final.bin k_float_sg32_ilp16_VS dev1 iters 390625: TFLOPS min 22.93 med 22.93 max 22.93, checksum c0b298ead0040000
+FREQ 2800
+VAR stock r4 k_float_sg32_ilp16_VS variants_bmg.bin k_float_sg32_ilp16_VS dev1 iters 390625: TFLOPS min 22.89 med 22.89 max 22.89, checksum c0b298ead0040000
+FREQ 2800
+VAR final r4 h_float_sg16_ilp32_SV variants2_bmg_final.bin h_float_sg16_ilp32_SV dev1 iters 390625: TFLOPS min 22.90 med 22.90 max 22.91, checksum 3d6c6368f1840000
+FREQ 2800
+VAR stock r4 h_float_sg16_ilp32_SV variants2_bmg.bin h_float_sg16_ilp32_SV dev1 iters 390625: TFLOPS min 22.90 med 22.91 max 22.91, checksum 3d6c6368f1840000
+FREQ 2800
+VAR final r4 h_float_sg16_ilp48_VS variants2_bmg_final.bin h_float_sg16_ilp48_VS dev1 iters 260416: TFLOPS min 22.93 med 22.93 max 22.93, checksum c16c6cd2e1040000
+FREQ 2800
+VAR stock r4 h_float_sg16_ilp48_VS variants2_bmg.bin h_float_sg16_ilp48_VS dev1 iters 260416: TFLOPS min 22.62 med 22.63 max 22.63, checksum c16c6cd2e1040000
+FREQ 2800
+VAR final r4 h_half_sg32_ilp32_SV variants2_bmg_final.bin h_half_sg32_ilp32_SV dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 14f92b19a9400000
+FREQ 2800
+VAR stock r4 h_half_sg32_ilp32_SV variants2_bmg.bin h_half_sg32_ilp32_SV dev1 iters 390625: TFLOPS min 45.87 med 45.87 max 45.87, checksum 14f92b19a9400000
+FREQ 2800
+VAR final r4 h_half_sg32_ilp32_VS variants2_bmg_final.bin h_half_sg32_ilp32_VS dev1 iters 390625: TFLOPS min 45.86 med 45.87 max 45.87, checksum 14f92b19a9400000
+FREQ 2800
+VAR stock r4 h_half_sg32_ilp32_VS variants2_bmg.bin h_half_sg32_ilp32_VS dev1 iters 390625: TFLOPS min 44.15 med 44.16 max 44.16, checksum 14f92b19a9400000
+FREQ 2800
+VAR final r4 h_half_sg32_ilp48_SV variants2_bmg_final.bin h_half_sg32_ilp48_SV dev1 iters 260416: TFLOPS min 44.66 med 44.67 max 44.68, checksum d57f65c71a480000
+FREQ 2800
+VAR stock r4 h_half_sg32_ilp48_SV variants2_bmg.bin h_half_sg32_ilp48_SV dev1 iters 260416: TFLOPS min 40.11 med 40.12 max 40.13, checksum d57f65c71a480000
+FREQ 2800
+VAR final r4 h_half_sg32_ilp48_VS variants2_bmg_final.bin h_half_sg32_ilp48_VS dev1 iters 260416: TFLOPS min 44.74 med 44.77 max 44.78, checksum d57f65c71a480000
+FREQ 2800
+VAR stock r4 h_half_sg32_ilp48_VS variants2_bmg.bin h_half_sg32_ilp48_VS dev1 iters 260416: TFLOPS min 45.21 med 45.24 max 45.24, checksum d57f65c71a480000
+FREQ 2800
+Wed Dec  2 02:40:13 UTC 2026

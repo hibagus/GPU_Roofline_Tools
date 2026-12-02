@@ -1,0 +1,13 @@
+F0_p8_ref k_float_sg32_ilp8_SV patched/k_float_sg32_ilp8_SV.asm
+F1_p8_C98 k_float_sg32_ilp8_SV patched/k_float_sg32_ilp8_SV.asm 35:98 36:99
+F2_p8_C100 k_float_sg32_ilp8_SV patched/k_float_sg32_ilp8_SV.asm 35:100 36:101
+F3_p8_C97 k_float_sg32_ilp8_SV patched/k_float_sg32_ilp8_SV.asm 35:97 36:98
+F4_p8_C99 k_float_sg32_ilp8_SV patched/k_float_sg32_ilp8_SV.asm 35:99 36:100
+F5_p16_ref k_float_sg32_ilp16_SV patched/k_float_sg32_ilp16_SV.asm
+F6_p16_C98 k_float_sg32_ilp16_SV patched/k_float_sg32_ilp16_SV.asm 35:98 36:99
+F7_p16_C100 k_float_sg32_ilp16_SV patched/k_float_sg32_ilp16_SV.asm 35:100 36:101
+F8_p16_C115 k_float_sg32_ilp16_SV patched/k_float_sg32_ilp16_SV.asm 35:115 36:116
+D0_s8_ref k_float_sg32_ilp8_SV stock/k_float_sg32_ilp8_SV.asm
+D1_s8_k1 k_float_sg32_ilp8_SV stock/k_float_sg32_ilp8_SV.asm 22:98 23:99
+D2_s8_k2 k_float_sg32_ilp8_SV stock/k_float_sg32_ilp8_SV.asm 22:98 23:99 38:114 39:115
+D3_s8_k2b k_float_sg32_ilp8_SV stock/k_float_sg32_ilp8_SV.asm 24:98 25:99 72:114 73:115

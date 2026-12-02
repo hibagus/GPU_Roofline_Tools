@@ -1,0 +1,5 @@
+m8_even_q1 ilp8_SS_pad stock asm=v/m8_even_q1.src.asm
+m8_odd_q126 ilp8_SS_pad stock asm=v/m8_odd_q126.src.asm
+m8_odd_q1 ilp8_SS_pad stock asm=v/m8_odd_q1.src.asm
+m8_even_q126 ilp8_SS_pad stock asm=v/m8_even_q126.src.asm
+m8_stock_odd_q126 ilp8_SS_pad stock asm=v/m8_stock_odd_q126.src.asm

@@ -1,0 +1,24 @@
+fix_pa_ilp4_SS ilp4_SS patched asm=v/fix_pa_ilp4_SS.src.asm
+pa_ilp4_SS ilp4_SS patched
+fix_pa_ilp4_VS_pad ilp4_VS_pad patched asm=v/fix_pa_ilp4_VS_pad.src.asm
+pa_ilp4_VS_pad ilp4_VS_pad patched
+fix_pa_ilp4_VS ilp4_VS patched asm=v/fix_pa_ilp4_VS.src.asm
+pa_ilp4_VS ilp4_VS patched
+fix_pa_ilp4_SV ilp4_SV patched asm=v/fix_pa_ilp4_SV.src.asm
+pa_ilp4_SV ilp4_SV patched
+fix_pa_ilp4_SS_pad ilp4_SS_pad patched asm=v/fix_pa_ilp4_SS_pad.src.asm
+pa_ilp4_SS_pad ilp4_SS_pad patched
+fix_pa_ilp8_SV ilp8_SV patched asm=v/fix_pa_ilp8_SV.src.asm
+pa_ilp8_SV ilp8_SV patched
+fix_pa_ilp8_SV_pad ilp8_SV_pad patched asm=v/fix_pa_ilp8_SV_pad.src.asm
+pa_ilp8_SV_pad ilp8_SV_pad patched
+fix_pa_ilp8_SS_pad ilp8_SS_pad patched asm=v/fix_pa_ilp8_SS_pad.src.asm
+pa_ilp8_SS_pad ilp8_SS_pad patched
+fix_pa_ilp8_VS_pad ilp8_VS_pad patched asm=v/fix_pa_ilp8_VS_pad.src.asm
+pa_ilp8_VS_pad ilp8_VS_pad patched
+fix_pa_ilp8_VS ilp8_VS patched asm=v/fix_pa_ilp8_VS.src.asm
+pa_ilp8_VS ilp8_VS patched
+fix_st_ilp4_SS_pad ilp4_SS_pad stock asm=v/fix_st_ilp4_SS_pad.src.asm
+fix_st_ilp4_SV_pad ilp4_SV_pad stock asm=v/fix_st_ilp4_SV_pad.src.asm
+fix_st_ilp4_VS_pad ilp4_VS_pad stock asm=v/fix_st_ilp4_VS_pad.src.asm
+fix_st_ilp16_SV_pad ilp16_SV_pad stock asm=v/fix_st_ilp16_SV_pad.src.asm

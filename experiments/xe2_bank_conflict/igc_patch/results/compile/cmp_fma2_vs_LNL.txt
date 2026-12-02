@@ -1,0 +1,2 @@
+fma2                               | base_L  LOCAL_ROUND_ROBIN_BC i=  232 sp=0 h32 n=128 +40.06 (H 0 S 3 L 125 E1 0.00) TF 34.94 | v2_LNL* LOCAL_ROUND_ROBIN_BC i=  232 sp=0 h32 n=128 + 0.00 (H 0 S 0 L 0 E1 0.00) TF 45.87 | final_* LOCAL_ROUND_ROBIN_BC i=  232 sp=0 h32 n=128 + 0.00 (H 0 S 0 L 0 E1 0.00) TF 45.87
+TOTALS fma2_vs {'base_LNL.extra@final_LNL': 40.06, 'base_LNL.extra@v2_LNL': 40.06, 'final_LNL.better': 1, 'final_LNL.changed': 1, 'final_LNL.extra': 0.0, 'kernels': 1, 'v2_LNL.better': 1, 'v2_LNL.changed': 1, 'v2_LNL.extra': 0.0}
