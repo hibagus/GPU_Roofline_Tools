@@ -1,4 +1,4 @@
-// Level Zero runner for the judge "variants" (k_*) and "variants2" (h_*) kernels in a native zebin.
+// Level Zero runner for the "variants" (k_*) and "variants2" (h_*) kernels in a native zebin.
 // variants : k_<half|float>_sg<16|32>_ilp<N>_<XX>(T* A, T s, T t, const T* C, const T* D, uint iters), 4 x ILP fma per iter
 // variants2: h_<half|float>_sg<16|32>_ilp<N>_<XX>(T* A, T s, const T* C, uint iters, T t), U x ILP fma per iter
 //            (U = 2 for ILP 32/48, 1 for ILP 64/96)

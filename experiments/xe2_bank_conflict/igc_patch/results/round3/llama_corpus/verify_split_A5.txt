@@ -1,0 +1,41 @@
+{"install": "<work>/inst/A5", "mode": "verify", "extra_visa": "", "jobs": 382, "host": "<host>", "start": "2026-12-03 07:11:10", "libs": ["<work>/inst/A5/lib/libigc.so.2"], "rev": "cd30112302d8449a5c0937f1b4228b8d2fee1c8e", "end": "2026-12-03 07:11:24"}
+jobs 382  kernels compiled 347
+status: ok 347, raverify 35
+by group: llsplit: ok 347, raverify 35 (347 kernels)
+
+not ok:
+  llsplit/OCL_asm0436ff27ff810d02/001: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r38.0
+  llsplit/OCL_asm0436ff27ff810d02/003: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r126.0
+  llsplit/OCL_asm0436ff27ff810d02/005: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r5.0
+  llsplit/OCL_asm0436ff27ff810d02/007: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r51.0
+  llsplit/OCL_asm0436ff27ff810d02/009: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r126.0
+  llsplit/OCL_asm0436ff27ff810d02/011: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r5.0
+  llsplit/OCL_asm0436ff27ff810d02/013: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r106.0
+  llsplit/OCL_asm0436ff27ff810d02/015: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r10.0
+  llsplit/OCL_asm0436ff27ff810d02/017: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r124.0
+  llsplit/OCL_asm0436ff27ff810d02/019: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r5.0
+  llsplit/OCL_asm0436ff27ff810d02/021: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r106.0
+  llsplit/OCL_asm0436ff27ff810d02/023: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting variables:  and  assigned to r14.0
+  llsplit/OCL_asm0436ff27ff810d02/025: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r10.0
+  llsplit/OCL_asm0436ff27ff810d02/027: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r122.0
+  llsplit/OCL_asm0436ff27ff810d02/029: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r8.0
+  llsplit/OCL_asm0436ff27ff810d02/031: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r8.0
+  llsplit/OCL_asm0436ff27ff810d02/033: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting variables:  and  assigned to r14.0
+  llsplit/OCL_asm0436ff27ff810d02/035: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r124.0
+  llsplit/OCL_asm0436ff27ff810d02/037: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r35.0
+  llsplit/OCL_asm0436ff27ff810d02/039: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r94.0
+  llsplit/OCL_asm0436ff27ff810d02/041: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r89.0
+  llsplit/OCL_asm0436ff27ff810d02/043: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r35.0
+  llsplit/OCL_asm0436ff27ff810d02/045: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r94.0
+  llsplit/OCL_asm0436ff27ff810d02/047: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r106.0
+  llsplit/OCL_asm0436ff27ff810d02/049: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r116.0
+  llsplit/OCL_asm0436ff27ff810d02/051: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r60.0
+  llsplit/OCL_asm0436ff27ff810d02/053: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r94.0
+  llsplit/OCL_asm0436ff27ff810d02/055: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r106.0
+  llsplit/OCL_asm0436ff27ff810d02/057: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting variables:  and  assigned to r9.0
+  llsplit/OCL_asm0436ff27ff810d02/059: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r36.0
+  llsplit/OCL_asm0436ff27ff810d02/061: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r80.0
+  llsplit/OCL_asm0436ff27ff810d02/063: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r94.0
+  llsplit/OCL_asm0436ff27ff810d02/065: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r34.0
+  llsplit/OCL_asm0436ff27ff810d02/067: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting variables:  and  assigned to r14.0
+  llsplit/OCL_asm08be5a5ccc4c05ed/309: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r83.0

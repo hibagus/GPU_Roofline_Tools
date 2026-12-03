@@ -1,0 +1,5 @@
+A=<install>/B5 visa_a=''  B=<install>/C4b visa_b=''  device=cri opts=''
+jobs 337; jobs failing on A 40; jobs with different rc on A and B 0
+kernels 1058: iga_err/same 1058
+by group: grt/same 306, harness/same 231, lit/same 109, ocltests/same 372, sycl/same 40
+kernels without a floating-point mad that are not identical: 0

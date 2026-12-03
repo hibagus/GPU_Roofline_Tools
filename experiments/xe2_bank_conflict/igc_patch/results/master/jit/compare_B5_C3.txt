@@ -1,0 +1,65 @@
+# compare.py A=retime1/jit/B5 B=retime1/jit/C3 (rates in TFLOP/s; ILP ilp1k is 32x the real rate; delta = B vs A; thr 0.5%)
+# libigc mapped by JIT processes in A: ['inst/B5/lib/libigc.so.2.45.0+0']
+# libigc mapped by JIT processes in B: ['inst/C3/lib/libigc.so.2.45.0+0']
+set  kernel                                       code      n     A med     B med   delta            A range            B range  out  verdict
+SYCL float_sg16_ilp16_VS                          -      3/3     22.120    22.930  +3.66%    22.110-  22.130    22.930-  22.930  ok   faster
+SYCL float_sg16_ilp8_VS                           -      3/3     21.490    22.920  +6.65%    21.490-  21.500    22.920-  22.920  ok   faster
+SYCL float_sg32_ilp16_VS                          -      3/3     21.640    22.930  +5.96%    21.640-  21.640    22.930-  22.930  ok   faster
+SYCL half_sg16_ilp16_SS                           -      3/3     21.970    22.930  +4.37%    21.970-  21.970    22.930-  22.930  ok   faster
+SYCL half_sg16_ilp16_SV                           -      3/3     22.360    21.970  -1.74%    22.360-  22.360    21.970-  21.970  ok   slower
+SYCL half_sg16_ilp16_VV                           -      3/3     22.360    22.160  -0.89%    22.350-  22.360    22.140-  22.190  ok   slower
+SYCL half_sg16_ilp8_SS                            -      3/3     22.000    22.460  +2.09%    21.920-  22.000    22.460-  22.470  ok   faster
+SYCL half_sg16_ilp8_SV                            -      3/3     22.600    21.090  -6.68%    22.530-  22.680    21.090-  21.100  ok   slower
+SYCL half_sg16_ilp8_VS                            -      3/3     20.210    21.110  +4.45%    20.050-  20.220    21.110-  21.110  ok   faster
+SYCL half_sg32_ilp16_VS                           -      3/3     43.110    45.850  +6.36%    43.110-  43.110    45.850-  45.850  ok   faster
+SYCL half_sg32_ilp4_SV                            -      3/3     45.310    45.740  +0.95%    45.300-  45.360    45.740-  45.740  ok   faster
+SYCL half_sg32_ilp4_VS                            -      3/3     43.070    45.760  +6.25%    43.050-  43.080    45.750-  45.760  ok   faster
+SYCL half_sg32_ilp8_VS                            -      3/3     41.800    45.840  +9.67%    41.790-  41.830    45.840-  45.840  ok   faster
+GRT  FMA1_fp16_sg16_ilp1                          DIFF   3/3      8.795     9.864 +12.15%     8.793-   8.796     9.859-   9.899  ok   faster
+GRT  FMA1_fp16_sg16_ilp16                         DIFF   3/3     22.711    22.766  +0.24%    22.702-  22.722    22.750-  22.860  ok   ~
+GRT  FMA1_fp16_sg16_ilp2                          DIFF   3/3     16.244    18.407 +13.31%    16.141-  16.283    18.386-  18.430  ok   faster
+GRT  FMA1_fp16_sg16_ilp4                          DIFF   3/3     21.765    22.816  +4.83%    21.763-  21.781    22.815-  22.851  ok   faster
+GRT  FMA1_fp16_sg16_ilp8                          DIFF   3/3     21.360    21.340  -0.10%    21.358-  21.451    21.308-  21.351  ok   ~
+GRT  FMA1_fp16_sg32_ilp8                          DIFF   3/3     45.653    45.615  -0.08%    45.580-  45.660    45.606-  45.626  ok   ~
+GRT  FMA1_fp32_sg16_ilp1                          DIFF   3/3      9.245    11.247 +21.65%     9.244-   9.252    11.050-  11.251  ok   faster
+GRT  FMA1_fp32_sg16_ilp16                         DIFF   3/3     22.760    22.830  +0.31%    22.755-  22.768    22.765-  22.857  ok   ~
+GRT  FMA1_fp32_sg16_ilp2                          DIFF   3/3     15.214    17.303 +13.73%    15.176-  15.224    16.760-  18.237  ok   faster freq!
+GRT  FMA1_fp64_sg16_ilp1                          DIFF   3/3      0.656     0.656  -0.00%     0.656-   0.656     0.656-   0.656  ok   ~
+GRT  FMA1_fp64_sg16_ilp4                          DIFF   3/3      0.706     0.706  +0.01%     0.706-   0.706     0.706-   0.706  ok   ~
+GRT  FMA2_fp16_sg16_ilp1                          DIFF   3/3      9.640    10.162  +5.42%     9.632-   9.640    10.153-  10.186  ok   faster
+GRT  FMA2_fp16_sg16_ilp16                         DIFF   3/3     21.741    22.056  +1.45%    21.718-  21.787    22.047-  22.078  ok   faster
+GRT  FMA2_fp16_sg16_ilp2                          DIFF   3/3     17.026    15.701  -7.78%    17.016-  17.063    15.681-  15.708  ok   slower
+GRT  FMA2_fp16_sg16_ilp4                          DIFF   3/3     20.004    20.043  +0.20%    19.969-  20.006    19.973-  20.104  ok   ~
+GRT  FMA2_fp16_sg16_ilp8                          DIFF   3/3     21.219    21.235  +0.07%    21.183-  21.272    21.228-  21.251  ok   ~
+GRT  FMA2_fp16_sg32_ilp1                          DIFF   3/3     22.111    21.499  -2.77%    21.515-  22.118    21.475-  22.147  ok   ~
+GRT  FMA2_fp16_sg32_ilp16                         DIFF   3/3     42.824    45.559  +6.39%    42.782-  42.879    45.548-  45.662  ok   faster
+GRT  FMA2_fp16_sg32_ilp2                          DIFF   3/3     32.606    33.525  +2.82%    32.577-  32.615    33.385-  33.655  ok   faster freq!
+GRT  FMA2_fp16_sg32_ilp4                          DIFF   3/3     36.559    43.908 +20.10%    36.550-  36.987    41.798-  44.061  ok   faster
+GRT  FMA2_fp16_sg32_ilp8                          DIFF   3/3     40.618    45.642 +12.37%    40.593-  40.656    45.444-  45.809  ok   faster
+GRT  FMA2_fp32_sg16_ilp1                          DIFF   3/3      9.236    11.347 +22.86%     9.234-   9.242    11.254-  11.485  ok   faster
+GRT  FMA2_fp32_sg16_ilp16                         DIFF   3/3     22.413    22.762  +1.56%    22.111-  22.448    22.748-  22.874  ok   faster
+GRT  FMA2_fp32_sg16_ilp2                          DIFF   3/3     15.209    17.001 +11.78%    15.168-  15.214    16.940-  17.395  ok   faster freq!
+GRT  FMA2_fp32_sg16_ilp8                          DIFF   3/3     20.825    22.707  +9.03%    20.824-  20.864    22.706-  22.709  ok   faster
+GRT  FMA2_fp32_sg32_ilp1                          DIFF   3/3     15.257    20.601 +35.02%    15.246-  15.271    20.591-  20.815  ok   faster
+GRT  FMA2_fp32_sg32_ilp16                         DIFF   3/3     22.007    22.869  +3.92%    21.993-  22.010    22.861-  22.893  ok   faster
+GRT  FMA2_fp32_sg32_ilp2                          DIFF   3/3     18.186    22.885 +25.84%    18.062-  18.189    22.869-  22.897  ok   faster freq!
+GRT  FMA2_fp64_sg16_ilp1                          DIFF   3/3      0.621     0.656  +5.73%     0.621-   0.621     0.656-   0.656  ok   faster
+GRT  FMA2_fp64_sg16_ilp4                          DIFF   3/3      0.695     0.706  +1.58%     0.695-   0.695     0.706-   0.706  ok   faster
+GRT  FMA3_fp16_sg16_ilp16                         DIFF   3/3     22.157    22.149  -0.04%    22.132-  22.203    22.127-  22.181  ok   ~
+GRT  FMA3_fp16_sg16_ilp2                          DIFF   3/3     17.486    17.599  +0.65%    17.428-  17.620    17.487-  17.602  ok   ~
+GRT  FMA3_fp16_sg16_ilp4                          DIFF   3/3     20.163    20.657  +2.45%    20.076-  20.194    20.634-  20.684  ok   faster
+GRT  FMA3_fp16_sg16_ilp8                          DIFF   3/3     20.591    21.496  +4.39%    20.557-  20.607    21.484-  21.497  ok   faster freq!
+
+# 79 kernels/configs: 32 faster, 4 slower (>0.5% and non-overlapping ranges), 43 ~; 34 with changed code (OpenCL/ILP/GRT); output mismatches: 0; kernels with >2% off-2800 samples in a process: 7
+# slower: GRT:FMA2_fp16_sg16_ilp2 -7.78%, SYCL:half_sg16_ilp8_SV -6.68%, SYCL:half_sg16_ilp16_SV -1.74%, SYCL:half_sg16_ilp16_VV -0.89%
+# faster: GRT:FMA2_fp32_sg32_ilp1 +35.02%, GRT:FMA2_fp32_sg32_ilp2 +25.84%, GRT:FMA2_fp32_sg16_ilp1 +22.86%, GRT:FMA1_fp32_sg16_ilp1 +21.65%, GRT:FMA2_fp16_sg32_ilp4 +20.10%, GRT:FMA1_fp32_sg16_ilp2 +13.73%, GRT:FMA1_fp16_sg16_ilp2 +13.31%, GRT:FMA2_fp16_sg32_ilp8 +12.37%, GRT:FMA1_fp16_sg16_ilp1 +12.15%, GRT:FMA2_fp32_sg16_ilp2 +11.78%, SYCL:half_sg32_ilp8_VS +9.67%, GRT:FMA2_fp32_sg16_ilp8 +9.03%, SYCL:float_sg16_ilp8_VS +6.65%, GRT:FMA2_fp16_sg32_ilp16 +6.39%, SYCL:half_sg32_ilp16_VS +6.36%, SYCL:half_sg32_ilp4_VS +6.25%, SYCL:float_sg32_ilp16_VS +5.96%, GRT:FMA2_fp64_sg16_ilp1 +5.73%, GRT:FMA2_fp16_sg16_ilp1 +5.42%, GRT:FMA1_fp16_sg16_ilp4 +4.83%, SYCL:half_sg16_ilp8_VS +4.45%, GRT:FMA3_fp16_sg16_ilp8 +4.39%, SYCL:half_sg16_ilp16_SS +4.37%, GRT:FMA2_fp32_sg32_ilp16 +3.92%, SYCL:float_sg16_ilp16_VS +3.66%, GRT:FMA2_fp16_sg32_ilp2 +2.82%, GRT:FMA3_fp16_sg16_ilp4 +2.45%, SYCL:half_sg16_ilp8_SS +2.09%, GRT:FMA2_fp64_sg16_ilp4 +1.58%, GRT:FMA2_fp32_sg16_ilp16 +1.56%, GRT:FMA2_fp16_sg16_ilp16 +1.45%, SYCL:half_sg32_ilp4_SV +0.95%
+# per set: SYCL 36, GRT 43
+# act_freq in timed busy stretches: SYCL 6588/6624 samples at 2800 (99.46%), GRT 41522/41568 samples at 2800 (99.89%)
+# act_freq off 2800 inside the busy span (round:samples):
+  GRT FMA1_fp32_sg16_ilp2: r1:[1750, 1900]
+  GRT FMA2_fp16_sg32_ilp2: r2:[1500, 1500]
+  GRT FMA2_fp32_sg16_ilp2: r2:[1800, 1950] r2:[1900, 1900]
+  GRT FMA2_fp32_sg32_ilp2: r2:[2700, 2700, 2700, 1800]
+  GRT FMA3_fp16_sg16_ilp8: r1:[1650, 1650]
+  GRT FMA3_fp16_sg32_ilp8_ctl: r1:[1850, 1950]
+  GRT FMA3_fp32_sg16_ilp16_ctl: r2:[1850, 1550]

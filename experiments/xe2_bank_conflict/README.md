@@ -48,8 +48,9 @@ instruction (here the loop-invariant src0 and src2) as read-suppressed before ch
   reports TFLOP/s by wall clock plus an output checksum.
 - `reproduce.sh`: runs everything end to end.
 - `results_*.txt`: the measurements above.
-- `igc_patch/`: a proposed IGC register-allocation patch for this, the refined hardware rule (bank and bundle) from
-  several hundred more renames, and stock-vs-patched GPU timings. See `igc_patch/README.md`.
+- `igc_patch/`: a proposed IGC register-allocation patch series for this (limitations are listed there), the
+  refined hardware rule (bank and bundle) from several hundred more renames, and stock-vs-patched GPU timings on IGC
+  master. See `igc_patch/README.md`.
 - `sycl_probe/fma2probe.cpp`: the SYCL source-level probe (same `fma` with the multiplier and addend as a scalar
   argument or a per-work-item value, half and float, sub-group 16 and 32). Different variants get different register
   allocations from IGC and run at 89-100 % of peak. Build with `icpx -fsycl -O3 -fp-model=precise fma2probe.cpp`.

@@ -1,0 +1,5 @@
+=== stock B5 (master cd30112) with the final test (MAD, CHECK, OPT)
+compile rc=0
+MAD pass
+CHECK FAIL
+OPT FAIL (rc 139: ocloc crashes on the unknown option)

@@ -1,4 +1,4 @@
-// Level Zero runner for judge regress kernels dfma16 / horner / lid_mad (adapted from runprobe.cpp).
+// Level Zero runner for the regress.cl kernels dfma16 / horner / lid_mad (adapted from runprobe.cpp).
 // dfma16(double* A, double s, const double* Cc, uint iters): 16 fma per iter, A = Cc = s = 0.5
 // horner(float* out, const float* in, float c0..c7, uint iters): 8 dependent fma per iter, in = 0.5, c = 0.1
 // lid_mad(float* out, float s, uint iters): 2 dependent fma per iter, s = 0.5

@@ -1,0 +1,7 @@
+g_fma2_half_sg32_ilp1 ../B5/zb/grtrep/grtrep_bmg.bin CK ../B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp1 iters 1 checksum 02f414b2f772451e changed_bytes 118811
+g_fma2_half_sg32_ilp1 ../C1/zb/grtrep/grtrep_bmg.bin CK ../C1/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp1 iters 1 checksum 02f414b2f772451e changed_bytes 118811
+g_fma2_half_sg32_ilp1 gilp1_C1_ctr47.bin CK gilp1_C1_ctr47.bin g_fma2_half_sg32_ilp1 iters 1 checksum 02f414b2f772451e changed_bytes 118811
+g_fma2_half_sg32_ilp1 gilp1_C1_ctr47only.bin CK gilp1_C1_ctr47only.bin g_fma2_half_sg32_ilp1 iters 1 checksum 02f414b2f772451e changed_bytes 118811
+g_fma2_half_sg32_ilp2 ../B5/zb/grtrep/grtrep_bmg.bin CK ../B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp2 iters 1 checksum f448d0492aa25f00 changed_bytes 121524
+g_fma2_half_sg32_ilp2 ../C1/zb/grtrep/grtrep_bmg.bin CK ../C1/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp2 iters 1 checksum f448d0492aa25f00 changed_bytes 121524
+g_fma2_half_sg32_ilp2 gilp2_C1_ctr47.bin CK gilp2_C1_ctr47.bin g_fma2_half_sg32_ilp2 iters 1 checksum f448d0492aa25f00 changed_bytes 121524

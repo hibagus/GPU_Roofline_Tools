@@ -1,0 +1,60 @@
+# compare.py A=retime1/jit/B8 B=retime1/jit/C1 (rates in TFLOP/s; ILP ilp1k is 32x the real rate; delta = B vs A; thr 0.5%)
+# libigc mapped by JIT processes in A: ['inst/B8/lib/libigc.so.2.45.0+0']
+# libigc mapped by JIT processes in B: ['inst/C1/lib/libigc.so.2.45.0+0']
+set  kernel                                       code      n     A med     B med   delta            A range            B range  out  verdict
+GRT  FMA1_fp16_sg16_ilp1                          -      3/3      8.796     9.850 +11.98%     8.791-   8.816     9.808-   9.866  ok   faster
+GRT  FMA1_fp16_sg16_ilp2                          -      3/3     14.298    18.358 +28.39%    14.285-  14.308    18.112-  18.437  ok   faster
+GRT  FMA1_fp32_sg16_ilp1                          -      3/3      9.243    11.385 +23.17%     9.239-   9.256    11.257-  11.392  ok   faster freq!
+GRT  FMA1_fp32_sg16_ilp2                          -      3/3     15.205    17.355 +14.14%    15.186-  15.241    16.796-  17.356  ok   faster
+GRT  FMA2_fp16_sg16_ilp2                          -      3/3     18.291    18.904  +3.35%    17.967-  18.886    18.895-  18.928  ok   faster freq!
+GRT  FMA2_fp16_sg16_ilp4                          -      3/3     22.842    22.370  -2.07%    22.817-  22.857    22.242-  22.800  ok   slower
+
+# 79 kernels/configs: 5 faster, 1 slower (>0.5% and non-overlapping ranges), 73 ~; 0 with changed code (OpenCL/ILP/GRT); output mismatches: 0; kernels with >2% off-2800 samples in a process: 43
+# slower: GRT:FMA2_fp16_sg16_ilp4 -2.07%
+# faster: GRT:FMA1_fp16_sg16_ilp2 +28.39%, GRT:FMA1_fp32_sg16_ilp1 +23.17%, GRT:FMA1_fp32_sg16_ilp2 +14.14%, GRT:FMA1_fp16_sg16_ilp1 +11.98%, GRT:FMA2_fp16_sg16_ilp2 +3.35%
+# per set: SYCL 36, GRT 43
+# act_freq in timed busy stretches: SYCL 6660/6732 samples at 2800 (98.93%), GRT 40993/41039 samples at 2800 (99.89%)
+# act_freq off 2800 inside the busy span (round:samples):
+  SYCL float_sg16_ilp16_SS: r3:[1200, 1200]
+  SYCL float_sg16_ilp16_SV: r3:[1200, 1200]
+  SYCL float_sg16_ilp16_VS: r3:[1200, 1200]
+  SYCL float_sg16_ilp16_VV: r3:[1200, 1200]
+  SYCL float_sg16_ilp8_SS: r3:[1200, 1200]
+  SYCL float_sg16_ilp8_SV: r3:[1200, 1200]
+  SYCL float_sg16_ilp8_VS: r3:[1200, 1200]
+  SYCL float_sg16_ilp8_VV: r3:[1200, 1200]
+  SYCL float_sg32_ilp16_SS: r3:[1200, 1200]
+  SYCL float_sg32_ilp16_SV: r3:[1200, 1200]
+  SYCL float_sg32_ilp16_VS: r3:[1200, 1200]
+  SYCL float_sg32_ilp16_VV: r3:[1200, 1200]
+  SYCL float_sg32_ilp8_SS: r3:[1200, 1200]
+  SYCL float_sg32_ilp8_SV: r3:[1200, 1200]
+  SYCL float_sg32_ilp8_VS: r3:[1200, 1200]
+  SYCL float_sg32_ilp8_VV: r3:[1200, 1200]
+  SYCL half_sg16_ilp16_SS: r3:[1200, 1200]
+  SYCL half_sg16_ilp16_SV: r3:[1200, 1200]
+  SYCL half_sg16_ilp16_VS: r3:[1200, 1200]
+  SYCL half_sg16_ilp16_VV: r3:[1200, 1200]
+  SYCL half_sg16_ilp8_SS: r3:[1200, 1200]
+  SYCL half_sg16_ilp8_SV: r3:[1200, 1200]
+  SYCL half_sg16_ilp8_VS: r3:[1200, 1200]
+  SYCL half_sg16_ilp8_VV: r3:[1200, 1200]
+  SYCL half_sg32_ilp16_SS: r3:[1200, 1200]
+  SYCL half_sg32_ilp16_SV: r3:[1200, 1200]
+  SYCL half_sg32_ilp16_VS: r3:[1200, 1200]
+  SYCL half_sg32_ilp16_VV: r3:[1200, 1200]
+  SYCL half_sg32_ilp4_SS: r3:[1200, 1200]
+  SYCL half_sg32_ilp4_SV: r3:[1200, 1200]
+  SYCL half_sg32_ilp4_VS: r3:[1200, 1200]
+  SYCL half_sg32_ilp4_VV: r3:[1200, 1200]
+  SYCL half_sg32_ilp8_SS: r3:[1200, 1200]
+  SYCL half_sg32_ilp8_SV: r3:[1200, 1200]
+  SYCL half_sg32_ilp8_VS: r3:[1200, 1200]
+  SYCL half_sg32_ilp8_VV: r3:[1200, 1200]
+  GRT FMA1_fp32_sg16_ilp1: r1:[2050, 2050, 2750]
+  GRT FMA1_fp32_sg16_ilp16: r2:[1550, 1350]
+  GRT FMA2_fp16_sg16_ilp2: r3:[1450, 1450]
+  GRT FMA2_fp16_sg32_ilp8: r2:[1850, 1850]
+  GRT FMA2_fp32_sg16_ilp16: r3:[1800, 2000]
+  GRT FMA2_fp32_sg16_ilp2: r1:[1950, 1300]
+  GRT FMA2_fp32_sg32_ilp1: r1:[2000, 2000, 2000, 2000, 1300]

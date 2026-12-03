@@ -1,0 +1,5 @@
+i64_B5_none                  n=5 med   22.93 min   22.93 max   22.93   f2800 1.00  ck 456c763cd0840000
+i64_B8_noC                   n=5 med   22.85 min   22.85 max   22.85   f2800 1.00  ck 456c763cd0840000
+i64_B8_none                  n=5 med   22.77 min   22.76 max   22.77   f2800 1.00  ck 456c763cd0840000
+i64_B8_nopair                n=5 med   22.93 min   22.93 max   22.93   f2800 1.00  ck 456c763cd0840000
+i64_B8_noS                   n=5 med   22.85 min   22.85 max   22.85   f2800 1.00  ck 456c763cd0840000

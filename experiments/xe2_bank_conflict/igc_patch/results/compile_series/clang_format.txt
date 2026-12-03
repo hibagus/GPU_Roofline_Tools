@@ -1,0 +1,7 @@
+Intel(R) oneAPI DPC++/C++ Compiler 2026.0.0 (2026.0.0.20260331)
+fc04c6fb Fix double-counted alias offset in Xe2 mad bank setup: clean
+e645dfcf Steer Xe2 mad operands away from pre-assigned GRF banks: clean
+0597ce84 Check occupied bundles for sub-GRF declares in Xe2 local RA: clean
+8c1ea010 Give Xe2 loop counters the bank opposite to mad invariants: clean
+279ecd16 Avoid the bank-bundle slot of pre-assigned GRFs in Xe2 RA: clean
+c3d2aaa0 Add ocloc test for Xe2 mad bank steering: clean

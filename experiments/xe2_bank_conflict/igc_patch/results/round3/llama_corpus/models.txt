@@ -1,0 +1,18 @@
+4587d8c4879561cb iq3_s iq4_xs q1_0 q3_k_s q6_k
+b77443e19562f32b iq3_s iq4_xs q1_0 q3_k_s q6_k
+7cf542c3686ae412 iq3_s iq4_xs q1_0
+23f0ad36d8eb312c iq3_s iq4_xs q3_k_s q6_k
+f15be0cc98df13ac iq3_s iq4_xs q3_k_s q6_k
+684cc46c5bba423b iq3_s iq4_xs q1_0 q3_k_s q6_k
+b899a1e9468453c0 iq3_s iq4_xs q1_0 q3_k_s q6_k
+19cb1d5dc64e9d80 iq3_s iq4_xs q1_0 q3_k_s q6_k
+62c42beea812e8b5 iq3_s iq4_xs
+21b94c243b69f10b iq3_s iq4_xs q1_0 q3_k_s q6_k
+74c29a11558befe9 iq3_s iq4_xs q1_0 q3_k_s
+33feaaf88a952d54 iq3_s iq4_xs q1_0 q3_k_s q6_k
+linked:33b61e5897f177a9 iq3_s iq4_xs q1_0 q3_k_s q6_k
+linked:834a0af7b19618fc iq3_s iq4_xs q1_0 q3_k_s q6_k
+linked:3f1ce32a2718634d iq3_s iq4_xs q1_0 q3_k_s q6_k
+linked:3680778c348cb361 iq3_s iq4_xs q1_0 q3_k_s q6_k
+linked:2012442a38115f9f iq3_s iq4_xs q1_0 q3_k_s q6_k
+linked:64e1cba6082bee20 iq3_s iq4_xs

@@ -1,0 +1,10 @@
+# The final test file (MAD, CHECK and OPT prefixes; the LC prefix and its single-chain kernel removed) against stock
+# master (B5) and each commit's libigc; ocloc 26.40, BMG; MAD/CHECK on the default compile, OPT on the compile with
+# -noPreAssignedBankBCR.
+stock: compile rc=0 MAD pass CHECK FAIL OPT FAIL (rc 139: ocloc crashes on the unknown option)
+commit 1: compile rc=0 MAD pass CHECK FAIL OPT pass (rc 0)
+commit 2: compile rc=0 MAD pass CHECK pass OPT pass (rc 0)
+commit 3: compile rc=0 MAD pass CHECK pass OPT pass (rc 0)
+commit 4: compile rc=0 MAD pass CHECK pass OPT pass (rc 0)
+commit 5: compile rc=0 MAD pass CHECK pass OPT pass (rc 0)
+commit 6: compile rc=0 MAD pass CHECK pass OPT pass (rc 0)

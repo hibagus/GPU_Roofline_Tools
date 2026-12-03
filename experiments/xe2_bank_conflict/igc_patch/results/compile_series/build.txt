@@ -1,0 +1,22 @@
+S1 791b1955e Fix double-counted alias offset in Xe2 mad bank setup tree c0b173888b524740940863ecf06f7fb98a260d4b start 16:56:01
+S1 build rc=0 99s warnings=0 errors=0
+S1 install ok 103s -> series/inst/S1
+S2 ee5c885f4 Steer Xe2 mad operands away from pre-assigned GRF banks tree 490673962676745fabde722bf8a398edfb6bf6d5 start 16:57:44
+S2 build rc=0 59s warnings=0 errors=0
+S2 install ok 62s -> series/inst/S2
+S3 e986a06c0 Check occupied bundles for sub-GRF declares in Xe2 local RA tree 124fda7321c85236f1363e2dffec5f22ab5e4966 start 16:58:46
+S3 build rc=0 59s warnings=0 errors=0
+S3 install ok 62s -> series/inst/S3
+S4 4f2028b33 Give Xe2 loop counters the bank opposite to mad invariants tree c26b0e6234b22575c7b694b7f66cee2c52692575 start 16:59:48
+S4 build rc=0 60s warnings=0 errors=0
+S4 install ok 63s -> series/inst/S4
+S5 0c943c451 Avoid the bank-bundle slot of pre-assigned GRFs in Xe2 RA tree e447b8dce3a2e78aa032581ff83f8f9a3fdb7ddb start 17:00:51
+S5 build rc=0 60s warnings=0 errors=0
+S5 install ok 63s -> series/inst/S5
+S6 c8d243fad Add ocloc test for Xe2 mad bank steering tree a4cfeab371b0b12ffb97209815b4ed57a7b10df5 start 17:01:54
+S6 build rc=0 37s warnings=0 errors=0
+S6 install ok 40s -> series/inst/S6
+restore: cd3011230  Fail on unsupported platform in CM frontend
+restore build ok 100s
+CMAKE_INSTALL_PREFIX:PATH=inst/B5
+DONE 17:04:14

@@ -1,0 +1,3 @@
+g_fma2_float_sg32_ilp1     n8 B5  20.720  C2  20.725  +0.02% ~       C4b  20.724  +0.02% ~       out ok  off-2800 samples 891
+g_fma3_half_sg16_ilp2      n8 B5  17.646  C2  17.741  +0.54% ~       C4b  17.587  -0.33% ~       out ok  off-2800 samples 4
+# {('C2', '~'): 2, ('C4b', '~'): 2}

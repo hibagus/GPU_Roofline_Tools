@@ -1,0 +1,24 @@
+g_fma1_float_sg16_ilp16    n4 B5  22.934  C2  22.934  +0.00% ~       C4b  22.934  +0.00% ~       out ok  off-2800 samples 2
+g_fma1_float_sg16_ilp4     n4 B5  19.889  C2  19.889  +0.00% ~       C4b  19.889  +0.00% ~       out ok  off-2800 samples 0
+g_fma1_float_sg16_ilp8     n4 B5  22.934  C2  22.934  +0.00% ~       C4b  22.934  +0.00% ~       out ok  off-2800 samples 0
+g_fma1_float_sg32_ilp16    n4 B5  22.935  C2  22.935  +0.00% ~       C4b  22.934  -0.00% ~       out ok  off-2800 samples 0
+g_fma1_float_sg32_ilp4     n4 B5  22.935  C2  22.935  +0.00% ~       C4b  22.935  +0.00% ~       out ok  off-2800 samples 0
+g_fma1_float_sg32_ilp8     n4 B5  22.935  C2  22.935  +0.00% ~       C4b  22.935  +0.00% ~       out ok  off-2800 samples 0
+g_fma1_half_sg16_ilp16     n4 B5  22.537  C2  22.934  +1.76% faster  C4b  22.934  +1.76% faster  out ok  off-2800 samples 0
+g_fma1_half_sg16_ilp4      n4 B5  21.585  C2  22.934  +6.25% faster  C4b  22.934  +6.25% faster  out ok  off-2800 samples 0
+g_fma1_half_sg16_ilp8      n4 B5  20.091  C2  21.273  +5.88% faster  C4b  21.273  +5.88% faster  out ok  off-2800 samples 0
+g_fma1_half_sg32_ilp16     n4 B5  45.868  C2  45.868  +0.00% ~       C4b  45.868  +0.00% ~       out ok  off-2800 samples 0
+g_fma1_half_sg32_ilp8      n4 B5  45.868  C2  45.868  +0.00% ~       C4b  45.868  +0.00% ~       out ok  off-2800 samples 0
+g_fma2_float_sg16_ilp4     n4 B5  22.756  C2  22.934  +0.78% faster  C4b  22.934  +0.78% faster  out ok  off-2800 samples 0
+g_fma2_float_sg16_ilp8     n4 B5  21.761  C2  22.934  +5.39% faster  C4b  22.934  +5.39% faster  out ok  off-2800 samples 0
+g_fma2_float_sg32_ilp4     n4 B5  22.158  C2  22.935  +3.51% faster  C4b  22.935  +3.51% faster  out ok  off-2800 samples 0
+g_fma2_float_sg32_ilp8     n4 B5  22.582  C2  22.932  +1.55% faster  C4b  22.928  +1.53% faster  out ok  off-2800 samples 0
+g_fma2_half_sg16_ilp16     n4 B5  22.239  C2  22.934  +3.13% faster  C4b  22.934  +3.13% faster  out ok  off-2800 samples 1
+g_fma2_half_sg16_ilp4      n4 B5  17.391  C2  22.929 +31.84% faster  C4b  22.848 +31.38% faster  out ok  off-2800 samples 0
+g_fma2_half_sg16_ilp8      n4 B5  17.722  C2  21.321 +20.31% faster  C4b  21.322 +20.31% faster  out ok  off-2800 samples 0
+g_fma2_half_sg32_ilp4      n4 B5  40.483  C2  44.494  +9.91% faster  C4b  44.038  +8.78% faster  out ok  off-2800 samples 0
+g_fma2_half_sg32_ilp8      n4 B5  42.208  C2  45.868  +8.67% faster  C4b  45.868  +8.67% faster  out ok  off-2800 samples 0
+g_fma3_half_sg16_ilp16     n4 B5  22.185  C2  22.185  +0.00% ~       C4b  22.185  +0.00% ~       out ok  off-2800 samples 0
+g_fma3_half_sg16_ilp4      n4 B5  20.718  C2  22.341  +7.84% ~       C4b  20.669  -0.24% ~       out ok  off-2800 samples 0
+g_fma3_half_sg16_ilp8      n4 B5  20.883  C2  21.155  +1.31% faster  C4b  20.883  +0.00% ~       out ok  off-2800 samples 2
+# {('C2', '~'): 10, ('C4b', '~'): 11, ('C2', 'faster'): 13, ('C4b', 'faster'): 12}

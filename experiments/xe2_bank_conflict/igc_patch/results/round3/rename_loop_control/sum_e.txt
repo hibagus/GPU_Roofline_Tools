@@ -1,0 +1,7 @@
+label           n    median       min       max  vs vv_B5  checksum(s)  freq
+vv_B5           6    22.368    22.367    22.373    +0.00%  aed5b6fb1cc00000  3 procs off-2800
+vv_C2           6    22.214    22.179    22.259    -0.69%  aed5b6fb1cc00000  ok
+vvC_8n          6    22.239    22.159    22.294    -0.57%  aed5b6fb1cc00000  ok
+vvB_8p          6    22.368    22.362    22.370    +0.00%  aed5b6fb1cc00000  ok
+vvB_9n          6    22.212    22.165    22.262    -0.70%  aed5b6fb1cc00000  ok
+vvC_lo1         6    22.365    22.363    22.369    -0.01%  aed5b6fb1cc00000  3 procs off-2800

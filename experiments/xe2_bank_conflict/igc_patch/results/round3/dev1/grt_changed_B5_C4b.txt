@@ -1,0 +1,281 @@
+V_ADD1  bf16  sg16  ilp1   same
+V_ADD1  bf16  sg16  ilp2   same
+V_ADD1  bf16  sg16  ilp4   same
+V_ADD1  bf16  sg16  ilp8   same
+V_ADD1  bf16  sg16  ilp16  same
+V_ADD2  bf16  sg16  ilp1   same
+V_ADD2  bf16  sg16  ilp2   same
+V_ADD2  bf16  sg16  ilp4   same
+V_ADD2  bf16  sg16  ilp8   same
+V_ADD2  bf16  sg16  ilp16  same
+V_FMA1  bf16  sg16  ilp1   same
+V_FMA1  bf16  sg16  ilp2   same
+V_FMA1  bf16  sg16  ilp4   same
+V_FMA1  bf16  sg16  ilp8   same
+V_FMA1  bf16  sg16  ilp16  same
+V_FMA2  bf16  sg16  ilp1   same
+V_FMA2  bf16  sg16  ilp2   same
+V_FMA2  bf16  sg16  ilp4   same
+V_FMA2  bf16  sg16  ilp8   same
+V_FMA2  bf16  sg16  ilp16  same
+V_FMA3  bf16  sg16  ilp1   same
+V_FMA3  bf16  sg16  ilp2   same
+V_FMA3  bf16  sg16  ilp4   same
+V_FMA3  bf16  sg16  ilp8   same
+V_FMA3  bf16  sg16  ilp16  same
+V_MUL1  bf16  sg16  ilp1   same
+V_MUL1  bf16  sg16  ilp2   same
+V_MUL1  bf16  sg16  ilp4   same
+V_MUL1  bf16  sg16  ilp8   same
+V_MUL1  bf16  sg16  ilp16  same
+V_MUL2  bf16  sg16  ilp1   same
+V_MUL2  bf16  sg16  ilp2   same
+V_MUL2  bf16  sg16  ilp4   same
+V_MUL2  bf16  sg16  ilp8   same
+V_MUL2  bf16  sg16  ilp16  same
+V_ADD1  bf16  sg32  ilp1   same
+V_ADD1  bf16  sg32  ilp2   same
+V_ADD1  bf16  sg32  ilp4   same
+V_ADD1  bf16  sg32  ilp8   same
+V_ADD1  bf16  sg32  ilp16  same
+V_ADD2  bf16  sg32  ilp1   same
+V_ADD2  bf16  sg32  ilp2   same
+V_ADD2  bf16  sg32  ilp4   same
+V_ADD2  bf16  sg32  ilp8   same
+V_ADD2  bf16  sg32  ilp16  same
+V_FMA1  bf16  sg32  ilp1   same
+V_FMA1  bf16  sg32  ilp2   same
+V_FMA1  bf16  sg32  ilp4   same
+V_FMA1  bf16  sg32  ilp8   same
+V_FMA1  bf16  sg32  ilp16  same
+V_FMA2  bf16  sg32  ilp1   same
+V_FMA2  bf16  sg32  ilp2   same
+V_FMA2  bf16  sg32  ilp4   same
+V_FMA2  bf16  sg32  ilp8   same
+V_FMA2  bf16  sg32  ilp16  same
+V_FMA3  bf16  sg32  ilp1   same
+V_FMA3  bf16  sg32  ilp2   same
+V_FMA3  bf16  sg32  ilp4   same
+V_FMA3  bf16  sg32  ilp8   same
+V_FMA3  bf16  sg32  ilp16  same
+V_MUL1  bf16  sg32  ilp1   same
+V_MUL1  bf16  sg32  ilp2   same
+V_MUL1  bf16  sg32  ilp4   same
+V_MUL1  bf16  sg32  ilp8   same
+V_MUL1  bf16  sg32  ilp16  same
+V_MUL2  bf16  sg32  ilp1   same
+V_MUL2  bf16  sg32  ilp2   same
+V_MUL2  bf16  sg32  ilp4   same
+V_MUL2  bf16  sg32  ilp8   same
+V_MUL2  bf16  sg32  ilp16  same
+V_ADD1  fp16  sg16  ilp1   same
+V_ADD1  fp16  sg16  ilp2   same
+V_ADD1  fp16  sg16  ilp4   same
+V_ADD1  fp16  sg16  ilp8   same
+V_ADD1  fp16  sg16  ilp16  same
+V_ADD2  fp16  sg16  ilp1   same
+V_ADD2  fp16  sg16  ilp2   same
+V_ADD2  fp16  sg16  ilp4   same
+V_ADD2  fp16  sg16  ilp8   same
+V_ADD2  fp16  sg16  ilp16  same
+V_FMA1  fp16  sg16  ilp1   DIFF   -> 
+V_FMA1  fp16  sg16  ilp2   DIFF   -> 
+V_FMA1  fp16  sg16  ilp4   DIFF   -> 
+V_FMA1  fp16  sg16  ilp8   DIFF   -> 
+V_FMA1  fp16  sg16  ilp16  DIFF   -> 
+V_FMA2  fp16  sg16  ilp1   DIFF   -> 
+V_FMA2  fp16  sg16  ilp2   DIFF   -> 
+V_FMA2  fp16  sg16  ilp4   DIFF   -> 
+V_FMA2  fp16  sg16  ilp8   DIFF   -> 
+V_FMA2  fp16  sg16  ilp16  DIFF   -> 
+V_FMA3  fp16  sg16  ilp1   same
+V_FMA3  fp16  sg16  ilp2   same
+V_FMA3  fp16  sg16  ilp4   same
+V_FMA3  fp16  sg16  ilp8   same
+V_FMA3  fp16  sg16  ilp16  same
+V_MUL1  fp16  sg16  ilp1   same
+V_MUL1  fp16  sg16  ilp2   same
+V_MUL1  fp16  sg16  ilp4   same
+V_MUL1  fp16  sg16  ilp8   same
+V_MUL1  fp16  sg16  ilp16  same
+V_MUL2  fp16  sg16  ilp1   same
+V_MUL2  fp16  sg16  ilp2   same
+V_MUL2  fp16  sg16  ilp4   same
+V_MUL2  fp16  sg16  ilp8   same
+V_MUL2  fp16  sg16  ilp16  same
+V_ADD1  fp16  sg32  ilp1   same
+V_ADD1  fp16  sg32  ilp2   same
+V_ADD1  fp16  sg32  ilp4   same
+V_ADD1  fp16  sg32  ilp8   same
+V_ADD1  fp16  sg32  ilp16  same
+V_ADD2  fp16  sg32  ilp1   same
+V_ADD2  fp16  sg32  ilp2   same
+V_ADD2  fp16  sg32  ilp4   same
+V_ADD2  fp16  sg32  ilp8   same
+V_ADD2  fp16  sg32  ilp16  same
+V_FMA1  fp16  sg32  ilp1   same
+V_FMA1  fp16  sg32  ilp2   same
+V_FMA1  fp16  sg32  ilp4   same
+V_FMA1  fp16  sg32  ilp8   DIFF   -> 
+V_FMA1  fp16  sg32  ilp16  DIFF   -> 
+V_FMA2  fp16  sg32  ilp1   DIFF   -> 
+V_FMA2  fp16  sg32  ilp2   DIFF   -> 
+V_FMA2  fp16  sg32  ilp4   DIFF   -> 
+V_FMA2  fp16  sg32  ilp8   DIFF   -> 
+V_FMA2  fp16  sg32  ilp16  DIFF   -> 
+V_FMA3  fp16  sg32  ilp1   same
+V_FMA3  fp16  sg32  ilp2   same
+V_FMA3  fp16  sg32  ilp4   same
+V_FMA3  fp16  sg32  ilp8   same
+V_FMA3  fp16  sg32  ilp16  same
+V_MUL1  fp16  sg32  ilp1   same
+V_MUL1  fp16  sg32  ilp2   same
+V_MUL1  fp16  sg32  ilp4   same
+V_MUL1  fp16  sg32  ilp8   same
+V_MUL1  fp16  sg32  ilp16  same
+V_MUL2  fp16  sg32  ilp1   same
+V_MUL2  fp16  sg32  ilp2   same
+V_MUL2  fp16  sg32  ilp4   same
+V_MUL2  fp16  sg32  ilp8   same
+V_MUL2  fp16  sg32  ilp16  same
+V_ADD1  fp32  sg16  ilp1   same
+V_ADD1  fp32  sg16  ilp2   same
+V_ADD1  fp32  sg16  ilp4   same
+V_ADD1  fp32  sg16  ilp8   same
+V_ADD1  fp32  sg16  ilp16  same
+V_ADD2  fp32  sg16  ilp1   same
+V_ADD2  fp32  sg16  ilp2   same
+V_ADD2  fp32  sg16  ilp4   same
+V_ADD2  fp32  sg16  ilp8   same
+V_ADD2  fp32  sg16  ilp16  same
+V_FMA1  fp32  sg16  ilp1   DIFF   -> 
+V_FMA1  fp32  sg16  ilp2   DIFF   -> 
+V_FMA1  fp32  sg16  ilp4   DIFF   -> 
+V_FMA1  fp32  sg16  ilp8   DIFF   -> 
+V_FMA1  fp32  sg16  ilp16  DIFF   -> 
+V_FMA2  fp32  sg16  ilp1   DIFF   -> 
+V_FMA2  fp32  sg16  ilp2   DIFF   -> 
+V_FMA2  fp32  sg16  ilp4   DIFF   -> 
+V_FMA2  fp32  sg16  ilp8   DIFF   -> 
+V_FMA2  fp32  sg16  ilp16  DIFF   -> 
+V_FMA3  fp32  sg16  ilp1   same
+V_FMA3  fp32  sg16  ilp2   same
+V_FMA3  fp32  sg16  ilp4   same
+V_FMA3  fp32  sg16  ilp8   same
+V_FMA3  fp32  sg16  ilp16  same
+V_MUL1  fp32  sg16  ilp1   same
+V_MUL1  fp32  sg16  ilp2   same
+V_MUL1  fp32  sg16  ilp4   same
+V_MUL1  fp32  sg16  ilp8   same
+V_MUL1  fp32  sg16  ilp16  same
+V_MUL2  fp32  sg16  ilp1   same
+V_MUL2  fp32  sg16  ilp2   same
+V_MUL2  fp32  sg16  ilp4   same
+V_MUL2  fp32  sg16  ilp8   same
+V_MUL2  fp32  sg16  ilp16  same
+V_ADD1  fp32  sg32  ilp1   same
+V_ADD1  fp32  sg32  ilp2   same
+V_ADD1  fp32  sg32  ilp4   same
+V_ADD1  fp32  sg32  ilp8   same
+V_ADD1  fp32  sg32  ilp16  same
+V_ADD2  fp32  sg32  ilp1   same
+V_ADD2  fp32  sg32  ilp2   same
+V_ADD2  fp32  sg32  ilp4   same
+V_ADD2  fp32  sg32  ilp8   same
+V_ADD2  fp32  sg32  ilp16  same
+V_FMA1  fp32  sg32  ilp1   same
+V_FMA1  fp32  sg32  ilp2   same
+V_FMA1  fp32  sg32  ilp4   DIFF   -> 
+V_FMA1  fp32  sg32  ilp8   DIFF   -> 
+V_FMA1  fp32  sg32  ilp16  DIFF   -> 
+V_FMA2  fp32  sg32  ilp1   DIFF   -> 
+V_FMA2  fp32  sg32  ilp2   DIFF   -> 
+V_FMA2  fp32  sg32  ilp4   DIFF   -> 
+V_FMA2  fp32  sg32  ilp8   DIFF   -> 
+V_FMA2  fp32  sg32  ilp16  DIFF   -> 
+V_FMA3  fp32  sg32  ilp1   same
+V_FMA3  fp32  sg32  ilp2   same
+V_FMA3  fp32  sg32  ilp4   same
+V_FMA3  fp32  sg32  ilp8   same
+V_FMA3  fp32  sg32  ilp16  same
+V_MUL1  fp32  sg32  ilp1   same
+V_MUL1  fp32  sg32  ilp2   same
+V_MUL1  fp32  sg32  ilp4   same
+V_MUL1  fp32  sg32  ilp8   same
+V_MUL1  fp32  sg32  ilp16  same
+V_MUL2  fp32  sg32  ilp1   same
+V_MUL2  fp32  sg32  ilp2   same
+V_MUL2  fp32  sg32  ilp4   same
+V_MUL2  fp32  sg32  ilp8   same
+V_MUL2  fp32  sg32  ilp16  same
+V_ADD1  fp64  sg16  ilp1   same
+V_ADD1  fp64  sg16  ilp2   same
+V_ADD1  fp64  sg16  ilp4   same
+V_ADD1  fp64  sg16  ilp8   same
+V_ADD1  fp64  sg16  ilp16  same
+V_ADD2  fp64  sg16  ilp1   same
+V_ADD2  fp64  sg16  ilp2   same
+V_ADD2  fp64  sg16  ilp4   same
+V_ADD2  fp64  sg16  ilp8   same
+V_ADD2  fp64  sg16  ilp16  same
+V_FMA1  fp64  sg16  ilp1   DIFF   -> 
+V_FMA1  fp64  sg16  ilp2   DIFF   -> 
+V_FMA1  fp64  sg16  ilp4   DIFF   -> 
+V_FMA1  fp64  sg16  ilp8   DIFF   -> 
+V_FMA1  fp64  sg16  ilp16  DIFF   -> 
+V_FMA2  fp64  sg16  ilp1   DIFF   -> 
+V_FMA2  fp64  sg16  ilp2   DIFF   -> 
+V_FMA2  fp64  sg16  ilp4   DIFF   -> 
+V_FMA2  fp64  sg16  ilp8   DIFF   -> 
+V_FMA2  fp64  sg16  ilp16  DIFF   -> 
+V_FMA3  fp64  sg16  ilp1   same
+V_FMA3  fp64  sg16  ilp2   same
+V_FMA3  fp64  sg16  ilp4   same
+V_FMA3  fp64  sg16  ilp8   same
+V_FMA3  fp64  sg16  ilp16  same
+V_MUL1  fp64  sg16  ilp1   same
+V_MUL1  fp64  sg16  ilp2   same
+V_MUL1  fp64  sg16  ilp4   same
+V_MUL1  fp64  sg16  ilp8   same
+V_MUL1  fp64  sg16  ilp16  same
+V_MUL2  fp64  sg16  ilp1   same
+V_MUL2  fp64  sg16  ilp2   same
+V_MUL2  fp64  sg16  ilp4   same
+V_MUL2  fp64  sg16  ilp8   same
+V_MUL2  fp64  sg16  ilp16  same
+V_ADD1  fp64  sg32  ilp1   same
+V_ADD1  fp64  sg32  ilp2   same
+V_ADD1  fp64  sg32  ilp4   same
+V_ADD1  fp64  sg32  ilp8   same
+V_ADD1  fp64  sg32  ilp16  same
+V_ADD2  fp64  sg32  ilp1   same
+V_ADD2  fp64  sg32  ilp2   same
+V_ADD2  fp64  sg32  ilp4   same
+V_ADD2  fp64  sg32  ilp8   same
+V_ADD2  fp64  sg32  ilp16  same
+V_FMA1  fp64  sg32  ilp1   DIFF   -> 
+V_FMA1  fp64  sg32  ilp2   DIFF   -> 
+V_FMA1  fp64  sg32  ilp4   DIFF   -> 
+V_FMA1  fp64  sg32  ilp8   DIFF   -> 
+V_FMA1  fp64  sg32  ilp16  DIFF   -> 
+V_FMA2  fp64  sg32  ilp1   DIFF   -> 
+V_FMA2  fp64  sg32  ilp2   DIFF   -> 
+V_FMA2  fp64  sg32  ilp4   DIFF   -> 
+V_FMA2  fp64  sg32  ilp8   DIFF   -> 
+V_FMA2  fp64  sg32  ilp16  DIFF   -> 
+V_FMA3  fp64  sg32  ilp1   same
+V_FMA3  fp64  sg32  ilp2   same
+V_FMA3  fp64  sg32  ilp4   same
+V_FMA3  fp64  sg32  ilp8   same
+V_FMA3  fp64  sg32  ilp16  same
+V_MUL1  fp64  sg32  ilp1   same
+V_MUL1  fp64  sg32  ilp2   same
+V_MUL1  fp64  sg32  ilp4   same
+V_MUL1  fp64  sg32  ilp8   same
+V_MUL1  fp64  sg32  ilp16  same
+V_MUL2  fp64  sg32  ilp1   same
+V_MUL2  fp64  sg32  ilp2   same
+V_MUL2  fp64  sg32  ilp4   same
+V_MUL2  fp64  sg32  ilp8   same
+V_MUL2  fp64  sg32  ilp16  same
+280 vector kernels, 55 with changed code

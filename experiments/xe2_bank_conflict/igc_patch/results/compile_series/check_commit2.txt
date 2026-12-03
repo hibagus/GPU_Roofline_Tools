@@ -1,0 +1,43 @@
+=== S2 ()
+-- vs B5 (stock)
+fma2         2 kernels,   2 differ: fma2 SUMMARY 
+fma2_vs      2 kernels,   2 differ: fma2 SUMMARY 
+probe       97 kernels,  58 differ: k_float_sg16_ilp16_SS k_float_sg16_ilp16_SS_pad k_float_sg16_ilp16_SV k_fl
+variants    49 kernels,  28 differ: k_float_sg16_ilp16_SS k_float_sg16_ilp16_SV k_float_sg16_ilp16_VS k_float_
+variants2   17 kernels,  17 differ: h_float_sg16_ilp32_SV h_float_sg16_ilp32_VS h_float_sg16_ilp48_SV h_float_
+regress      8 kernels,   4 differ: horner lid_mad saxpy_loop SUMMARY 
+ilp1k        2 kernels,   2 differ: fma2 SUMMARY 
+grtrep      61 kernels,  33 differ: g_fma1_float_sg16_ilp16 g_fma1_float_sg16_ilp8 g_fma1_float_sg32_ilp16 g_f
+-- kill switch vs B5
+fma2         2 kernels,   1 differ: SUMMARY 
+fma2_vs      2 kernels,   1 differ: SUMMARY 
+probe       97 kernels,   1 differ: SUMMARY 
+variants    49 kernels,   1 differ: SUMMARY 
+variants2   17 kernels,   1 differ: SUMMARY 
+regress      8 kernels,   1 differ: SUMMARY 
+ilp1k        2 kernels,   1 differ: SUMMARY 
+grtrep      61 kernels,   1 differ: SUMMARY 
+-- vs C1 (timed)
+fma2         2 kernels,   2 differ: fma2 SUMMARY 
+fma2_vs      2 kernels,   1 differ: SUMMARY 
+probe       97 kernels,  39 differ: k_float_sg16_ilp16_SS k_float_sg16_ilp16_SV_pad k_float_sg16_ilp4_SS k_flo
+variants    49 kernels,  19 differ: k_float_sg16_ilp16_SS k_float_sg16_ilp16_SV k_float_sg16_ilp4_SS k_float_s
+variants2   17 kernels,   5 differ: h_float_sg16_ilp32_SV h_half_sg32_ilp32_SV h_half_sg32_ilp48_SV h_half_sg3
+regress      8 kernels,   1 differ: SUMMARY 
+ilp1k        2 kernels,   2 differ: fma2 SUMMARY 
+grtrep      61 kernels,  25 differ: g_fma1_float_sg16_ilp1 g_fma1_float_sg16_ilp16 g_fma1_float_sg16_ilp2 g_fm
+-- vs C2 (timed)
+fma2         2 kernels,   2 differ: fma2 SUMMARY 
+fma2_vs      2 kernels,   2 differ: fma2 SUMMARY 
+probe       97 kernels,  41 differ: k_float_sg16_ilp16_SS k_float_sg16_ilp16_SV_pad k_float_sg16_ilp4_SS k_flo
+variants    49 kernels,  24 differ: k_float_sg16_ilp16_SS k_float_sg16_ilp16_SV k_float_sg16_ilp16_VS k_float_
+variants2   17 kernels,  16 differ: h_float_sg16_ilp32_SV h_float_sg16_ilp32_VS h_float_sg16_ilp48_SV h_float_
+regress      8 kernels,   1 differ: SUMMARY 
+ilp1k        2 kernels,   2 differ: fma2 SUMMARY 
+grtrep      61 kernels,  26 differ: g_fma1_float_sg16_ilp1 g_fma1_float_sg16_ilp16 g_fma1_float_sg16_ilp2 g_fm
+-- test
+compile rc=0
+MAD pass
+CHECK pass
+LC FAIL
+OPT pass (rc 0)

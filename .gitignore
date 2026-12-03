@@ -8,5 +8,6 @@ profiler/rocm/outputs/*
 monitors/outputs/*
 monitors/rocm/outputs/*
 results/
+!experiments/xe2_bank_conflict/igc_patch/results/
 __pycache__/
 runs/oneapi/outputs/*

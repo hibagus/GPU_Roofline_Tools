@@ -1,0 +1,369 @@
+From f3fe13449d9f6a04e5635231f1c63767217aa1e8 Mon Sep 17 00:00:00 2001
+From: Bagus Hanindhito <git@bagus.my.id>
+Date: Thu, 3 Dec 2026 14:26:39 +0000
+Subject: [PATCH 5/6] Keep Xe2 loop control scalars away from mad operand banks
+
+In latency-bound loops of floating-point mads on BMG (one or two
+dependent chains, several threads per EU), the loop runs slower when
+the loop counter (or a copy of it) is in a GRF that
+
+- is in the bank of a loop-invariant GRF that the mads read, or
+- has the bank-bundle slot (r % 16) of a pre-assigned GRF that the
+  mads read, such as a scalar kernel argument.
+
+The bound costs less, and only at the exact r % 16 of such a GRF.
+
+IGA register renames of a single-chain FP16 SIMD32 loop,
+a = fma(a, s, c) with s in r3 and c in an even GRF (8 threads per EU):
+
+- the counter in any even GRF: 21% slower;
+- the counter in a GRF with r % 16 == 3 (r3, r19, r35, r51): 21%
+  slower, 23% with the bound in the same GRF;
+- the counter in an odd GRF with another r % 16: as fast as without
+  this series;
+- the bound alone costs about 5%, and only at the exact r % 16 of s or
+  of c.
+
+The loss grows with the number of threads per EU. Neither placement made
+a difference in throughput-bound loops.
+
+setupBankForLoopControl handles a loop block that contains
+floating-point mads steered by doPreAssignedBankBCR() and ends in a
+branch, predicated by a cmp of the block, that is the back edge of the
+block's innermost loop or an exit from it (not an if inside the body).
+The scalars that the cmp reads,
+and the scalars that a SIMD1 add of the block reads or writes together
+with one of them, are given the bank-bundle slots to avoid (when they
+are GRF declares of at most one GRF, live across blocks and not yet
+assigned): the slots of the pre-assigned GRFs the mads read, and, when
+the loop-invariant GRFs they read are all in one known bank, every slot
+of that bank (a scalar read as src2 does not count for the bank). Such
+scalars also get a hint for the other bank. This is stricter than needed
+for the bound, which keeps the rule simple. Local RA first looks for a
+GRF outside these slots and falls back to the previous search.
+
+Measured on BMG (OpenCL, 8 threads per EU) against the compiler without
+this series: with an earlier version of this change that gave the
+counter only a bank hint, the single- and two-chain loops above ran
+22.9% and 14.4% slower; with this commit they run at the same speed
+(-0.05%) and 4.1% faster. Local RA honors the slots; graph coloring
+uses the bank hint only.
+
+Refs #494
+
+Signed-off-by: Bagus Hanindhito <git@bagus.my.id>
+---
+ visa/GraphColor.cpp | 154 ++++++++++++++++++++++++++++++++++++++++++++
+ visa/GraphColor.h   |  12 ++++
+ visa/HWCaps.inc     |   9 +--
+ visa/LocalRA.cpp    |  50 ++++++++++----
+ 4 files changed, 209 insertions(+), 16 deletions(-)
+
+diff --git a/visa/GraphColor.cpp b/visa/GraphColor.cpp
+index 9714055..e116d50 100644
+--- a/visa/GraphColor.cpp
++++ b/visa/GraphColor.cpp
+@@ -1005,6 +1005,156 @@ bool BankConflictPass::steersAroundPreAssignedBanks(const G4_INST *inst) const {
+          inst->opcode() == G4_mad && IS_TYPE_FLOAT_ALL(inst->getExecType());
+ }
+ 
++// On Xe2 a latency-bound loop of floating-point mads runs slower when the
++// loop counter (or a copy of it) is in a GRF in the bank of a loop-invariant
++// GRF the mads read (a scalar read as src2 excluded), or with the bank-bundle
++// slot of a pre-assigned GRF the mads read, such as a scalar kernel argument.
++// The bound matters only at the exact slot of such a GRF. Keep all of these
++// scalars out of these GRFs and give them the other bank.
++void BankConflictPass::setupBankForLoopControl(G4_BB *bb) {
++  if (bb->getNestLevel() == 0 || bb->empty())
++    return;
++  // The loop control scalars are read by a cmp whose flag predicates the
++  // branch that ends the block.
++  G4_INST *branch = bb->back();
++  if (!branch->isCFInst() || !branch->getPredicate() ||
++      !branch->getPredicate()->getTopDcl())
++    return;
++  const G4_Declare *branchFlag =
++      branch->getPredicate()->getTopDcl()->getRootDeclare();
++  // Only a branch that controls the loop: the back edge of the innermost
++  // loop of the block, or an exit from that loop. A branch with both
++  // successors in the loop (an if in the loop body) is skipped.
++  Loop *loop = gra.kernel.fg.getLoops().getInnerMostLoop(bb);
++  if (!loop)
++    return;
++  if (loop->backEdgeSrc() != bb &&
++      std::all_of(bb->Succs.begin(), bb->Succs.end(),
++                  [loop](G4_BB *succ) { return loop->contains(succ); }))
++    return;
++
++  const unsigned grfSize = gra.kernel.numEltPerGRF<Type_UB>();
++  std::unordered_set<const G4_Declare *> defined;
++  for (G4_INST *inst : *bb) {
++    G4_DstRegRegion *dst = inst->getDst();
++    if (dst && !dst->isNullReg())
++      if (G4_Declare *dcl = GetTopDclFromRegRegion(dst))
++        defined.insert(dcl);
++  }
++
++  bool readsBank[2] = {false, false};
++  bool knownBanks = true;
++  unsigned avoidSlots = 0;
++  for (G4_INST *inst : *bb) {
++    if (!steersAroundPreAssignedBanks(inst))
++      continue;
++    for (int i = 0; i < 3; i++) {
++      G4_Operand *src = inst->getSrc(i);
++      if (!src || !src->isSrcRegRegion() || src->isAreg())
++        continue;
++      G4_Declare *dcl = GetTopDclFromRegRegion(src);
++      if (!dcl)
++        continue;
++      const int fixedGRF = getPreAssignedGRF(src, dcl);
++      const unsigned first = src->getLeftBound() / grfSize;
++      const unsigned last = src->getRightBound() / grfSize;
++      if (fixedGRF >= 0) {
++        for (unsigned row = first; row <= last; row++)
++          avoidSlots |= 1u << gra.get_bank_bundle_slot(fixedGRF, row - first);
++      }
++      if (defined.count(dcl) || (i == 2 && src->asSrcRegRegion()->isScalar()))
++        continue;
++      BankConflict bc = BANK_CONFLICT_NONE;
++      if (fixedGRF < 0) {
++        bc = gra.getBankConflict(dcl);
++        if (bc != BANK_CONFLICT_FIRST_HALF_EVEN &&
++            bc != BANK_CONFLICT_SECOND_HALF_ODD) {
++          knownBanks = false;
++          continue;
++        }
++      }
++      for (unsigned row = first; row <= last; row++) {
++        const bool odd =
++            fixedGRF >= 0
++                ? (fixedGRF + row - first) % 2
++                : (bc == BANK_CONFLICT_SECOND_HALF_ODD) != isOddOffset(row);
++        readsBank[odd] = true;
++      }
++    }
++  }
++  // The bank term applies only when the invariant GRFs are all in one known
++  // bank.
++  const bool useBank = knownBanks && readsBank[0] != readsBank[1];
++  const bool invariantOdd = readsBank[1];
++  if (useBank) {
++    for (unsigned r = 0; r < 16; r++)
++      if (gra.get_bank(r, 0) == (unsigned)invariantOdd)
++        avoidSlots |= 1u << gra.get_bank_bundle_slot(r, 0);
++  }
++  if (!avoidSlots)
++    return;
++
++  // A scalar GRF declare of at most one GRF that is live across blocks and has
++  // no register yet.
++  auto getLoopControlDcl = [&](G4_Operand *opnd) -> G4_Declare * {
++    if (!opnd || opnd->isAreg() ||
++        (!opnd->isSrcRegRegion() && !opnd->isDstRegRegion()))
++      return nullptr;
++    if (opnd->isSrcRegRegion() && !opnd->asSrcRegRegion()->isScalar())
++      return nullptr;
++    G4_Declare *dcl = GetTopDclFromRegRegion(opnd);
++    if (!dcl || dcl->getRegFile() != G4_GRF ||
++        dcl->getRegVar()->isPhyRegAssigned() || dcl->getByteSize() > grfSize)
++      return nullptr;
++    LocalLiveRange *lr = gra.getLocalLR(dcl);
++    if (!lr || lr->isLiveRangeLocal())
++      return nullptr;
++    return dcl;
++  };
++  std::vector<G4_Declare *> loopControl;
++  auto addLoopControl = [&](G4_Declare *dcl) {
++    if (dcl && std::find(loopControl.begin(), loopControl.end(), dcl) ==
++                   loopControl.end())
++      loopControl.push_back(dcl);
++  };
++  for (G4_INST *inst : *bb) {
++    if (inst->opcode() != G4_cmp || !inst->getCondMod() ||
++        !inst->getCondMod()->getTopDcl() ||
++        inst->getCondMod()->getTopDcl()->getRootDeclare() != branchFlag)
++      continue;
++    for (int i = 0; i < 2; i++)
++      addLoopControl(getLoopControlDcl(inst->getSrc(i)));
++  }
++  if (loopControl.empty())
++    return;
++  // A scalar add that reads or writes one of them reads or writes the counter
++  // or a copy of it (e.g. the add writes a copy that the latch moves back).
++  auto inLoopControl = [&](G4_Declare *dcl) {
++    return dcl && std::find(loopControl.begin(), loopControl.end(), dcl) !=
++                      loopControl.end();
++  };
++  for (G4_INST *inst : *bb) {
++    if (inst->opcode() != G4_add || inst->getExecSize() != g4::SIMD1)
++      continue;
++    G4_Declare *dst = getLoopControlDcl(inst->getDst());
++    G4_Declare *srcs[2] = {getLoopControlDcl(inst->getSrc(0)),
++                           getLoopControlDcl(inst->getSrc(1))};
++    if (inLoopControl(dst) || inLoopControl(srcs[0]) ||
++        inLoopControl(srcs[1])) {
++      addLoopControl(dst);
++      addLoopControl(srcs[0]);
++      addLoopControl(srcs[1]);
++    }
++  }
++
++  for (G4_Declare *dcl : loopControl) {
++    gra.addAvoidSlots(dcl, avoidSlots);
++    if (useBank && gra.getBankConflict(dcl) == BANK_CONFLICT_NONE)
++      gra.setBankConflict(dcl, invariantOdd ? BANK_CONFLICT_FIRST_HALF_EVEN
++                                            : BANK_CONFLICT_SECOND_HALF_ODD);
++  }
++}
++
+ void BankConflictPass::setupBankConflictsforMad(G4_INST *inst) {
+   BankConflict srcBC[3];
+   unsigned offset[3];
+@@ -1395,6 +1545,10 @@ void BankConflictPass::setupBankConflictsForBBTGL(G4_BB *bb,
+     }
+   }
+ 
++  if (threeSourceInstNum && gra.kernel.fg.builder->doPreAssignedBankBCR()) {
++    setupBankForLoopControl(bb);
++  }
++
+   if ((float)threeSourceInstNum / bb->size() > 0.1) {
+     if (!gra.kernel.fg.builder->lowHighBundle() &&
+         gra.kernel.fg.builder->hasEarlyGRFRead()) {
+diff --git a/visa/GraphColor.h b/visa/GraphColor.h
+index eac3410..ca05046 100644
+--- a/visa/GraphColor.h
++++ b/visa/GraphColor.h
+@@ -74,6 +74,7 @@ private:
+   bool hasDpasInst = false;
+ 
+   void setupBankConflictsforTwoGRFs(G4_INST *inst);
++  void setupBankForLoopControl(G4_BB *bb);
+   void setupBankConflictsforMad(G4_INST *inst);
+   bool steersAroundPreAssignedBanks(const G4_INST *inst) const;
+   int getPreAssignedGRF(G4_Operand *src, G4_Declare *topDcl) const;
+@@ -1337,6 +1338,9 @@ struct RAVarInfo {
+   std::vector<const G4_Declare *> subDclList;
+   unsigned subOff = 0;
+   std::vector<BundleConflict> bundleConflicts;
++  // Bank-bundle slots (GlobalRA::get_bank_bundle_slot) that RA tries to avoid
++  // for this declare before any other GRF.
++  unsigned avoidSlots = 0;
+   G4_SubReg_Align subAlign = G4_SubReg_Align::Any;
+   int augAlignInGRF = 0;
+   AugmentationMasks augMask = AugmentationMasks::Undetermined;
+@@ -1996,6 +2000,14 @@ public:
+     return getVar(dcl).bundleConflicts;
+   }
+ 
++  void addAvoidSlots(const G4_Declare *dcl, unsigned slots) {
++    allocVar(dcl).avoidSlots |= slots;
++  }
++
++  unsigned getAvoidSlots(const G4_Declare *dcl) const {
++    return getVar(dcl).avoidSlots;
++  }
++
+   unsigned get_bundle(unsigned baseReg, int offset) const {
+     // Note the order of check cannot be changed.
+     if (builder.has64bundleSize2GRFPerBank()) { // == Xe_ARL
+diff --git a/visa/HWCaps.inc b/visa/HWCaps.inc
+index 442a99f..2889e5c 100644
+--- a/visa/HWCaps.inc
++++ b/visa/HWCaps.inc
+@@ -415,10 +415,11 @@ bool doBundleCR() const { return getBundleCRMode() != 0; }
+ bool doBundleCRForNonDpas() const { return (getBundleCRMode() & 2) != 0; }
+ 
+ // Bank and bundle steering of floating-point mad operands around GRFs that are
+-// fixed before RA (e.g. scalar kernel arguments), and the matching bundle
+-// checks in RA. It extends non-dpas bundle conflict reduction. Measured on BMG
+-// with 128 GRFs only, so it is off in other GRF modes, and IGC turns it off for
+-// other Xe2 products.
++// fixed before RA (e.g. scalar kernel arguments), the GRFs of the scalars that
++// control a loop of such mads, and the matching bundle checks in local and
++// global RA. It extends non-dpas bundle conflict reduction. Measured on BMG
++// with 128 GRFs only, so it is off in other GRF modes, and IGC turns it off
++// for other Xe2 products.
+ bool doPreAssignedBankBCR() const {
+   return getPlatform() == Xe2 && kernel.getNumRegTotal() == 128 &&
+          getOption(vISA_PreAssignedBankBCR) && doBundleCRForNonDpas();
+diff --git a/visa/LocalRA.cpp b/visa/LocalRA.cpp
+index 358972f..74ca0a1 100644
+--- a/visa/LocalRA.cpp
++++ b/visa/LocalRA.cpp
+@@ -843,16 +843,37 @@ bool LocalRA::assignUniqueRegisters(bool twoBanksRA, bool twoDirectionsAssign,
+       G4_SubReg_Align subAlign =
+           builder.GRFAlign() ? builder.getGRFAlign() : gra.getSubRegAlign(dcl);
+       auto dclLR = gra.getLocalLR(dcl);
++      std::unordered_set<unsigned int> &forbidden =
++          dclLR ? dclLR->getForbidden() : emptyForbidden;
++
++      // First outside the bank-bundle slots that the declare should avoid
++      // (see BankConflictPass::setupBankForLoopControl), if possible.
++      const unsigned avoidSlots = gra.getAvoidSlots(dcl);
++      std::unordered_set<unsigned int> avoidForbidden;
++      if (avoidSlots) {
++        avoidForbidden = forbidden;
++        for (unsigned r = 0; r < numRegLRA; r++) {
++          if (avoidSlots & (1u << gra.get_bank_bundle_slot(r, 0)))
++            avoidForbidden.insert(r);
++        }
++      }
+ 
+       if (assignFromFront) {
+         BankAlign preferBank = BankAlign::Either;
+         unsigned exactSlots = 0;
+         unsigned short occupiedBundles =
+             getOccupiedBundle(builder, gra, dcl, preferBank, exactSlots);
+-        nrows = phyRegMgr.findFreeRegs(
+-            sizeInWords, assignAlign, subAlign, regNum, subregNum, 0,
+-            numRegLRA - 1, occupiedBundles, 0, false,
+-            dclLR ? dclLR->getForbidden() : emptyForbidden, exactSlots);
++        if (avoidSlots) {
++          nrows = phyRegMgr.findFreeRegs(sizeInWords, assignAlign, subAlign,
++                                         regNum, subregNum, 0, numRegLRA - 1,
++                                         occupiedBundles, 0, false,
++                                         avoidForbidden, exactSlots);
++        }
++        if (!nrows) {
++          nrows = phyRegMgr.findFreeRegs(
++              sizeInWords, assignAlign, subAlign, regNum, subregNum, 0,
++              numRegLRA - 1, occupiedBundles, 0, false, forbidden, exactSlots);
++        }
+         // With occupiedBundles set, findFreeRegs() can fail even though free
+         // registers that fit exist: findBundleConflictFreeRegister() drops
+         // the bundle restriction only when no conflict-free start register
+@@ -861,16 +882,21 @@ bool LocalRA::assignUniqueRegisters(bool twoBanksRA, bool twoDirectionsAssign,
+         // local RA assignments, so retry without the restriction, as
+         // PhyRegUsage::assignRegs() does for global RA.
+         if (!nrows && occupiedBundles) {
+-          nrows = phyRegMgr.findFreeRegs(
+-              sizeInWords, assignAlign, subAlign, regNum, subregNum, 0,
+-              numRegLRA - 1, 0, 0, false,
+-              dclLR ? dclLR->getForbidden() : emptyForbidden, exactSlots);
++          nrows = phyRegMgr.findFreeRegs(sizeInWords, assignAlign, subAlign,
++                                         regNum, subregNum, 0, numRegLRA - 1, 0,
++                                         0, false, forbidden, exactSlots);
+         }
+       } else {
+-        nrows = phyRegMgr.findFreeRegs(
+-            sizeInWords, assignAlign, subAlign, regNum, subregNum,
+-            numRegLRA - 1, 0, 0, 0, false,
+-            dclLR ? dclLR->getForbidden() : emptyForbidden);
++        if (avoidSlots) {
++          nrows = phyRegMgr.findFreeRegs(sizeInWords, assignAlign, subAlign,
++                                         regNum, subregNum, numRegLRA - 1, 0, 0,
++                                         0, false, avoidForbidden);
++        }
++        if (!nrows) {
++          nrows = phyRegMgr.findFreeRegs(sizeInWords, assignAlign, subAlign,
++                                         regNum, subregNum, numRegLRA - 1, 0, 0,
++                                         0, false, forbidden);
++        }
+       }
+ 
+       if (nrows) {
+-- 
+2.51.0
+

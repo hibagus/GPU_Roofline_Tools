@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Summarize results/gpu_stock_vs_patched.log: median TFLOP/s per kernel, stock vs patched."""
+"""Summarize results/earlier_revision/gpu_stock_vs_patched.log: median TFLOP/s per kernel, stock vs patched."""
 import re, sys, collections, statistics as st
 d = collections.defaultdict(list); ck = collections.defaultdict(set)
-for l in open(sys.argv[1] if len(sys.argv) > 1 else 'results/gpu_stock_vs_patched.log'):
+for l in open(sys.argv[1] if len(sys.argv) > 1 else 'results/earlier_revision/gpu_stock_vs_patched.log'):
     m = re.match(r'(FMA2VS|FMA2|PRB|REG|VAR) (stock|final) r\d (\S+)?', l)
     if not m: continue
     src = {'PRB': 'probe.cl', 'VAR': 'variants*.cl', 'REG': 'regress.cl'}.get(m[1], 'fma2_vs.cl' if m[1] == 'FMA2VS' else 'fma2.cl')

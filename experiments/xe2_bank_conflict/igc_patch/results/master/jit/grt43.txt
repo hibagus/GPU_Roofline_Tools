@@ -1,0 +1,43 @@
+FMA2_fp32_sg16_ilp1      128 --operations V_FMA2 --vector-data-type fp32 --ilp 1
+FMA1_fp32_sg16_ilp16     128 --operations V_FMA1 --vector-data-type fp32 --ilp 16
+FMA2_fp32_sg16_ilp16     128 --operations V_FMA2 --vector-data-type fp32 --ilp 16
+FMA2_fp32_sg16_ilp8      128 --operations V_FMA2 --vector-data-type fp32 --ilp 8
+FMA3_fp32_sg16_ilp16_ctl 128 --operations V_FMA3 --vector-data-type fp32 --ilp 16
+FMA2_fp16_sg32_ilp1      128 --operations V_FMA2 --vector-data-type fp16 --subgroup-size 32 --ilp 1
+FMA1_fp16_sg32_ilp8      128 --operations V_FMA1 --vector-data-type fp16 --subgroup-size 32 --ilp 8
+FMA2_fp16_sg32_ilp8      128 --operations V_FMA2 --vector-data-type fp16 --subgroup-size 32 --ilp 8
+FMA2_fp16_sg32_ilp4      128 --operations V_FMA2 --vector-data-type fp16 --subgroup-size 32 --ilp 4
+FMA2_fp16_sg32_ilp16     128 --operations V_FMA2 --vector-data-type fp16 --subgroup-size 32 --ilp 16
+FMA3_fp16_sg32_ilp8_ctl  128 --operations V_FMA3 --vector-data-type fp16 --subgroup-size 32 --ilp 8
+FMA1_fp16_sg16_ilp1      128 --operations V_FMA1 --vector-data-type fp16 --ilp 1
+FMA2_fp16_sg16_ilp1      128 --operations V_FMA2 --vector-data-type fp16 --ilp 1
+FMA1_fp16_sg16_ilp16     128 --operations V_FMA1 --vector-data-type fp16 --ilp 16
+FMA2_fp16_sg16_ilp16     128 --operations V_FMA2 --vector-data-type fp16 --ilp 16
+FMA3_fp16_sg16_ilp16     128 --operations V_FMA3 --vector-data-type fp16 --ilp 16
+FMA2_fp16_sg16_ilp8      128 --operations V_FMA2 --vector-data-type fp16 --ilp 8
+FMA3_fp16_sg16_ilp2      128 --operations V_FMA3 --vector-data-type fp16 --ilp 2
+FMA3_fp16_sg16_ilp4      128 --operations V_FMA3 --vector-data-type fp16 --ilp 4
+FMA3_fp16_sg16_ilp8      128 --operations V_FMA3 --vector-data-type fp16 --ilp 8
+ADD1_bf16_sg16_ilp16     128 --operations V_ADD1 --vector-data-type bf16 --ilp 16
+ADD2_bf16_sg16_ilp16     128 --operations V_ADD2 --vector-data-type bf16 --ilp 16
+MUL1_bf16_sg16_ilp16     128 --operations V_MUL1 --vector-data-type bf16 --ilp 16
+MUL2_bf16_sg16_ilp16     128 --operations V_MUL2 --vector-data-type bf16 --ilp 16
+FMA1_bf16_sg16_ilp16     128 --operations V_FMA1 --vector-data-type bf16 --ilp 16
+FMA2_bf16_sg16_ilp16     128 --operations V_FMA2 --vector-data-type bf16 --ilp 16
+FMA3_bf16_sg16_ilp16     128 --operations V_FMA3 --vector-data-type bf16 --ilp 16
+FMA1_fp64_sg16_ilp1      64  --operations V_FMA1 --vector-data-type fp64 --ilp 1
+FMA2_fp64_sg16_ilp1      64  --operations V_FMA2 --vector-data-type fp64 --ilp 1
+FMA1_fp64_sg16_ilp4      64  --operations V_FMA1 --vector-data-type fp64 --ilp 4
+FMA2_fp64_sg16_ilp4      64  --operations V_FMA2 --vector-data-type fp64 --ilp 4
+FMA1_fp16_sg16_ilp2      128 --operations V_FMA1 --vector-data-type fp16 --ilp 2
+FMA1_fp16_sg16_ilp4      128 --operations V_FMA1 --vector-data-type fp16 --ilp 4
+FMA1_fp16_sg16_ilp8      128 --operations V_FMA1 --vector-data-type fp16 --ilp 8
+FMA1_fp32_sg16_ilp1      128 --operations V_FMA1 --vector-data-type fp32 --ilp 1
+FMA1_fp32_sg16_ilp2      128 --operations V_FMA1 --vector-data-type fp32 --ilp 2
+FMA2_fp16_sg16_ilp2      128 --operations V_FMA2 --vector-data-type fp16 --ilp 2
+FMA2_fp16_sg16_ilp4      128 --operations V_FMA2 --vector-data-type fp16 --ilp 4
+FMA2_fp16_sg32_ilp2      128 --operations V_FMA2 --vector-data-type fp16 --subgroup-size 32 --ilp 2
+FMA2_fp32_sg16_ilp2      128 --operations V_FMA2 --vector-data-type fp32 --ilp 2
+FMA2_fp32_sg32_ilp1      128 --operations V_FMA2 --vector-data-type fp32 --subgroup-size 32 --ilp 1
+FMA2_fp32_sg32_ilp2      128 --operations V_FMA2 --vector-data-type fp32 --subgroup-size 32 --ilp 2
+FMA2_fp32_sg32_ilp16     128 --operations V_FMA2 --vector-data-type fp32 --subgroup-size 32 --ilp 16

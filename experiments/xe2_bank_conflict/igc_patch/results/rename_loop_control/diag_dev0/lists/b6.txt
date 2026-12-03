@@ -1,0 +1,5 @@
+i64_B5_none bin/runvar ren/b6/i64_B5_none.bin h_float_sg16_ilp64_SV 0 390625 3
+i64_B8_noC bin/runvar ren/b6/i64_B8_noC.bin h_float_sg16_ilp64_SV 0 390625 3
+i64_B8_none bin/runvar ren/b6/i64_B8_none.bin h_float_sg16_ilp64_SV 0 390625 3
+i64_B8_nopair bin/runvar ren/b6/i64_B8_nopair.bin h_float_sg16_ilp64_SV 0 390625 3
+i64_B8_noS bin/runvar ren/b6/i64_B8_noS.bin h_float_sg16_ilp64_SV 0 390625 3

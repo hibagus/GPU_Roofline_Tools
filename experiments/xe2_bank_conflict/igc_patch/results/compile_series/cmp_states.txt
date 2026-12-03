@@ -1,0 +1,27 @@
+# commit-2 state vs commit-3 state (.text per kernel)
+fma2         2 kernels,   1 differ: SUMMARY 
+fma2_vs      2 kernels,   1 differ: SUMMARY 
+probe       97 kernels,  24 differ: k_half_sg16_ilp16_SS k_half_sg16_ilp16_SS_pad k_half_sg16_ilp16_SV k_half_sg16_ilp16_SV_pad k_half_sg16_ilp16_VS k_half_sg16_ilp16_VS_pad k_half_sg16_ilp16_VV k_half_sg16_ilp16_VV_pad k_half_sg16_ilp4_SS k_half_sg16_ilp4_SS_pad k_half_sg16_ilp4_SV k_half_sg16_ilp4_VS k_half_sg16_ilp4_VS_pad k_half_sg16_ilp4_VV k_half_sg16_ilp4_VV_pad k_half_sg16_ilp8_SS k_half_sg16_ilp8_SS_pad k_half_sg16_ilp8_SV k_half_sg16_ilp8_SV_pad k_half_sg16_ilp8_VS k_half_sg16_ilp8_VS_pad k_half_sg16_ilp8_VV k_half_sg16_ilp8_VV_pad SUMMARY 
+variants    49 kernels,  10 differ: k_half_sg16_ilp16_SS k_half_sg16_ilp16_SV k_half_sg16_ilp16_VS k_half_sg16_ilp4_SS k_half_sg16_ilp4_SV k_half_sg16_ilp4_VS k_half_sg16_ilp8_SS k_half_sg16_ilp8_SV k_half_sg16_ilp8_VS SUMMARY 
+variants2   17 kernels,   1 differ: SUMMARY 
+regress      8 kernels,   1 differ: SUMMARY 
+ilp1k        2 kernels,   1 differ: SUMMARY 
+grtrep      61 kernels,  14 differ: g_fma1_half_sg16_ilp16 g_fma1_half_sg16_ilp2 g_fma1_half_sg16_ilp4 g_fma1_half_sg16_ilp8 g_fma2_half_sg16_ilp1 g_fma2_half_sg16_ilp16 g_fma2_half_sg16_ilp2 g_fma2_half_sg16_ilp4 g_fma2_half_sg16_ilp8 g_fma3_half_sg16_ilp16 g_fma3_half_sg16_ilp2 g_fma3_half_sg16_ilp4 g_fma3_half_sg16_ilp8 SUMMARY 
+# commit-3 state vs B8 (earlier revision)
+fma2         2 kernels,   1 differ: SUMMARY 
+fma2_vs      2 kernels,   1 differ: SUMMARY 
+probe       97 kernels,   1 differ: SUMMARY 
+variants    49 kernels,   1 differ: SUMMARY 
+variants2   17 kernels,   1 differ: SUMMARY 
+regress      8 kernels,   1 differ: SUMMARY 
+ilp1k        2 kernels,   1 differ: SUMMARY 
+grtrep      61 kernels,   1 differ: SUMMARY 
+# commit-2 state vs B8
+fma2         2 kernels,   1 differ: SUMMARY 
+fma2_vs      2 kernels,   1 differ: SUMMARY 
+probe       97 kernels,  24 differ: k_half_sg16_ilp16_SS k_half_sg16_ilp16_SS_pad k_half_sg16_ilp16_SV k_half_sg16_ilp16_SV_pad k_half_sg16_ilp16_VS k_half_sg16_ilp16_VS_pad k_half_sg16_ilp16_VV k_half_sg16_ilp16_VV_pad k_half_sg16_ilp4_SS k_half_sg16_ilp4_SS_pad k_half_sg16_ilp4_SV k_half_sg16_ilp4_VS k_half_sg16_ilp4_VS_pad k_half_sg16_ilp4_VV k_half_sg16_ilp4_VV_pad k_half_sg16_ilp8_SS k_half_sg16_ilp8_SS_pad k_half_sg16_ilp8_SV k_half_sg16_ilp8_SV_pad k_half_sg16_ilp8_VS k_half_sg16_ilp8_VS_pad k_half_sg16_ilp8_VV k_half_sg16_ilp8_VV_pad SUMMARY 
+variants    49 kernels,  10 differ: k_half_sg16_ilp16_SS k_half_sg16_ilp16_SV k_half_sg16_ilp16_VS k_half_sg16_ilp4_SS k_half_sg16_ilp4_SV k_half_sg16_ilp4_VS k_half_sg16_ilp8_SS k_half_sg16_ilp8_SV k_half_sg16_ilp8_VS SUMMARY 
+variants2   17 kernels,   1 differ: SUMMARY 
+regress      8 kernels,   1 differ: SUMMARY 
+ilp1k        2 kernels,   1 differ: SUMMARY 
+grtrep      61 kernels,  14 differ: g_fma1_half_sg16_ilp16 g_fma1_half_sg16_ilp2 g_fma1_half_sg16_ilp4 g_fma1_half_sg16_ilp8 g_fma2_half_sg16_ilp1 g_fma2_half_sg16_ilp16 g_fma2_half_sg16_ilp2 g_fma2_half_sg16_ilp4 g_fma2_half_sg16_ilp8 g_fma3_half_sg16_ilp16 g_fma3_half_sg16_ilp2 g_fma3_half_sg16_ilp4 g_fma3_half_sg16_ilp8 SUMMARY 

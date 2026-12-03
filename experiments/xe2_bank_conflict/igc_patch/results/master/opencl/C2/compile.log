@@ -1,0 +1,8 @@
+ilp1k.cl ocloc=2640 lib=inst/C2/lib rc=0 -> C2/zb/ilp1k/ilp1k_bmg.bin 
+fma2_vs.cl ocloc=2640 lib=inst/C2/lib rc=0 -> C2/zb/fma2_vs/fma2_vs_bmg.bin 
+fma2.cl ocloc=2640 lib=inst/C2/lib rc=0 -> C2/zb/fma2/fma2_bmg.bin 
+regress.cl ocloc=2640 lib=inst/C2/lib rc=0 -> C2/zb/regress/regress_bmg.bin 
+variants2.cl ocloc=2640 lib=inst/C2/lib rc=0 -> C2/zb/variants2/variants2_bmg.bin 
+grtrep.cl ocloc=2640 lib=inst/C2/lib rc=0 -> C2/zb/grtrep/grtrep_bmg.bin 
+variants.cl ocloc=2640 lib=inst/C2/lib rc=0 -> C2/zb/variants/variants_bmg.bin 
+probe.cl ocloc=2640 lib=inst/C2/lib rc=0 -> C2/zb/probe/probe_bmg.bin 

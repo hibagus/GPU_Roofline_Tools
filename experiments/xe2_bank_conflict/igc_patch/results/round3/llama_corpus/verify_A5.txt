@@ -1,0 +1,10 @@
+{"install": "<work>/inst/A5", "mode": "verify", "extra_visa": "", "jobs": 18, "host": "<host>", "start": "2026-12-03 07:09:29", "libs": ["<work>/inst/A5/lib/libigc.so.2"], "rev": "cd30112302d8449a5c0937f1b4228b8d2fee1c8e", "end": "2026-12-03 07:09:50"}
+jobs 18  kernels compiled 570
+status: assert 2, ok 14, raverify 2
+by group: llama: assert 2, ok 8, raverify 2 (241 kernels); llamalinked: ok 6 (329 kernels)
+
+not ok:
+  llama/OCL_asm0436ff27ff810d02: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting variables:  and  assigned to r14.0
+  llama/OCL_asm06636665d9651ab1: assert rc=-6 kernels=0 | internal error, assertion failed: RA verification warning: Found  conflicting input variables: CLOBBER0_568_8 and V0081 assigned to r8.14
+  llama/OCL_asm08be5a5ccc4c05ed: raverify rc=-6 kernels=0 | internal error, assertion failed: RA verification error: Found conflicting                       variables:  and  assigned to r83.0
+  llama/OCL_asm543586ebbef0ba40: assert rc=-6 kernels=0 | internal error, assertion failed: RA verification warning: Found  conflicting input variables: CLOBBER0_568_8 and V0081 assigned to r8.14

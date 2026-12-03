@@ -1,0 +1,5 @@
+gilp1_C1_ctr47only: r3.1->r47.1
+gilp1_C1_ctr47: r2.8->r47.2 r3.1->r47.1
+gilp2_C1_ctr47: r3.1->r47.1
+ilp1k_C1_ctr46: r3.5->r46.5 r3.6->r46.6 r3.7->r46.7
+ilp1k_C1_ctr47: r3.5->r47.5 r3.6->r47.6 r3.7->r47.7

@@ -1,0 +1,7 @@
+i96SV_B5_none                n=5 med   45.87 min   45.87 max   45.87   f2800 1.00  ck 568bdb21fc580000
+i96SV_B8_m35                 n=5 med   45.40 min   45.40 max   45.40   f2800 1.00  ck 568bdb21fc580000
+i96SV_B8_m36                 n=5 med   45.40 min   45.39 max   45.40   f2800 1.00  ck 568bdb21fc580000
+i96SV_B8_m99                 n=5 med   45.82 min   45.81 max   45.83   f2800 1.00  ck 568bdb21fc580000
+i96SV_B8_none                n=5 med   45.40 min   45.40 max   45.40   f2800 1.00  ck 568bdb21fc580000
+i96SV_B8_s25_99              n=5 med   45.36 min   45.36 max   45.37   f2800 1.00  ck 568bdb21fc580000
+i96SV_B8_s99_101             n=5 med   45.79 min   45.78 max   45.80   f2800 1.00  ck 568bdb21fc580000

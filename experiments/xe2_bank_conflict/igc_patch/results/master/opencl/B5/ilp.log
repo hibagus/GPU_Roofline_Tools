@@ -1,0 +1,248 @@
+# 2026-12-02T15:22:08Z B5 r1 dev0 card1 0000:18:00.0
+ILP ilp1k:fma2 B5 r1 B5/zb/ilp1k/ilp1k_bmg.bin dev0 pci 0000:18:00.0 iters 25000000: TFLOPS min 750.68 med 750.73 max 751.00, out[0]=0x3c00 checksum 65c533ef00000000
+ILP ilp1k:fma2 B5 r1 FREQS 517 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_half_sg16_ilp1 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma1_half_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 8.806 med 8.808 max 8.811, checksum e2c15f2a67de0000
+ILP grtrep:g_fma1_half_sg16_ilp1 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_half_sg16_ilp2 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma1_half_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 16.129 med 16.130 max 16.130, checksum 362398b5c4200000
+ILP grtrep:g_fma1_half_sg16_ilp2 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_half_sg32_ilp1 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma1_half_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 20.542 med 21.089 max 21.164, checksum f5490694cfbc0000
+ILP grtrep:g_fma1_half_sg32_ilp1 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_half_sg32_ilp2 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma1_half_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 33.701 med 33.715 max 33.720, checksum 38d66d6b88400000
+ILP grtrep:g_fma1_half_sg32_ilp2 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_float_sg16_ilp1 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma1_float_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 9.251 med 9.264 max 9.270, checksum d6772fc9a5bf8000
+ILP grtrep:g_fma1_float_sg16_ilp1 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_float_sg16_ilp2 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma1_float_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 15.084 med 15.131 max 15.132, checksum 1e65587688200000
+ILP grtrep:g_fma1_float_sg16_ilp2 B5 r1 FREQS 0 2550 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_float_sg32_ilp1 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma1_float_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 20.649 med 20.657 max 20.673, checksum fa0771b34b7f0000
+ILP grtrep:g_fma1_float_sg32_ilp1 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2783 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_float_sg32_ilp2 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma1_float_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 22.934 med 22.934 max 22.934, checksum 56a828ed10400000
+ILP grtrep:g_fma1_float_sg32_ilp2 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg16_ilp1 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 8.474 med 8.929 max 8.936, checksum e2c15f2a67de0000
+ILP grtrep:g_fma2_half_sg16_ilp1 B5 r1 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg16_ilp2 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 14.826 med 14.826 max 14.826, checksum 362398b5c4200000
+ILP grtrep:g_fma2_half_sg16_ilp2 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg32_ilp1 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 20.868 med 20.950 max 20.988, checksum f5490694cfbc0000
+ILP grtrep:g_fma2_half_sg32_ilp1 B5 r1 FREQS 0 2300 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg32_ilp2 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 32.777 med 32.817 max 32.848, checksum 38d66d6b88400000
+ILP grtrep:g_fma2_half_sg32_ilp2 B5 r1 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_float_sg16_ilp1 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 9.260 med 9.267 max 9.267, checksum d6772fc9a5bf8000
+ILP grtrep:g_fma2_float_sg16_ilp1 B5 r1 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_float_sg16_ilp2 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 15.265 med 15.265 max 15.266, checksum 1e65587688200000
+ILP grtrep:g_fma2_float_sg16_ilp2 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_float_sg32_ilp1 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 20.314 med 20.545 max 20.573, checksum fa0771b34b7f0000
+ILP grtrep:g_fma2_float_sg32_ilp1 B5 r1 FREQS 0 2800 2783 2783 2783 2783 2783 2783 2800 2783 2783 2783 2783 2767 2767 2800 2783 2800 2783 2783 2767 2767 2800 2783 2783 2783 2767 2767 2767 2783
+ILP grtrep:g_fma2_float_sg32_ilp2 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 22.934 med 22.934 max 22.935, checksum 56a828ed10400000
+ILP grtrep:g_fma2_float_sg32_ilp2 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg16_ilp1 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 10.186 med 10.193 max 10.198, checksum e2c15f2a67de0000
+ILP grtrep:g_fma3_half_sg16_ilp1 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg16_ilp2 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 17.537 med 17.674 max 17.930, checksum 362398b5c4200000
+ILP grtrep:g_fma3_half_sg16_ilp2 B5 r1 FREQS 0 2550 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg32_ilp1 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 18.980 med 18.997 max 18.997, checksum f5490694cfbc0000
+ILP grtrep:g_fma3_half_sg32_ilp1 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg32_ilp2 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 29.955 med 29.956 max 29.957, checksum 38d66d6b88400000
+ILP grtrep:g_fma3_half_sg32_ilp2 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_float_sg16_ilp1 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma3_float_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 9.387 med 9.387 max 9.387, checksum d6772fc9a5bf8000
+ILP grtrep:g_fma3_float_sg16_ilp1 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_float_sg16_ilp2 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma3_float_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 15.095 med 15.099 max 15.104, checksum 1e65587688200000
+ILP grtrep:g_fma3_float_sg16_ilp2 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_float_sg32_ilp1 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma3_float_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 13.522 med 13.528 max 13.528, checksum fa0771b34b7f0000
+ILP grtrep:g_fma3_float_sg32_ilp1 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_float_sg32_ilp2 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma3_float_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 17.043 med 17.049 max 17.053, checksum 56a828ed10400000
+ILP grtrep:g_fma3_float_sg32_ilp2 B5 r1 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_float_sg32_ilp16 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg32_ilp16 dev0 pci 0000:18:00.0: TFLOPS min 22.051 med 22.052 max 22.072, checksum acbcb2fab4010000
+ILP grtrep:g_fma2_float_sg32_ilp16 B5 r1 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_float_sg16_ilp16 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg16_ilp16 dev0 pci 0000:18:00.0: TFLOPS min 22.581 med 22.581 max 22.581, checksum 1f6a5a8d5a008000
+ILP grtrep:g_fma2_float_sg16_ilp16 B5 r1 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg32_ilp16 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp16 dev0 pci 0000:18:00.0: TFLOPS min 43.651 med 43.651 max 43.652, checksum 037ea1efb1cc0000
+ILP grtrep:g_fma2_half_sg32_ilp16 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg16_ilp4 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp4 dev0 pci 0000:18:00.0: TFLOPS min 20.454 med 20.571 max 20.851, checksum 8985d24120620000
+ILP grtrep:g_fma3_half_sg16_ilp4 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg16_ilp8 B5 r1 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp8 dev0 pci 0000:18:00.0: TFLOPS min 20.882 med 20.883 max 20.883, checksum dce80bcc7ca40000
+ILP grtrep:g_fma3_half_sg16_ilp8 B5 r1 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+# 2026-12-02T15:22:55Z end B5 r1
+# 2026-12-02T15:48:11Z B5 r2 dev0 card1 0000:18:00.0
+ILP ilp1k:fma2 B5 r2 B5/zb/ilp1k/ilp1k_bmg.bin dev0 pci 0000:18:00.0 iters 25000000: TFLOPS min 750.82 med 750.86 max 751.16, out[0]=0x3c00 checksum 65c533ef00000000
+ILP ilp1k:fma2 B5 r2 FREQS 517 2550 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_half_sg16_ilp1 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma1_half_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 8.798 med 8.807 max 8.808, checksum e2c15f2a67de0000
+ILP grtrep:g_fma1_half_sg16_ilp1 B5 r2 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_half_sg16_ilp2 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma1_half_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 16.130 med 16.130 max 16.130, checksum 362398b5c4200000
+ILP grtrep:g_fma1_half_sg16_ilp2 B5 r2 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_half_sg32_ilp1 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma1_half_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 20.583 med 20.886 max 20.916, checksum f5490694cfbc0000
+ILP grtrep:g_fma1_half_sg32_ilp1 B5 r2 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_half_sg32_ilp2 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma1_half_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 33.715 med 33.726 max 33.736, checksum 38d66d6b88400000
+ILP grtrep:g_fma1_half_sg32_ilp2 B5 r2 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_float_sg16_ilp1 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma1_float_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 9.253 med 9.264 max 9.267, checksum d6772fc9a5bf8000
+ILP grtrep:g_fma1_float_sg16_ilp1 B5 r2 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_float_sg16_ilp2 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma1_float_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 15.095 med 15.127 max 15.133, checksum 1e65587688200000
+ILP grtrep:g_fma1_float_sg16_ilp2 B5 r2 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_float_sg32_ilp1 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma1_float_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 20.659 med 20.662 max 20.673, checksum fa0771b34b7f0000
+ILP grtrep:g_fma1_float_sg32_ilp1 B5 r2 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_float_sg32_ilp2 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma1_float_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 22.934 med 22.934 max 22.934, checksum 56a828ed10400000
+ILP grtrep:g_fma1_float_sg32_ilp2 B5 r2 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg16_ilp1 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 8.927 med 9.089 max 9.099, checksum e2c15f2a67de0000
+ILP grtrep:g_fma2_half_sg16_ilp1 B5 r2 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg16_ilp2 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 14.826 med 14.826 max 14.826, checksum 362398b5c4200000
+ILP grtrep:g_fma2_half_sg16_ilp2 B5 r2 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg32_ilp1 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 20.887 med 20.920 max 20.976, checksum f5490694cfbc0000
+ILP grtrep:g_fma2_half_sg32_ilp1 B5 r2 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg32_ilp2 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 32.032 med 32.711 max 32.848, checksum 38d66d6b88400000
+ILP grtrep:g_fma2_half_sg32_ilp2 B5 r2 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 0
+ILP grtrep:g_fma2_float_sg16_ilp1 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 9.264 med 9.267 max 9.271, checksum d6772fc9a5bf8000
+ILP grtrep:g_fma2_float_sg16_ilp1 B5 r2 FREQS 0 2600 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_float_sg16_ilp2 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 15.263 med 15.265 max 15.267, checksum 1e65587688200000
+ILP grtrep:g_fma2_float_sg16_ilp2 B5 r2 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_float_sg32_ilp1 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 20.549 med 21.659 max 21.677, checksum fa0771b34b7f0000
+ILP grtrep:g_fma2_float_sg32_ilp1 B5 r2 FREQS 0 2800 2783 2783 2783 2783 2783 2783 2800 2783 2783 2783 2783 2767 2767 2800 2783 2783 2767 2767 2767 2767 2800 2783 2783 2767 2767 2767 2767 2800
+ILP grtrep:g_fma2_float_sg32_ilp2 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 22.934 med 22.935 max 22.935, checksum 56a828ed10400000
+ILP grtrep:g_fma2_float_sg32_ilp2 B5 r2 FREQS 0 2600 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg16_ilp1 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 10.193 med 10.195 max 10.205, checksum e2c15f2a67de0000
+ILP grtrep:g_fma3_half_sg16_ilp1 B5 r2 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 0
+ILP grtrep:g_fma3_half_sg16_ilp2 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 17.588 med 17.720 max 18.121, checksum 362398b5c4200000
+ILP grtrep:g_fma3_half_sg16_ilp2 B5 r2 FREQS 0 2750 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg32_ilp1 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 18.980 med 18.997 max 19.013, checksum f5490694cfbc0000
+ILP grtrep:g_fma3_half_sg32_ilp1 B5 r2 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg32_ilp2 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 29.956 med 29.956 max 29.957, checksum 38d66d6b88400000
+ILP grtrep:g_fma3_half_sg32_ilp2 B5 r2 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_float_sg16_ilp1 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma3_float_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 9.384 med 9.384 max 9.387, checksum d6772fc9a5bf8000
+ILP grtrep:g_fma3_float_sg16_ilp1 B5 r2 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_float_sg16_ilp2 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma3_float_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 15.096 med 15.100 max 15.102, checksum 1e65587688200000
+ILP grtrep:g_fma3_float_sg16_ilp2 B5 r2 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_float_sg32_ilp1 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma3_float_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 13.520 med 13.528 max 13.528, checksum fa0771b34b7f0000
+ILP grtrep:g_fma3_float_sg32_ilp1 B5 r2 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_float_sg32_ilp2 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma3_float_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 17.047 med 17.048 max 17.048, checksum 56a828ed10400000
+ILP grtrep:g_fma3_float_sg32_ilp2 B5 r2 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_float_sg32_ilp16 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg32_ilp16 dev0 pci 0000:18:00.0: TFLOPS min 22.072 med 22.072 max 22.072, checksum acbcb2fab4010000
+ILP grtrep:g_fma2_float_sg32_ilp16 B5 r2 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_float_sg16_ilp16 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg16_ilp16 dev0 pci 0000:18:00.0: TFLOPS min 22.581 med 22.581 max 22.581, checksum 1f6a5a8d5a008000
+ILP grtrep:g_fma2_float_sg16_ilp16 B5 r2 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg32_ilp16 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp16 dev0 pci 0000:18:00.0: TFLOPS min 43.651 med 43.651 max 43.652, checksum 037ea1efb1cc0000
+ILP grtrep:g_fma2_half_sg32_ilp16 B5 r2 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg16_ilp4 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp4 dev0 pci 0000:18:00.0: TFLOPS min 20.454 med 20.454 max 20.898, checksum 8985d24120620000
+ILP grtrep:g_fma3_half_sg16_ilp4 B5 r2 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg16_ilp8 B5 r2 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp8 dev0 pci 0000:18:00.0: TFLOPS min 20.882 med 20.883 max 20.883, checksum dce80bcc7ca40000
+ILP grtrep:g_fma3_half_sg16_ilp8 B5 r2 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+# 2026-12-02T15:48:57Z end B5 r2
+# 2026-12-02T16:13:21Z B5 r3 dev0 card1 0000:18:00.0
+ILP ilp1k:fma2 B5 r3 B5/zb/ilp1k/ilp1k_bmg.bin dev0 pci 0000:18:00.0 iters 25000000: TFLOPS min 750.12 med 750.44 max 750.99, out[0]=0x3c00 checksum 65c533ef00000000
+ILP ilp1k:fma2 B5 r3 FREQS 400 2450 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_half_sg16_ilp1 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma1_half_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 8.809 med 8.809 max 8.811, checksum e2c15f2a67de0000
+ILP grtrep:g_fma1_half_sg16_ilp1 B5 r3 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_half_sg16_ilp2 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma1_half_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 16.058 med 16.086 max 16.115, checksum 362398b5c4200000
+ILP grtrep:g_fma1_half_sg16_ilp2 B5 r3 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_half_sg32_ilp1 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma1_half_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 20.891 med 20.906 max 21.044, checksum f5490694cfbc0000
+ILP grtrep:g_fma1_half_sg32_ilp1 B5 r3 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_half_sg32_ilp2 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma1_half_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 33.701 med 33.732 max 33.733, checksum 38d66d6b88400000
+ILP grtrep:g_fma1_half_sg32_ilp2 B5 r3 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_float_sg16_ilp1 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma1_float_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 9.261 med 9.261 max 9.264, checksum d6772fc9a5bf8000
+ILP grtrep:g_fma1_float_sg16_ilp1 B5 r3 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_float_sg16_ilp2 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma1_float_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 15.115 med 15.131 max 15.132, checksum 1e65587688200000
+ILP grtrep:g_fma1_float_sg16_ilp2 B5 r3 FREQS 0 2300 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_float_sg32_ilp1 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma1_float_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 20.653 med 20.656 max 20.831, checksum fa0771b34b7f0000
+ILP grtrep:g_fma1_float_sg32_ilp1 B5 r3 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2783
+ILP grtrep:g_fma1_float_sg32_ilp2 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma1_float_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 22.934 med 22.934 max 22.934, checksum 56a828ed10400000
+ILP grtrep:g_fma1_float_sg32_ilp2 B5 r3 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg16_ilp1 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 8.899 med 8.922 max 8.931, checksum e2c15f2a67de0000
+ILP grtrep:g_fma2_half_sg16_ilp1 B5 r3 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg16_ilp2 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 14.826 med 14.826 max 14.826, checksum 362398b5c4200000
+ILP grtrep:g_fma2_half_sg16_ilp2 B5 r3 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg32_ilp1 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 20.867 med 20.992 max 21.030, checksum f5490694cfbc0000
+ILP grtrep:g_fma2_half_sg32_ilp1 B5 r3 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg32_ilp2 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 31.920 med 32.743 max 32.767, checksum 38d66d6b88400000
+ILP grtrep:g_fma2_half_sg32_ilp2 B5 r3 FREQS 0 2750 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_float_sg16_ilp1 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 9.264 med 9.267 max 9.274, checksum d6772fc9a5bf8000
+ILP grtrep:g_fma2_float_sg16_ilp1 B5 r3 FREQS 0 2650 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_float_sg16_ilp2 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 15.251 med 15.264 max 15.265, checksum 1e65587688200000
+ILP grtrep:g_fma2_float_sg16_ilp2 B5 r3 FREQS 2800 2300 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_float_sg32_ilp1 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 20.246 med 20.528 max 20.866, checksum fa0771b34b7f0000
+ILP grtrep:g_fma2_float_sg32_ilp1 B5 r3 FREQS 0 2800 2783 2783 2783 2783 2783 2783 2800 2783 2783 2783 2783 2767 2767 2800 2783 2783 2783 2767 2767 2767 2800 2800 2783 2783 2783 2767 2767 2767
+ILP grtrep:g_fma2_float_sg32_ilp2 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 22.934 med 22.934 max 22.934, checksum 56a828ed10400000
+ILP grtrep:g_fma2_float_sg32_ilp2 B5 r3 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 0
+ILP grtrep:g_fma3_half_sg16_ilp1 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 10.153 med 10.173 max 10.193, checksum e2c15f2a67de0000
+ILP grtrep:g_fma3_half_sg16_ilp1 B5 r3 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg16_ilp2 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 17.374 med 17.588 max 17.914, checksum 362398b5c4200000
+ILP grtrep:g_fma3_half_sg16_ilp2 B5 r3 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg32_ilp1 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 18.980 med 18.980 max 18.997, checksum f5490694cfbc0000
+ILP grtrep:g_fma3_half_sg32_ilp1 B5 r3 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg32_ilp2 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 29.955 med 29.956 max 29.956, checksum 38d66d6b88400000
+ILP grtrep:g_fma3_half_sg32_ilp2 B5 r3 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_float_sg16_ilp1 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma3_float_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 9.381 med 9.386 max 9.389, checksum d6772fc9a5bf8000
+ILP grtrep:g_fma3_float_sg16_ilp1 B5 r3 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_float_sg16_ilp2 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma3_float_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 15.092 med 15.098 max 15.101, checksum 1e65587688200000
+ILP grtrep:g_fma3_float_sg16_ilp2 B5 r3 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_float_sg32_ilp1 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma3_float_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 13.516 med 13.520 max 13.520, checksum fa0771b34b7f0000
+ILP grtrep:g_fma3_float_sg32_ilp1 B5 r3 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_float_sg32_ilp2 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma3_float_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 17.046 med 17.048 max 17.055, checksum 56a828ed10400000
+ILP grtrep:g_fma3_float_sg32_ilp2 B5 r3 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_float_sg32_ilp16 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg32_ilp16 dev0 pci 0000:18:00.0: TFLOPS min 22.052 med 22.052 max 22.052, checksum acbcb2fab4010000
+ILP grtrep:g_fma2_float_sg32_ilp16 B5 r3 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 0
+ILP grtrep:g_fma2_float_sg16_ilp16 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg16_ilp16 dev0 pci 0000:18:00.0: TFLOPS min 22.581 med 22.581 max 22.581, checksum 1f6a5a8d5a008000
+ILP grtrep:g_fma2_float_sg16_ilp16 B5 r3 FREQS 0 2500 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg32_ilp16 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp16 dev0 pci 0000:18:00.0: TFLOPS min 43.652 med 43.652 max 43.652, checksum 037ea1efb1cc0000
+ILP grtrep:g_fma2_half_sg32_ilp16 B5 r3 FREQS 0 2750 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg16_ilp4 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp4 dev0 pci 0000:18:00.0: TFLOPS min 20.561 med 20.850 max 20.918, checksum 8985d24120620000
+ILP grtrep:g_fma3_half_sg16_ilp4 B5 r3 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg16_ilp8 B5 r3 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp8 dev0 pci 0000:18:00.0: TFLOPS min 20.862 med 20.882 max 20.883, checksum dce80bcc7ca40000
+ILP grtrep:g_fma3_half_sg16_ilp8 B5 r3 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+# 2026-12-02T16:14:08Z end B5 r3
+# 2026-12-02T16:37:43Z B5 r4 dev0 card1 0000:18:00.0
+ILP ilp1k:fma2 B5 r4 B5/zb/ilp1k/ilp1k_bmg.bin dev0 pci 0000:18:00.0 iters 25000000: TFLOPS min 749.06 med 750.57 max 751.44, out[0]=0x3c00 checksum 65c533ef00000000
+ILP ilp1k:fma2 B5 r4 FREQS 400 2550 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_half_sg16_ilp1 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma1_half_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 8.809 med 8.812 max 8.813, checksum e2c15f2a67de0000
+ILP grtrep:g_fma1_half_sg16_ilp1 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_half_sg16_ilp2 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma1_half_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 16.130 med 16.130 max 16.131, checksum 362398b5c4200000
+ILP grtrep:g_fma1_half_sg16_ilp2 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_half_sg32_ilp1 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma1_half_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 20.673 med 20.896 max 20.920, checksum f5490694cfbc0000
+ILP grtrep:g_fma1_half_sg32_ilp1 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_half_sg32_ilp2 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma1_half_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 33.715 med 33.715 max 33.981, checksum 38d66d6b88400000
+ILP grtrep:g_fma1_half_sg32_ilp2 B5 r4 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_float_sg16_ilp1 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma1_float_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 9.252 med 9.260 max 9.260, checksum d6772fc9a5bf8000
+ILP grtrep:g_fma1_float_sg16_ilp1 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_float_sg16_ilp2 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma1_float_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 15.131 med 15.132 max 15.132, checksum 1e65587688200000
+ILP grtrep:g_fma1_float_sg16_ilp2 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_float_sg32_ilp1 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma1_float_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 20.661 med 20.825 max 20.866, checksum fa0771b34b7f0000
+ILP grtrep:g_fma1_float_sg32_ilp1 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2783 2783 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma1_float_sg32_ilp2 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma1_float_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 22.934 med 22.934 max 22.935, checksum 56a828ed10400000
+ILP grtrep:g_fma1_float_sg32_ilp2 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 0
+ILP grtrep:g_fma2_half_sg16_ilp1 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 8.519 med 8.916 max 9.287, checksum e2c15f2a67de0000
+ILP grtrep:g_fma2_half_sg16_ilp1 B5 r4 FREQS 2800 2750 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg16_ilp2 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 14.826 med 14.826 max 14.826, checksum 362398b5c4200000
+ILP grtrep:g_fma2_half_sg16_ilp2 B5 r4 FREQS 0 2500 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg32_ilp1 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 20.887 med 20.955 max 21.070, checksum f5490694cfbc0000
+ILP grtrep:g_fma2_half_sg32_ilp1 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg32_ilp2 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 32.726 med 32.739 max 32.778, checksum 38d66d6b88400000
+ILP grtrep:g_fma2_half_sg32_ilp2 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_float_sg16_ilp1 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 9.267 med 9.274 max 9.274, checksum d6772fc9a5bf8000
+ILP grtrep:g_fma2_float_sg16_ilp1 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_float_sg16_ilp2 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 15.260 med 15.263 max 15.264, checksum 1e65587688200000
+ILP grtrep:g_fma2_float_sg16_ilp2 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_float_sg32_ilp1 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 20.238 med 20.753 max 20.838, checksum fa0771b34b7f0000
+ILP grtrep:g_fma2_float_sg32_ilp1 B5 r4 FREQS 0 2800 2783 2783 2783 2783 2783 2783 2800 2783 2783 2783 2783 2767 2767 2800 2783 2783 2783 2767 2767 2767 2800 2800 2783 2783 2767 2767 2767 2767
+ILP grtrep:g_fma2_float_sg32_ilp2 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 22.933 med 22.934 max 22.934, checksum 56a828ed10400000
+ILP grtrep:g_fma2_float_sg32_ilp2 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg16_ilp1 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 10.164 med 10.195 max 10.200, checksum e2c15f2a67de0000
+ILP grtrep:g_fma3_half_sg16_ilp1 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg16_ilp2 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 17.586 med 17.588 max 17.720, checksum 362398b5c4200000
+ILP grtrep:g_fma3_half_sg16_ilp2 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg32_ilp1 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 18.980 med 18.987 max 19.013, checksum f5490694cfbc0000
+ILP grtrep:g_fma3_half_sg32_ilp1 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg32_ilp2 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 29.955 med 29.956 max 29.956, checksum 38d66d6b88400000
+ILP grtrep:g_fma3_half_sg32_ilp2 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_float_sg16_ilp1 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma3_float_sg16_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 9.387 med 9.388 max 9.389, checksum d6772fc9a5bf8000
+ILP grtrep:g_fma3_float_sg16_ilp1 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_float_sg16_ilp2 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma3_float_sg16_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 15.095 med 15.104 max 15.106, checksum 1e65587688200000
+ILP grtrep:g_fma3_float_sg16_ilp2 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_float_sg32_ilp1 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma3_float_sg32_ilp1 dev0 pci 0000:18:00.0: TFLOPS min 13.520 med 13.520 max 13.520, checksum fa0771b34b7f0000
+ILP grtrep:g_fma3_float_sg32_ilp1 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_float_sg32_ilp2 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma3_float_sg32_ilp2 dev0 pci 0000:18:00.0: TFLOPS min 17.043 med 17.049 max 17.052, checksum 56a828ed10400000
+ILP grtrep:g_fma3_float_sg32_ilp2 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_float_sg32_ilp16 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg32_ilp16 dev0 pci 0000:18:00.0: TFLOPS min 22.052 med 22.052 max 22.072, checksum acbcb2fab4010000
+ILP grtrep:g_fma2_float_sg32_ilp16 B5 r4 FREQS 0 2700 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_float_sg16_ilp16 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma2_float_sg16_ilp16 dev0 pci 0000:18:00.0: TFLOPS min 22.581 med 22.581 max 22.581, checksum 1f6a5a8d5a008000
+ILP grtrep:g_fma2_float_sg16_ilp16 B5 r4 FREQS 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma2_half_sg32_ilp16 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp16 dev0 pci 0000:18:00.0: TFLOPS min 43.651 med 43.651 max 43.651, checksum 037ea1efb1cc0000
+ILP grtrep:g_fma2_half_sg32_ilp16 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg16_ilp4 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp4 dev0 pci 0000:18:00.0: TFLOPS min 20.677 med 20.697 max 20.988, checksum 8985d24120620000
+ILP grtrep:g_fma3_half_sg16_ilp4 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+ILP grtrep:g_fma3_half_sg16_ilp8 B5 r4 B5/zb/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp8 dev0 pci 0000:18:00.0: TFLOPS min 20.874 med 20.882 max 20.883, checksum dce80bcc7ca40000
+ILP grtrep:g_fma3_half_sg16_ilp8 B5 r4 FREQS 0 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800 2800
+# 2026-12-02T16:38:30Z end B5 r4

@@ -1,0 +1,3 @@
+A results/verify_A5: jobs 683, kernels 1150, assert 6, fail 40, ok 579, raverify 58
+B <work>/val2/verify_AC4b: jobs 683, kernels 1150, assert 6, fail 40, ok 579, raverify 58
+jobs that differ: 0; new failures in B: 0

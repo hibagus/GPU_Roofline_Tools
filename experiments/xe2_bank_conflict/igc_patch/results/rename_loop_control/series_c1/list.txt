@@ -1,0 +1,11 @@
+k_B5        runbin B5/zb/ilp1k/ilp1k_bmg.bin - 25000000
+k_C1        runbin C1/zb/ilp1k/ilp1k_bmg.bin - 25000000
+k_C1_ctr47  runbin ilp1k_C1_ctr47.bin - 25000000
+k_C1_ctr46  runbin ilp1k_C1_ctr46.bin - 25000000
+g1_B5       rungrt B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp1
+g1_C1       rungrt C1/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp1
+g1_C1_ctr47 rungrt gilp1_C1_ctr47.bin g_fma2_half_sg32_ilp1
+g1_C1_ctr47only rungrt gilp1_C1_ctr47only.bin g_fma2_half_sg32_ilp1
+g2_B5       rungrt B5/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp2
+g2_C1       rungrt C1/zb/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp2
+g2_C1_ctr47 rungrt gilp2_C1_ctr47.bin g_fma2_half_sg32_ilp2

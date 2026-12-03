@@ -1,0 +1,14 @@
+q_B5   rungrt zb_B5/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp2
+q_B8   rungrt zb_B8/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp2
+i_B5   runbin zb_B5/ilp1k/ilp1k_bmg.bin - 25000000
+i_B8   runbin zb_B8/ilp1k/ilp1k_bmg.bin - 25000000
+h_B5   rungrt zb_B5/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp2
+h_B8   rungrt zb_B8/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp2
+m_G    rungrt m_G.bin g_fma1_half_sg16_ilp2
+q_G    rungrt q_G.bin g_fma2_half_sg32_ilp2
+q_H    rungrt q_H.bin g_fma2_half_sg32_ilp2
+q_I    rungrt q_I.bin g_fma2_half_sg32_ilp2
+q_J    rungrt q_J.bin g_fma2_half_sg32_ilp2
+i_E    runbin i_E.bin - 25000000
+h_G    rungrt h_G.bin g_fma3_half_sg16_ilp2
+m_J    rungrt m_J.bin g_fma1_half_sg16_ilp2

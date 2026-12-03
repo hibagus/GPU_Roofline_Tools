@@ -1,0 +1,138 @@
+From 1c9c0267b56b9f5a068ef274f798181683cf43b9 Mon Sep 17 00:00:00 2001
+From: Bagus Hanindhito <git@bagus.my.id>
+Date: Thu, 3 Dec 2026 14:24:53 +0000
+Subject: [PATCH 1/6] Add the Xe2 mad bank gate and fix the mad alias offset
+
+BankConflictPass::setupBankConflictsforMad takes the GRF row of a source
+as (alias offset of the operand's declare + left bound) / GRF size. The
+left bound of a source region is already relative to the top declare,
+alias offsets included (G4_SrcRegRegion::computeLeftBound), so for an
+operand that reads an alias at a non-zero offset the row is wrong, and
+so are the bank parity and the bundle-pair offsets derived from it.
+
+Use the left bound alone for floating-point mad when
+IR_Builder::doPreAssignedBankBCR() holds. The same expression in the
+seven other setupBankConflicts* sites is not changed here, so other
+instructions and platforms keep their current hints.
+
+doPreAssignedBankBCR() is the common condition of this and the
+following Xe2 mad changes: Xe2 in 128-GRF mode with non-dpas bundle
+conflict reduction (-enableBundleCR bit 1, which IGC sets for OpenCL
+kernels only). They were measured on BMG only, so IGC turns them off
+for other Xe2 products, and the new vISA option -noPreAssignedBankBCR
+turns them off.
+
+Refs #494
+
+Signed-off-by: Bagus Hanindhito <git@bagus.my.id>
+---
+ IGC/Compiler/CISACodeGen/CISABuilder.cpp |  4 ++++
+ visa/GraphColor.cpp                      | 15 ++++++++++++++-
+ visa/GraphColor.h                        |  1 +
+ visa/HWCaps.inc                          |  9 +++++++++
+ visa/include/VISAOptionsDefs.h           |  2 ++
+ 5 files changed, 30 insertions(+), 1 deletion(-)
+
+diff --git a/IGC/Compiler/CISACodeGen/CISABuilder.cpp b/IGC/Compiler/CISACodeGen/CISABuilder.cpp
+index ec248d7..b4761b2 100644
+--- a/IGC/Compiler/CISACodeGen/CISABuilder.cpp
++++ b/IGC/Compiler/CISACodeGen/CISABuilder.cpp
+@@ -4530,6 +4530,10 @@ void CEncoder::InitVISABuilderOptions(TARGET_PLATFORM VISAPlatform, bool canAbor
+     // 3: Enable bundle conflict reduction for all instructions.
+     SaveOption(vISA_enableBundleCR, (uint32_t)3);
+   }
++  // The Xe2 mad bank steering in vISA RA was measured on BMG only.
++  if (VISAPlatform == Xe2 && m_program->m_Platform->getPlatformInfo().eProductFamily != IGFX_BMG) {
++    SaveOption(vISA_PreAssignedBankBCR, false);
++  }
+   if (IGC_IS_FLAG_ENABLED(ForceBCR)) {
+     SaveOption(vISA_forceBCR, true);
+   }
+diff --git a/visa/GraphColor.cpp b/visa/GraphColor.cpp
+index 3b62df0..f924644 100644
+--- a/visa/GraphColor.cpp
++++ b/visa/GraphColor.cpp
+@@ -981,6 +981,13 @@ void BankConflictPass::setupBundleConflictsforTwoSrcsInst(G4_INST *inst) {
+   return;
+ }
+ 
++// The Xe2 changes to the bank setup of mad operands in this pass were
++// measured for floating-point mad only.
++bool BankConflictPass::steersAroundPreAssignedBanks(const G4_INST *inst) const {
++  return gra.kernel.fg.builder->doPreAssignedBankBCR() &&
++         inst->opcode() == G4_mad && IS_TYPE_FLOAT_ALL(inst->getExecType());
++}
++
+ void BankConflictPass::setupBankConflictsforMad(G4_INST *inst) {
+   BankConflict srcBC[3];
+   unsigned offset[3];
+@@ -988,6 +995,8 @@ void BankConflictPass::setupBankConflictsforMad(G4_INST *inst) {
+   G4_Declare *opndDcls[3];
+   BankConflict assignedBank = BANK_CONFLICT_NONE; // Flip for next
+ 
++  const bool usePreAssignedBanks = steersAroundPreAssignedBanks(inst);
++
+   for (int i = 0; i < 3; i += 1) {
+     dcls[i] = nullptr;
+     opndDcls[i] = nullptr;
+@@ -1000,7 +1009,11 @@ void BankConflictPass::setupBankConflictsforMad(G4_INST *inst) {
+ 
+     dcls[i] = GetTopDclFromRegRegion(src);
+     opndDcls[i] = src->getBase()->asRegVar()->getDeclare();
+-    offset[i] = (opndDcls[i]->getOffsetFromBase() + src->getLeftBound()) /
++    // The left bound is already relative to the top declare, alias offsets
++    // included, so do not add them a second time.
++    const unsigned aliasOffset =
++        usePreAssignedBanks ? 0 : opndDcls[i]->getOffsetFromBase();
++    offset[i] = (aliasOffset + src->getLeftBound()) /
+                 gra.kernel.numEltPerGRF<Type_UB>();
+     srcBC[i] = gra.getBankConflict(dcls[i]);
+ 
+diff --git a/visa/GraphColor.h b/visa/GraphColor.h
+index 747fdd5..133dec4 100644
+--- a/visa/GraphColor.h
++++ b/visa/GraphColor.h
+@@ -75,6 +75,7 @@ private:
+ 
+   void setupBankConflictsforTwoGRFs(G4_INST *inst);
+   void setupBankConflictsforMad(G4_INST *inst);
++  bool steersAroundPreAssignedBanks(const G4_INST *inst) const;
+   void setupBundleConflictsforTwoSrcsInst(G4_INST *inst);
+   void setupBankConflictsForBB(G4_BB *bb, unsigned &threeSourceInstNum,
+                                unsigned &sendInstNum, unsigned numRegLRA,
+diff --git a/visa/HWCaps.inc b/visa/HWCaps.inc
+index 178676e..1e77817 100644
+--- a/visa/HWCaps.inc
++++ b/visa/HWCaps.inc
+@@ -414,6 +414,15 @@ bool doBundleCR() const { return getBundleCRMode() != 0; }
+ 
+ bool doBundleCRForNonDpas() const { return (getBundleCRMode() & 2) != 0; }
+ 
++// Bank and bundle changes for floating-point mad operands in RA. They extend
++// non-dpas bundle conflict reduction. Measured on BMG with 128 GRFs only, so
++// they are off in other GRF modes, and IGC turns them off for other Xe2
++// products.
++bool doPreAssignedBankBCR() const {
++  return getPlatform() == Xe2 && kernel.getNumRegTotal() == 128 &&
++         getOption(vISA_PreAssignedBankBCR) && doBundleCRForNonDpas();
++}
++
+ bool hasMadm() const {
+   return (getPlatform() != GENX_ICLLP && !isXeLP() && getPlatform() != Xe_DG2 &&
+           getPlatform() != Xe_MTL && getPlatform() != Xe_ARL);
+diff --git a/visa/include/VISAOptionsDefs.h b/visa/include/VISAOptionsDefs.h
+index d7942b9..bd19174 100644
+--- a/visa/include/VISAOptionsDefs.h
++++ b/visa/include/VISAOptionsDefs.h
+@@ -526,6 +526,8 @@ DEF_VISA_OPTION(vISA_AbortOnSpill, ET_BOOL, "-abortonspill", UNUSED, false)
+ DEF_VISA_OPTION(vISA_VerifyRA, ET_BOOL, "-verifyra", UNUSED, false)
+ DEF_VISA_OPTION(vISA_LocalBankConflictReduction, ET_BOOL, "-nolocalBCR", UNUSED,
+                 true)
++DEF_VISA_OPTION(vISA_PreAssignedBankBCR, ET_BOOL, "-noPreAssignedBankBCR",
++                UNUSED, true)
+ DEF_VISA_OPTION(vISA_FailSafeRA, ET_BOOL, "-nofailsafera", UNUSED, true)
+ DEF_VISA_OPTION(vISA_NewFailSafeRA, ET_BOOL, "-newfailsafera", UNUSED, false)
+ DEF_VISA_OPTION(vISA_FlagSpillCodeCleanup, ET_BOOL, "-disableFlagSpillClean",
+-- 
+2.51.0
+

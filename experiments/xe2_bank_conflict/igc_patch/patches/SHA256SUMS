@@ -1,0 +1,6 @@
+932519d911101c143fee45d27065a18267fb265ba77892f4bf4494c8f4835142  0001-Add-the-Xe2-mad-bank-gate-and-fix-the-mad-alias-offs.patch
+b57ad7110ed78c6ca27e24c94522c18e12bd39130c78a39a953f357d8a29ff9b  0002-Steer-Xe2-mad-operands-away-from-pre-assigned-GRF-ba.patch
+09f857fe82cac6ab398a10f95f558c1237f6fc03cd69908a2d824bd588233758  0003-Check-occupied-bundles-for-sub-GRF-declares-in-Xe2-l.patch
+fe219a349356a69c7820382b8ab9254760e74271db7c96c747461599ea0ae02a  0004-Avoid-the-bank-bundle-slot-of-fixed-and-invariant-GR.patch
+57e2a93a3a99da192b0b8624fb27ab2c86502ecfda4c3bd8c84b57695c0aa51e  0005-Keep-Xe2-loop-control-scalars-away-from-mad-operand-.patch
+89a6d0116771f33f69fa427954d70948e1879b683ba15850a1e5f77bb703a123  0006-Add-ocloc-test-for-Xe2-mad-bank-steering.patch

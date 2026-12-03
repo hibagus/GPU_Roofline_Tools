@@ -1,0 +1,26 @@
+h_B5   rungrt zb_B5/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp2
+h_B8   rungrt zb_B8/grtrep/grtrep_bmg.bin g_fma3_half_sg16_ilp2
+h_A    rungrt h_A.bin g_fma3_half_sg16_ilp2
+h_B    rungrt h_B.bin g_fma3_half_sg16_ilp2
+h_C    rungrt h_C.bin g_fma3_half_sg16_ilp2
+h_D    rungrt h_D.bin g_fma3_half_sg16_ilp2
+h_E    rungrt h_E.bin g_fma3_half_sg16_ilp2
+h_F    rungrt h_F.bin g_fma3_half_sg16_ilp2
+f_B5   rungrt zb_B5/grtrep/grtrep_bmg.bin g_fma2_float_sg32_ilp16
+f_B8   rungrt zb_B8/grtrep/grtrep_bmg.bin g_fma2_float_sg32_ilp16
+q_B5   rungrt zb_B5/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp2
+q_B8   rungrt zb_B8/grtrep/grtrep_bmg.bin g_fma2_half_sg32_ilp2
+q_A    rungrt q_A.bin g_fma2_half_sg32_ilp2
+q_C    rungrt q_C.bin g_fma2_half_sg32_ilp2
+i_B5   runbin zb_B5/ilp1k/ilp1k_bmg.bin - 25000000
+i_B8   runbin zb_B8/ilp1k/ilp1k_bmg.bin - 25000000
+m_B5   rungrt zb_B5/grtrep/grtrep_bmg.bin g_fma1_half_sg16_ilp2
+m_B8   rungrt zb_B8/grtrep/grtrep_bmg.bin g_fma1_half_sg16_ilp2
+m_G    rungrt m_G.bin g_fma1_half_sg16_ilp2
+m_H    rungrt m_H.bin g_fma1_half_sg16_ilp2
+i_C    runbin i_C.bin - 25000000
+i_D    runbin i_D.bin - 25000000
+q_E    rungrt q_E.bin g_fma2_half_sg32_ilp2
+q_F    rungrt q_F.bin g_fma2_half_sg32_ilp2
+f_C    rungrt f_C.bin g_fma2_float_sg32_ilp16
+f_D    rungrt f_D.bin g_fma2_float_sg32_ilp16

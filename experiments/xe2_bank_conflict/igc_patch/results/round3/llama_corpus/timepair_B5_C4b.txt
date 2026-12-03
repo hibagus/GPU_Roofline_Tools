@@ -1,0 +1,11 @@
+A <install>/B5
+B <install>/C4b
+start 2026-12-03 07:19:06 end 2026-12-03 07:23:46 reps 5 parallel 8 jobs 18
+wall:
+  ALL       jobs   18  geomean B/A 0.9960 (-0.40%)  sum A    55.89 s  sum B    55.54 s (-0.63%)
+  llama     jobs   12  geomean B/A 0.9969 (-0.31%)  sum A    52.91 s  sum B    52.57 s (-0.64%)
+  llamalinked jobs    6  geomean B/A 0.9942 (-0.58%)  sum A     2.98 s  sum B     2.97 s (-0.47%)
+CPU user+sys:
+  ALL       jobs   18  geomean B/A 0.9965 (-0.35%)  sum A    55.87 s  sum B    55.52 s (-0.63%)
+  llama     jobs   12  geomean B/A 0.9975 (-0.25%)  sum A    52.89 s  sum B    52.55 s (-0.63%)
+  llamalinked jobs    6  geomean B/A 0.9945 (-0.55%)  sum A     2.98 s  sum B     2.96 s (-0.53%)

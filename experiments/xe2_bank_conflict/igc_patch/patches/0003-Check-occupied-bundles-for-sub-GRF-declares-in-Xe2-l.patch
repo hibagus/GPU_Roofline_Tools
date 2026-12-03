@@ -1,0 +1,220 @@
+From 05ef36d636a4a055bf46f58d9be7490fd28fc0cd Mon Sep 17 00:00:00 2001
+From: Bagus Hanindhito <git@bagus.my.id>
+Date: Thu, 3 Dec 2026 14:25:43 +0000
+Subject: [PATCH 3/6] Check occupied bundles for sub-GRF declares in Xe2 local
+ RA
+
+PhyRegsLocalRA::findFreeSingleReg, which places declares smaller than a
+GRF, ignores the bundles occupied by the operands they conflict with, so
+an FP16 SIMD16 vector (half a GRF) can still land in the bank and bundle
+of a scalar that the same mad reads.
+
+With doPreAssignedBankBCR(), local RA first tries GRFs outside the
+occupied bundles for declares of at least half a GRF but smaller than a
+GRF, then falls back to the previous search. Only the bundle pairs of
+floating-point mads that read a pre-assigned GRF count for this
+(BundleConflict::preAssignedMad), so declares used only by other
+instructions keep their previous placement. Such a declare covers a
+single GRF, so a one-GRF partner rules out only its own bundle rather
+than two.
+
+Refs #494
+
+Signed-off-by: Bagus Hanindhito <git@bagus.my.id>
+---
+ visa/GraphColor.cpp | 20 ++++++++++++++------
+ visa/GraphColor.h   | 11 +++++++----
+ visa/HWCaps.inc     |  7 ++++---
+ visa/LocalRA.cpp    | 38 +++++++++++++++++++++++++++++++++-----
+ visa/LocalRA.h      |  3 ++-
+ 5 files changed, 60 insertions(+), 19 deletions(-)
+
+diff --git a/visa/GraphColor.cpp b/visa/GraphColor.cpp
+index b190ea4..90fef22 100644
+--- a/visa/GraphColor.cpp
++++ b/visa/GraphColor.cpp
+@@ -1079,15 +1079,22 @@ void BankConflictPass::setupBankConflictsforMad(G4_INST *inst) {
+     }
+   }
+   // Add potential bundle conflicts, so that RA can handle it when bundle
+-  // conflict reduction covers non-dpas instructions.
++  // conflict reduction covers non-dpas instructions. Local RA also checks the
++  // pairs of a mad that reads a pre-assigned GRF for declares smaller than a
++  // GRF (BundleConflict::preAssignedMad).
++  const bool preAssignedMad = usePreAssignedBanks && hasFixedBank;
+   if (gra.kernel.fg.builder->doBundleCRForNonDpas()) {
+     if (dcls[0] && dcls[1] && (dcls[0] != dcls[1])) {
+-      gra.addBundleConflictDcl(dcls[0], dcls[1], offset[0] - offset[1]);
+-      gra.addBundleConflictDcl(dcls[1], dcls[0], offset[1] - offset[0]);
++      gra.addBundleConflictDcl(dcls[0], dcls[1], offset[0] - offset[1],
++                               preAssignedMad);
++      gra.addBundleConflictDcl(dcls[1], dcls[0], offset[1] - offset[0],
++                               preAssignedMad);
+     }
+     if (dcls[1] && dcls[2] && (dcls[1] != dcls[2])) {
+-      gra.addBundleConflictDcl(dcls[2], dcls[1], offset[2] - offset[1]);
+-      gra.addBundleConflictDcl(dcls[1], dcls[2], offset[1] - offset[2]);
++      gra.addBundleConflictDcl(dcls[2], dcls[1], offset[2] - offset[1],
++                               preAssignedMad);
++      gra.addBundleConflictDcl(dcls[1], dcls[2], offset[1] - offset[2],
++                               preAssignedMad);
+     }
+     // On Xe2 src0 and src2 conflict as well. Add that pair when one of them
+     // is bound to a GRF already (e.g. a scalar kernel argument), so that RA
+@@ -1100,7 +1107,8 @@ void BankConflictPass::setupBankConflictsforMad(G4_INST *inst) {
+         const int fixedRow =
+             fixedGRF[i] -
+             (int)dcls[i]->getRegVar()->getPhyReg()->asGreg()->getRegNum();
+-        gra.addBundleConflictDcl(dcls[j], dcls[i], fixedRow - (int)offset[j]);
++        gra.addBundleConflictDcl(dcls[j], dcls[i], fixedRow - (int)offset[j],
++                                 /*preAssignedMad*/ true);
+       }
+     }
+   }
+diff --git a/visa/GraphColor.h b/visa/GraphColor.h
+index e2c9a0f..395fbcd 100644
+--- a/visa/GraphColor.h
++++ b/visa/GraphColor.h
+@@ -1306,8 +1306,11 @@ public:
+ struct BundleConflict {
+   const G4_Declare *const dcl;
+   const int offset;
+-  BundleConflict(const G4_Declare *dcl, int offset)
+-      : dcl(dcl), offset(offset) {}
++  // The pair comes from a floating-point mad steered by
++  // IR_Builder::doPreAssignedBankBCR() that reads a pre-assigned GRF.
++  const bool preAssignedMad;
++  BundleConflict(const G4_Declare *dcl, int offset, bool preAssignedMad = false)
++      : dcl(dcl), offset(offset), preAssignedMad(preAssignedMad) {}
+ };
+ 
+ struct RAVarInfo {
+@@ -1973,8 +1976,8 @@ public:
+   }
+ 
+   void addBundleConflictDcl(const G4_Declare *dcl, const G4_Declare *subDcl,
+-                            int offset) {
+-    allocVar(dcl).bundleConflicts.emplace_back(subDcl, offset);
++                            int offset, bool preAssignedMad = false) {
++    allocVar(dcl).bundleConflicts.emplace_back(subDcl, offset, preAssignedMad);
+   }
+ 
+   void clearBundleConflictDcl(const G4_Declare *dcl) {
+diff --git a/visa/HWCaps.inc b/visa/HWCaps.inc
+index 2826ade..442a99f 100644
+--- a/visa/HWCaps.inc
++++ b/visa/HWCaps.inc
+@@ -415,9 +415,10 @@ bool doBundleCR() const { return getBundleCRMode() != 0; }
+ bool doBundleCRForNonDpas() const { return (getBundleCRMode() & 2) != 0; }
+ 
+ // Bank and bundle steering of floating-point mad operands around GRFs that are
+-// fixed before RA (e.g. scalar kernel arguments). It extends non-dpas bundle
+-// conflict reduction. Measured on BMG with 128 GRFs only, so it is off in other
+-// GRF modes, and IGC turns it off for other Xe2 products.
++// fixed before RA (e.g. scalar kernel arguments), and the matching bundle
++// checks in RA. It extends non-dpas bundle conflict reduction. Measured on BMG
++// with 128 GRFs only, so it is off in other GRF modes, and IGC turns it off for
++// other Xe2 products.
+ bool doPreAssignedBankBCR() const {
+   return getPlatform() == Xe2 && kernel.getNumRegTotal() == 128 &&
+          getOption(vISA_PreAssignedBankBCR) && doBundleCRForNonDpas();
+diff --git a/visa/LocalRA.cpp b/visa/LocalRA.cpp
+index acc7209..bd1e481 100644
+--- a/visa/LocalRA.cpp
++++ b/visa/LocalRA.cpp
+@@ -632,6 +632,14 @@ inline static unsigned short getOccupiedBundle(IR_Builder &builder,
+       !builder.getOption(vISA_EnableDPASBundleConflictReduction)) {
+     return 0;
+   }
++  // With doPreAssignedBankBCR(), a declare of at least half a GRF but smaller
++  // than a GRF is also placed outside the occupied bundles when possible (see
++  // PhyRegsManager::findFreeRegs). Only the pairs of floating-point mads that
++  // read a pre-assigned GRF count for it, and as it covers a single GRF, a
++  // one-GRF partner only rules out its own bundle.
++  const bool subGRFMadBundles =
++      builder.doPreAssignedBankBCR() &&
++      dcl->getByteSize() < builder.numEltPerGRF<Type_UB>();
+ 
+   for (const BundleConflict &conflict : gra.getBundleConflicts(dcl)) {
+     LocalLiveRange *lr = gra.getLocalLR(conflict.dcl);
+@@ -652,13 +660,16 @@ inline static unsigned short getOccupiedBundle(IR_Builder &builder,
+       } else {
+         evenBankNum++;
+       }
++      if (subGRFMadBundles && !conflict.preAssignedMad)
++        continue;
+       unsigned int bundle = gra.get_bundle(reg, offset);
+       unsigned int bundle1 = gra.get_bundle(reg, offset + 1);
+       if (!(occupiedBundles & ((unsigned short)1 << bundle))) {
+         bundleNum++;
+       }
+       occupiedBundles |= (unsigned short)1 << bundle;
+-      occupiedBundles |= (unsigned short)1 << bundle1;
++      if (!(subGRFMadBundles && conflict.dcl->getNumRows() <= 1))
++        occupiedBundles |= (unsigned short)1 << bundle1;
+     }
+   }
+   if (bundleNum > 12) {
+@@ -2123,7 +2134,8 @@ bool PhyRegsLocalRA::findFreeMultipleRegsBackward(
+ bool PhyRegsLocalRA::findFreeSingleReg(
+     int regIdx, int size, BankAlign align, G4_SubReg_Align subalign,
+     int &regnum, int &subregnum, int endReg, int instID, bool isHybridAlloc,
+-    bool forward, std::unordered_set<unsigned int> &forbidden) {
++    bool forward, std::unordered_set<unsigned int> &forbidden,
++    unsigned short occupiedBundles) {
+   int i = regIdx;
+   bool found = false;
+ 
+@@ -2136,6 +2148,12 @@ bool PhyRegsLocalRA::findFreeSingleReg(
+         break;
+     }
+ 
++    // Skip GRFs in a bundle read by a conflicting operand
++    if (occupiedBundles & (1 << get_bundle(i, 0))) {
++      i += forward ? 1 : -1;
++      continue;
++    }
++
+     // Align GRF
+     if ((align == BankAlign::Even) && (i % 2 != 0)) {
+       i += forward ? 1 : -1;
+@@ -2321,9 +2339,19 @@ int PhyRegsManager::findFreeRegs(int size, BankAlign align,
+       }
+     }
+   } else {
+-    found = availableRegs.findFreeSingleReg(startReg, size, align, subalign,
+-                                            regnum, subregnum, endReg, instID,
+-                                            isHybridAlloc, forward, forbidden);
++    // On Xe2 (measured on BMG) a vector of half a GRF, e.g. SIMD16 half, also
++    // pays a read conflict next to another source of a three-source
++    // instruction in the same bank and bundle, so try the GRFs outside the
++    // bundles of the already allocated conflicting operands first.
++    if (occupiedBundles && builder.doPreAssignedBankBCR() &&
++        size >= (int)builder.numEltPerGRF<Type_UW>() / 2)
++      found = availableRegs.findFreeSingleReg(
++          startReg, size, align, subalign, regnum, subregnum, endReg, instID,
++          isHybridAlloc, forward, forbidden, occupiedBundles);
++    if (!found)
++      found = availableRegs.findFreeSingleReg(
++          startReg, size, align, subalign, regnum, subregnum, endReg, instID,
++          isHybridAlloc, forward, forbidden);
+     if (found) {
+       availableRegs.setWordBusy(regnum, subregnum, size);
+     }
+diff --git a/visa/LocalRA.h b/visa/LocalRA.h
+index 239c4d6..9746db0 100644
+--- a/visa/LocalRA.h
++++ b/visa/LocalRA.h
+@@ -435,7 +435,8 @@ public:
+                          G4_SubReg_Align subalign, int &regnum, int &subregnum,
+                          int endReg, int instID, bool isHybridAlloc,
+                          bool forward,
+-                         std::unordered_set<unsigned int> &forbidden);
++                         std::unordered_set<unsigned int> &forbidden,
++                         unsigned short occupiedBundles = 0);
+ 
+   bool findFreeMultipleRegsForward(int regIdx, BankAlign align, int &regnum,
+                                    int nrows, int lastRowSize, int endReg,
+-- 
+2.51.0
+

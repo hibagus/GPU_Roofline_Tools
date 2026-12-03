@@ -1,0 +1,10 @@
+i96SV_B5_none bin/runvar ren/b4/i96SV_B5_none.bin h_half_sg32_ilp96_SV 0 260416 3
+i96SV_B8_c117 bin/runvar ren/b4/i96SV_B8_c117.bin h_half_sg32_ilp96_SV 0 260416 3
+i96SV_B8_none bin/runvar ren/b4/i96SV_B8_none.bin h_half_sg32_ilp96_SV 0 260416 3
+i96SV_B8_sw100_101 bin/runvar ren/b4/i96SV_B8_sw100_101.bin h_half_sg32_ilp96_SV 0 260416 3
+i96SV_B8_sw100_25 bin/runvar ren/b4/i96SV_B8_sw100_25.bin h_half_sg32_ilp96_SV 0 260416 3
+i96VS_B5_none bin/runvar ren/b4/i96VS_B5_none.bin h_half_sg32_ilp96_VS 0 260416 3
+i96VS_B8_c117 bin/runvar ren/b4/i96VS_B8_c117.bin h_half_sg32_ilp96_VS 0 260416 3
+i96VS_B8_none bin/runvar ren/b4/i96VS_B8_none.bin h_half_sg32_ilp96_VS 0 260416 3
+i96VS_B8_sw100_101 bin/runvar ren/b4/i96VS_B8_sw100_101.bin h_half_sg32_ilp96_VS 0 260416 3
+i96VS_B8_sw100_25 bin/runvar ren/b4/i96VS_B8_sw100_25.bin h_half_sg32_ilp96_VS 0 260416 3

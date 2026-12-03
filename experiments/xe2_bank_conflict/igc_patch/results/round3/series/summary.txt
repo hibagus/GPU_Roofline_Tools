@@ -1,0 +1,25 @@
+Per-commit check of the series (master cd30112 + patches/0001..0006).
+
+Each commit was checked out and built incrementally (Release, the same build tree, 64 jobs); no compiler warnings in
+any build log. Each build compiled the OpenCL sets of the timing harness (230 kernels, all except the two-chain
+kernel) for bmg with ocloc 26.40. "Differ" counts kernels whose .text differs.
+
+commit  subject                                                           vs master   vs the timed build (C4b)
+0001    Add the Xe2 mad bank gate and fix the mad alias offset              0 / 230    153
+0002    Steer Xe2 mad operands away from pre-assigned GRF banks            138 / 230   100
+0003    Check occupied bundles for sub-GRF declares in Xe2 local RA        138 / 230    81
+0004    Avoid the bank-bundle slot of fixed and invariant GRFs in Xe2 RA   141 / 230    60
+0005    Keep Xe2 loop control scalars away from mad operand banks          153 / 230     0
+0006    Add ocloc test for Xe2 mad bank steering (no compiler change)     same as 0005
+
+The timed build (C4b in ../dev0, ../dev1, ../compile, ../llama_corpus, ../byte_identity) differs from commit 0005 only
+in review changes: comments, a renamed lambda, a declaration moved from 0004 to 0005, and a check that limits the
+loop-control rule to a block whose branch is the loop's back edge or an exit from it. Commit 0005 generates the same
+code as C4b, byte for byte, for every kernel of the 1025-kernel corpus (OpenCL, GRT, SYCL, LIT inputs and the IGC
+OpenCL tests) and of the 954 llama.cpp kernels. With -noPreAssignedBankBCR, commit 0005 generates the same code as
+master for all 1025 corpus kernels.
+
+The test (0006) on the final build: MAD, CHECK, INV, LC and OPT pass. On master, CHECK, INV and LC fail, and ocloc
+fails on the unknown option (OPT).
+
+Every commit is clang-format clean on its changed lines, and git show --check is clean.

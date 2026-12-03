@@ -1,0 +1,80 @@
+# compare.py A=B8 B=C2 (rates in TFLOP/s; ILP ilp1k is 32x the real rate; delta = B vs A; thr 0.5%)
+# libigc mapped by JIT processes in A: []
+# libigc mapped by JIT processes in B: []
+set  kernel                                       code      n     A med     B med   delta            A range            B range  out  verdict
+OCL  fma2:fma2                                    DIFF   4/4     45.610    45.520  -0.20%    45.610-  45.620    45.520-  45.520  ok   ~
+OCL  fma2_vs:fma2                                 DIFF   4/4     45.615    45.520  -0.21%    45.610-  45.620    45.510-  45.520  ok   ~
+OCL  probe:k_float_sg16_ilp16_SS                  DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  probe:k_float_sg16_ilp16_SV_pad              DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  probe:k_float_sg16_ilp4_SS                   DIFF   4/4     19.050    19.685  +3.33%    19.050-  19.050    19.680-  19.690  ok   faster
+OCL  probe:k_float_sg16_ilp4_SV_pad               DIFF   4/4     19.050    19.680  +3.31%    19.040-  19.050    19.680-  19.680  ok   faster
+OCL  probe:k_float_sg16_ilp8_SS                   DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.900-  22.930  ok   ~
+OCL  probe:k_float_sg16_ilp8_SV_pad               DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  probe:k_float_sg32_ilp16_SS_pad              DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  probe:k_float_sg32_ilp16_VS_pad              DIFF   4/4     22.920    22.910  -0.04%    22.920-  22.920    22.910-  22.920  ok   ~
+OCL  probe:k_float_sg32_ilp4_SS_pad               DIFF   4/4     22.825    22.835  +0.04%    22.790-  22.840    22.790-  22.850  ok   ~
+OCL  probe:k_float_sg32_ilp8_SS_pad               DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  probe:k_half_sg16_ilp16_SS                   DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  probe:k_half_sg16_ilp16_SV_pad               DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  probe:k_half_sg16_ilp4_SS                    DIFF   4/4     22.900    22.900  +0.00%    22.900-  22.900    22.900-  22.900  ok   ~
+OCL  probe:k_half_sg16_ilp4_SV_pad                DIFF   4/4     22.850    22.840  -0.04%    22.850-  22.850    22.840-  22.840  ok   ~
+OCL  probe:k_half_sg16_ilp8_SS                    DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  probe:k_half_sg16_ilp8_SV_pad                DIFF   4/4     22.750    22.750  +0.00%    22.750-  22.750    22.750-  22.800  ok   ~
+OCL  probe:k_half_sg32_ilp16_SS_pad               DIFF   4/4     45.870    45.870  +0.00%    45.870-  45.870    45.870-  45.870  ok   ~
+OCL  probe:k_half_sg32_ilp16_SV                   DIFF   4/4     45.870    45.870  +0.00%    45.870-  45.870    45.870-  45.870  ok   ~
+OCL  probe:k_half_sg32_ilp4_SS_pad                DIFF   4/4     45.080    45.180  +0.22%    44.950-  45.200    45.000-  45.400  ok   ~
+OCL  probe:k_half_sg32_ilp4_SV                    DIFF   4/4     45.725    45.775  +0.11%    45.510-  45.730    45.770-  45.780  ok   ~
+OCL  probe:k_half_sg32_ilp8_SS_pad                DIFF   4/4     45.870    45.870  +0.00%    45.870-  45.870    45.870-  45.870  ok   ~
+OCL  probe:k_half_sg32_ilp8_SV                    DIFF   4/4     45.870    45.870  +0.00%    45.870-  45.870    45.870-  45.870  ok   ~
+OCL  variants2:h_float_sg16_ilp32_SV              DIFF   4/4     22.910    22.910  +0.00%    22.910-  22.910    22.910-  22.910  ok   ~
+OCL  variants2:h_float_sg16_ilp32_VS              DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  variants2:h_float_sg16_ilp48_SV              DIFF   4/4     22.700    22.930  +1.01%    22.700-  22.700    22.930-  22.930  ok   faster
+OCL  variants2:h_float_sg16_ilp48_VS              DIFF   4/4     22.930    22.785  -0.63%    22.930-  22.930    22.780-  22.790  ok   slower
+OCL  variants2:h_float_sg16_ilp64_SV              DIFF   4/4     22.770    22.850  +0.35%    22.760-  22.770    22.850-  22.850  ok   ~
+OCL  variants2:h_float_sg16_ilp64_VS              DIFF   4/4     22.930    22.910  -0.09%    22.930-  22.930    22.910-  22.910  ok   ~
+OCL  variants2:h_float_sg16_ilp96_SV              DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  variants2:h_float_sg16_ilp96_VS              DIFF   4/4     22.700    22.930  +1.01%    22.700-  22.700    22.930-  22.930  ok   faster
+OCL  variants2:h_half_sg32_ilp32_SV               DIFF   4/4     45.870    45.870  +0.00%    45.870-  45.870    45.870-  45.870  ok   ~
+OCL  variants2:h_half_sg32_ilp48_SV               DIFF   4/4     45.840    45.870  +0.07%    45.840-  45.850    45.870-  45.870  ok   ~
+OCL  variants2:h_half_sg32_ilp48_VS               DIFF   4/4     45.870    45.870  +0.00%    45.870-  45.870    45.870-  45.870  ok   ~
+OCL  variants2:h_half_sg32_ilp64_SV               DIFF   4/4     45.860    45.870  +0.02%    45.860-  45.860    45.870-  45.870  ok   ~
+OCL  variants2:h_half_sg32_ilp64_VS               DIFF   4/4     45.860    45.870  +0.02%    45.860-  45.870    45.870-  45.870  ok   ~
+OCL  variants2:h_half_sg32_ilp96_SV               DIFF   4/4     45.400    45.870  +1.04%    45.400-  45.400    45.870-  45.870  ok   faster
+OCL  variants2:h_half_sg32_ilp96_VS               DIFF   4/4     45.400    45.870  +1.04%    45.390-  45.400    45.870-  45.870  ok   faster
+OCL  variants:k_float_sg16_ilp16_SS               DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  variants:k_float_sg16_ilp16_SV               DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  variants:k_float_sg16_ilp16_VS               DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  variants:k_float_sg16_ilp4_SS                DIFF   4/4     22.810    22.700  -0.48%    22.810-  22.810    22.700-  22.700  ok   ~
+OCL  variants:k_float_sg16_ilp4_SV                DIFF   4/4     22.760    22.760  +0.00%    22.700-  22.760    22.700-  22.760  ok   ~
+OCL  variants:k_float_sg16_ilp8_SS                DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  variants:k_float_sg16_ilp8_SV                DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  variants:k_float_sg16_ilp8_VS                DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  variants:k_half_sg16_ilp16_SS                DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  variants:k_half_sg16_ilp16_SV                DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  variants:k_half_sg16_ilp4_SS                 DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  variants:k_half_sg16_ilp4_SV                 DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  variants:k_half_sg16_ilp8_SS                 DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  variants:k_half_sg16_ilp8_SV                 DIFF   4/4     22.930    22.930  +0.00%    22.930-  22.930    22.930-  22.930  ok   ~
+OCL  variants:k_half_sg32_ilp16_SS                DIFF   4/4     45.870    45.870  +0.00%    45.870-  45.870    45.870-  45.870  ok   ~
+OCL  variants:k_half_sg32_ilp16_SV                DIFF   4/4     45.870    45.870  +0.00%    45.870-  45.870    45.870-  45.870  ok   ~
+OCL  variants:k_half_sg32_ilp4_SS                 DIFF   4/4     45.860    45.860  +0.00%    45.860-  45.860    45.860-  45.860  ok   ~
+OCL  variants:k_half_sg32_ilp4_SV                 DIFF   4/4     45.870    45.870  +0.00%    45.870-  45.870    45.870-  45.870  ok   ~
+OCL  variants:k_half_sg32_ilp8_SV                 DIFF   4/4     45.615    45.520  -0.21%    45.600-  45.620    45.520-  45.520  ok   ~
+OCL  variants:k_half_sg32_ilp8_VS                 DIFF   4/4     45.620    45.520  -0.22%    45.610-  45.630    45.520-  45.520  ok   ~
+ILP  grtrep:g_fma1_float_sg16_ilp1                DIFF   4/4      9.262    10.764 +16.22%     9.260-   9.267    10.758-  10.768  ok   faster
+ILP  grtrep:g_fma1_float_sg16_ilp2                DIFF   4/4     15.125    16.996 +12.37%    15.119-  15.132    16.992-  16.999  ok   faster
+ILP  grtrep:g_fma1_half_sg16_ilp1                 DIFF   4/4      8.808     9.123  +3.56%     8.805-   8.810     9.117-   9.132  ok   faster
+ILP  grtrep:g_fma1_half_sg16_ilp2                 DIFF   4/4     18.508    19.060  +2.99%    18.472-  18.513    19.060-  19.062  ok   faster
+ILP  grtrep:g_fma2_half_sg32_ilp1                 DIFF   4/4     16.249    16.249  +0.00%    16.226-  16.249    16.249-  16.249  ok   ~
+ILP  grtrep:g_fma2_half_sg32_ilp16                DIFF   4/4     45.868    45.868  +0.00%    45.868-  45.868    45.868-  45.868  ok   ~
+ILP  grtrep:g_fma2_half_sg32_ilp2                 DIFF   4/4     29.798    30.525  +2.44%    29.782-  29.820    30.257-  30.796  ok   faster
+ILP  ilp1k:fma2                                   DIFF   4/4    593.705   579.365  -2.42%   593.680- 593.750   579.230- 579.560  ok   slower
+
+# 196 kernels/configs: 11 faster, 2 slower (>0.5% and non-overlapping ranges), 183 ~; 67 with changed code (OpenCL/ILP/GRT); output mismatches: 0; kernels with >2% off-2800 samples in a process: 2
+# slower: ILP:ilp1k:fma2 -2.42%, OCL:variants2:h_float_sg16_ilp48_VS -0.63%
+# faster: ILP:grtrep:g_fma1_float_sg16_ilp1 +16.22%, ILP:grtrep:g_fma1_float_sg16_ilp2 +12.37%, ILP:grtrep:g_fma1_half_sg16_ilp1 +3.56%, OCL:probe:k_float_sg16_ilp4_SS +3.33%, OCL:probe:k_float_sg16_ilp4_SV_pad +3.31%, ILP:grtrep:g_fma1_half_sg16_ilp2 +2.99%, ILP:grtrep:g_fma2_half_sg32_ilp2 +2.44%, OCL:variants2:h_half_sg32_ilp96_VS +1.04%, OCL:variants2:h_half_sg32_ilp96_SV +1.04%, OCL:variants2:h_float_sg16_ilp96_VS +1.01%, OCL:variants2:h_float_sg16_ilp48_SV +1.01%
+# per set: OCL 166, ILP 30
+# act_freq in timed busy stretches: OCL 29731/29750 samples at 2800 (99.94%), ILP 5485/5712 samples at 2800 (96.03%)
+# act_freq off 2800 inside the busy span (round:samples):
+  ILP grtrep:g_fma1_float_sg32_ilp1: r3:[2783, 2783] r3:[2783, 2783]
+  ILP grtrep:g_fma2_float_sg32_ilp1: r1:[2783, 2783, 2783, 2767, 2767, 2767] r2:[2783, 2783, 2783, 2783, 2783, 2767] r3:[2783, 2783, 2783, 2783, 2767, 2767] r4:[2783, 2783, 2783, 2767, 2767, 2767]

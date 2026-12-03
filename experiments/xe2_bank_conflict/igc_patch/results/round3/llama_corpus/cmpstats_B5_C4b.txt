@@ -1,0 +1,89 @@
+A <work>/impl/llcorpus/stats_B5
+B <work>/impl/llcorpus/stats_C4b
+
+== zebin kernels: A 954, B 954, common 954; only A 0, only B 0
+kernels with changed code: 35
+
+zebin grf_count differs: 0
+
+zebin simd differs: 0
+
+zebin spill_fill differs: 0
+
+zebin private differs: 0
+
+zebin scratch_total differs: 0
+
+code bytes of changed kernels: sum A 1394624, sum B 1394880; larger 5, smaller 1, same size 29
+
+== asm dumps: A 961, B 961, common 961; only A 0, only B 0
+
+asm numGRF differs: 0
+
+asm grf_used differs: 0
+
+asm spill_size differs: 0
+
+asm spill_refs differs: 0
+
+asm flag_spill_st differs: 0
+
+asm flag_spill_ld differs: 0
+
+asm private_mem differs: 0
+
+asm ra_type differs: 0
+
+asm instCount (common dumps): sum A 824631, sum B 824632 (+1); kernels up 1, down 0
+  +1 llama/OCL_asm0436ff27ff810d02 _ZTS12props_kernelIKZL12lauch_kernelIXadL_ZL15flash_attn_til: 20005 -> 20006
+
+asm bank_conflicts (common dumps): sum A 12195, sum B 12205 (+10); kernels up 13, down 11
+  +37 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZZL20launch_mul_mat_vec_qILi256ELi32E10block_q4_KLi2EXa: 18 -> 55
+  -19 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZZL20launch_mul_mat_vec_qILi256ELi32E10block_q4_KLi2EXa: 25 -> 6
+  -18 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZZL20launch_mul_mat_vec_qILi256ELi32E10block_q4_KLi2EXa: 34 -> 16
+  +17 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZZL20launch_mul_mat_vec_qILi256ELi32E10block_q5_KLi2EXa: 12 -> 29
+  -11 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZZL20launch_mul_mat_vec_qILi256ELi32E10block_q5_KLi2EXa: 22 -> 11
+  -10 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZZL20launch_mul_mat_vec_qILi256ELi32E10block_q5_KLi2EXa: 20 -> 10
+  -10 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZL45reorder_mul_mat_vec_q5_k_q8_1_sycl_ncols_implILi5EL: 17 -> 7
+  +9 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZL24launch_mul_mat_vec_q_gluILi32E10block_q5_KLi2EXadL_: 13 -> 22
+  -8 llama/OCL_asmad1759d10fcb0934 _ZTSZZL25rms_norm_mul_add_f32_syclPKfS0_S0_Pfiiiilllllllllll: 9 -> 1
+  +7 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZL37launch_mul_mat_vec_q_reorder_glu_implI22reorder_vec: 40 -> 47
+  +7 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZZL20launch_mul_mat_vec_qILi256ELi32E10block_q4_KLi2EXa: 10 -> 17
+  -6 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZL45reorder_mul_mat_vec_q5_k_q8_1_sycl_ncols_implILi2EL: 6 -> 0
+  +5 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZZL20launch_mul_mat_vec_qILi256ELi32E10block_q5_KLi2EXa: 10 -> 15
+  +4 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZZL20launch_mul_mat_vec_qILi256ELi32E10block_q5_KLi2EXa: 8 -> 12
+  +4 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZL45reorder_mul_mat_vec_q5_k_q8_1_sycl_ncols_implILi3EL: 4 -> 8
+  +3 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZZL20launch_mul_mat_vec_qILi256ELi32E10block_q4_KLi2EXa: 6 -> 9
+  -2 llama/OCL_asm0436ff27ff810d02 _ZTS12props_kernelIKZL12lauch_kernelIXadL_ZL15flash_attn_til: 241 -> 239
+  +2 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZZL20launch_mul_mat_vec_qILi256ELi32E10block_q4_KLi2EXa: 26 -> 28
+  -2 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZZL20launch_mul_mat_vec_qILi256ELi32E10block_q5_KLi2EXa: 20 -> 18
+  +1 llama/OCL_asm0436ff27ff810d02 _ZTS12props_kernelIKZL12lauch_kernelIXadL_ZL15flash_attn_til: 185 -> 186
+  -1 llama/OCL_asm0436ff27ff810d02 _ZTS12props_kernelIKZL12lauch_kernelIXadL_ZL15flash_attn_til: 285 -> 284
+  +1 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZZL20launch_mul_mat_vec_qILi256ELi32E10block_q4_KLi2EXa: 10 -> 11
+  -1 llama/OCL_asm08be5a5ccc4c05ed _ZTSZZZL20launch_mul_mat_vec_qILi256ELi32E10block_q5_KLi2EXa: 20 -> 19
+  +1 llama/OCL_asmad1759d10fcb0934 _ZTSZZL21rms_norm_mul_f32_syclPKfS0_PfiiiillllllllllliiifPN4: 4 -> 5
+
+asm syncInstCount (common dumps): sum A 6841, sum B 6843 (+2); kernels up 2, down 0
+  +1 llama/OCL_asm0436ff27ff810d02 _ZTS12props_kernelIKZL12lauch_kernelIXadL_ZL15flash_attn_til: 105 -> 106
+  +1 llama/OCL_asm0436ff27ff810d02 _ZTS12props_kernelIKZL12lauch_kernelIXadL_ZL15flash_attn_til: 88 -> 89
+
+asm numALUInst (common dumps): sum A 753451, sum B 753452 (+1); kernels up 1, down 0
+  +1 llama/OCL_asm0436ff27ff810d02 _ZTS12props_kernelIKZL12lauch_kernelIXadL_ZL15flash_attn_til: 18792 -> 18793
+
+== compile time, wall (median per job, B/A)
+  ALL       jobs   18  geomean B/A 0.9829 (-1.71%)  sum A    55.84 s  sum B    52.96 s (-5.16%)
+  llamalinked jobs    6  geomean B/A 0.9884 (-1.16%)  sum A     2.97 s  sum B     2.94 s (-1.08%)
+  llama     jobs   12  geomean B/A 0.9802 (-1.98%)  sum A    52.87 s  sum B    50.02 s (-5.39%)
+
+jobs off by more than 5% (both >= 0.2 s): 1
+  llama/OCL_asm08be5a5ccc4c05ed: 19.035 -> 16.808 s (-11.7%)
+
+== compile time, CPU user+sys (median per job, B/A)
+  ALL       jobs   18  geomean B/A 0.9817 (-1.83%)  sum A    55.81 s  sum B    52.93 s (-5.16%)
+  llamalinked jobs    6  geomean B/A 0.9887 (-1.13%)  sum A     2.96 s  sum B     2.93 s (-1.08%)
+  llama     jobs   12  geomean B/A 0.9782 (-2.18%)  sum A    52.85 s  sum B    50.00 s (-5.39%)
+
+jobs off by more than 5% (both >= 0.2 s): 1
+  llama/OCL_asm08be5a5ccc4c05ed: 19.032 -> 16.806 s (-11.7%)
+
+jobs whose ocloc return code differs: 0

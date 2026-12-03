@@ -1,0 +1,17 @@
+A <install>/B5
+B <install>/C4b
+start 2026-12-03 07:37:27 end 2026-12-03 07:40:03 reps 11 parallel 8 jobs 337
+wall:
+  ALL       jobs  337  geomean B/A 1.0143 (+1.43%)  sum A    52.94 s  sum B    53.62 s (+1.28%)
+  harness   jobs    9  geomean B/A 1.0277 (+2.77%)  sum A     3.33 s  sum B     3.42 s (+2.75%)
+  grt       jobs   16  geomean B/A 1.0057 (+0.57%)  sum A     4.11 s  sum B     4.14 s (+0.68%)
+  sycl      jobs    6  geomean B/A 0.9931 (-0.69%)  sum A     0.40 s  sum B     0.40 s (+0.01%)
+  ocltests  jobs  241  geomean B/A 1.0149 (+1.49%)  sum A    38.81 s  sum B    39.33 s (+1.34%)
+  lit       jobs   65  geomean B/A 1.0145 (+1.45%)  sum A     6.29 s  sum B     6.33 s (+0.64%)
+CPU user+sys:
+  ALL       jobs  337  geomean B/A 1.0146 (+1.46%)  sum A    52.75 s  sum B    53.43 s (+1.31%)
+  harness   jobs    9  geomean B/A 1.0293 (+2.93%)  sum A     3.32 s  sum B     3.42 s (+2.90%)
+  grt       jobs   16  geomean B/A 1.0066 (+0.66%)  sum A     4.10 s  sum B     4.13 s (+0.70%)
+  sycl      jobs    6  geomean B/A 0.9925 (-0.75%)  sum A     0.40 s  sum B     0.40 s (+0.02%)
+  ocltests  jobs  241  geomean B/A 1.0150 (+1.50%)  sum A    38.67 s  sum B    39.20 s (+1.35%)
+  lit       jobs   65  geomean B/A 1.0152 (+1.52%)  sum A     6.25 s  sum B     6.30 s (+0.67%)

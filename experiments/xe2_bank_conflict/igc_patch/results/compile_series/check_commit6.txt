@@ -1,0 +1,43 @@
+=== S6 ()
+-- vs B5 (stock)
+fma2         2 kernels,   2 differ: fma2 SUMMARY 
+fma2_vs      2 kernels,   2 differ: fma2 SUMMARY 
+probe       97 kernels,  71 differ: k_float_sg16_ilp16_SS k_float_sg16_ilp16_SS_pad k_float_sg16_ilp16_SV k_fl
+variants    49 kernels,  30 differ: k_float_sg16_ilp16_SS k_float_sg16_ilp16_SV k_float_sg16_ilp16_VS k_float_
+variants2   17 kernels,  17 differ: h_float_sg16_ilp32_SV h_float_sg16_ilp32_VS h_float_sg16_ilp48_SV h_float_
+regress      8 kernels,   4 differ: horner lid_mad saxpy_loop SUMMARY 
+ilp1k        2 kernels,   2 differ: fma2 SUMMARY 
+grtrep      61 kernels,  40 differ: g_fma1_float_sg16_ilp1 g_fma1_float_sg16_ilp16 g_fma1_float_sg16_ilp2 g_fm
+-- kill switch vs B5
+fma2         2 kernels,   1 differ: SUMMARY 
+fma2_vs      2 kernels,   1 differ: SUMMARY 
+probe       97 kernels,   1 differ: SUMMARY 
+variants    49 kernels,   1 differ: SUMMARY 
+variants2   17 kernels,   1 differ: SUMMARY 
+regress      8 kernels,   1 differ: SUMMARY 
+ilp1k        2 kernels,   1 differ: SUMMARY 
+grtrep      61 kernels,   1 differ: SUMMARY 
+-- vs C1 (timed)
+fma2         2 kernels,   2 differ: fma2 SUMMARY 
+fma2_vs      2 kernels,   2 differ: fma2 SUMMARY 
+probe       97 kernels,   3 differ: k_float_sg32_ilp16_SS_pad k_float_sg32_ilp16_VS_pad SUMMARY 
+variants    49 kernels,   8 differ: k_float_sg16_ilp16_SV k_float_sg16_ilp16_VS k_float_sg16_ilp8_SV k_float_s
+variants2   17 kernels,  15 differ: h_float_sg16_ilp32_SV h_float_sg16_ilp32_VS h_float_sg16_ilp48_SV h_float_
+regress      8 kernels,   1 differ: SUMMARY 
+ilp1k        2 kernels,   1 differ: SUMMARY 
+grtrep      61 kernels,   2 differ: g_fma1_float_sg32_ilp16 SUMMARY 
+-- vs C2 (timed)
+fma2         2 kernels,   1 differ: SUMMARY 
+fma2_vs      2 kernels,   1 differ: SUMMARY 
+probe       97 kernels,   1 differ: SUMMARY 
+variants    49 kernels,   1 differ: SUMMARY 
+variants2   17 kernels,   1 differ: SUMMARY 
+regress      8 kernels,   1 differ: SUMMARY 
+ilp1k        2 kernels,   1 differ: SUMMARY 
+grtrep      61 kernels,   1 differ: SUMMARY 
+-- test
+compile rc=0
+MAD pass
+CHECK pass
+LC pass
+OPT pass (rc 0)

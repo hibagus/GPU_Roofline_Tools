@@ -1,0 +1,94 @@
+kernels 197 rounds per kernel {('6', '6')}
+
+ILP1/ILP2 kernels (median over rounds; ilp1k/ilp2k in runbin 32x units):
+  grtrep:g_fma1_float_sg16_ilp1      B5    9.264  C2   10.767 (+16.22% faster)  C4b   11.706 (+26.35% faster) C4b vs C2  +8.72%  code B5/C4b DIFF 
+  grtrep:g_fma1_float_sg16_ilp2      B5   15.132  C2   16.996 (+12.32% faster)  C4b   16.999 (+12.34% faster) C4b vs C2  +0.01%  code B5/C4b DIFF 
+  grtrep:g_fma1_float_sg32_ilp1      B5   20.664  C2   20.660 ( -0.02% ~     )  C4b   20.659 ( -0.02% ~     ) C4b vs C2  -0.01%  code B5/C4b same freq!
+  grtrep:g_fma1_float_sg32_ilp2      B5   22.935  C2   22.935 ( +0.00% ~     )  C4b   22.935 ( +0.00% ~     ) C4b vs C2  +0.00%  code B5/C4b same 
+  grtrep:g_fma1_half_sg16_ilp1       B5    8.812  C2    9.117 ( +3.46% faster)  C4b    9.857 (+11.85% faster) C4b vs C2  +8.12%  code B5/C4b DIFF 
+  grtrep:g_fma1_half_sg16_ilp2       B5   16.130  C2   19.061 (+18.17% faster)  C4b   19.061 (+18.17% faster) C4b vs C2  +0.00%  code B5/C4b DIFF 
+  grtrep:g_fma1_half_sg32_ilp1       B5   20.860  C2   20.854 ( -0.03% ~     )  C4b   20.907 ( +0.23% ~     ) C4b vs C2  +0.25%  code B5/C4b same 
+  grtrep:g_fma1_half_sg32_ilp2       B5   33.725  C2   33.728 ( +0.01% ~     )  C4b   33.725 ( +0.00% ~     ) C4b vs C2  -0.01%  code B5/C4b same 
+  grtrep:g_fma2_float_sg16_ilp1      B5    9.267  C2   11.721 (+26.48% faster)  C4b   11.727 (+26.54% faster) C4b vs C2  +0.05%  code B5/C4b DIFF 
+  grtrep:g_fma2_float_sg16_ilp2      B5   15.264  C2   17.149 (+12.36% faster)  C4b   17.209 (+12.74% faster) C4b vs C2  +0.34%  code B5/C4b DIFF 
+  grtrep:g_fma2_float_sg32_ilp1      B5   20.842  C2   20.617 ( -1.08% ~     )  C4b   20.605 ( -1.13% ~     ) C4b vs C2  -0.06%  code B5/C4b DIFF freq!
+  grtrep:g_fma2_float_sg32_ilp2      B5   22.935  C2   22.934 ( -0.00% ~     )  C4b   22.935 ( +0.00% ~     ) C4b vs C2  +0.00%  code B5/C4b DIFF 
+  grtrep:g_fma2_half_sg16_ilp1       B5    8.933  C2    9.139 ( +2.32% faster)  C4b    9.143 ( +2.36% faster) C4b vs C2  +0.04%  code B5/C4b DIFF 
+  grtrep:g_fma2_half_sg16_ilp2       B5   14.826  C2   18.429 (+24.30% faster)  C4b   18.442 (+24.39% faster) C4b vs C2  +0.07%  code B5/C4b DIFF 
+  grtrep:g_fma2_half_sg32_ilp1       B5   20.973  C2   16.253 (-22.51% slower)  C4b   21.737 ( +3.64% faster) C4b vs C2 +33.74%  code B5/C4b DIFF 
+  grtrep:g_fma2_half_sg32_ilp2       B5   32.745  C2   30.769 ( -6.03% slower)  C4b   33.720 ( +2.98% faster) C4b vs C2  +9.59%  code B5/C4b DIFF 
+  grtrep:g_fma3_float_sg16_ilp1      B5    9.387  C2    9.388 ( +0.01% ~     )  C4b    9.387 ( -0.01% ~     ) C4b vs C2  -0.01%  code B5/C4b same 
+  grtrep:g_fma3_float_sg16_ilp2      B5   15.098  C2   15.097 ( -0.00% ~     )  C4b   15.096 ( -0.01% ~     ) C4b vs C2  -0.00%  code B5/C4b same 
+  grtrep:g_fma3_float_sg32_ilp1      B5   13.522  C2   13.521 ( -0.00% ~     )  C4b   13.524 ( +0.01% ~     ) C4b vs C2  +0.02%  code B5/C4b same 
+  grtrep:g_fma3_float_sg32_ilp2      B5   17.050  C2   17.050 ( +0.00% ~     )  C4b   17.050 ( +0.00% ~     ) C4b vs C2  +0.00%  code B5/C4b same 
+  grtrep:g_fma3_half_sg16_ilp1       B5   10.179  C2   10.193 ( +0.14% ~     )  C4b   10.186 ( +0.07% ~     ) C4b vs C2  -0.06%  code B5/C4b same 
+  grtrep:g_fma3_half_sg16_ilp2       B5   17.688  C2   17.741 ( +0.30% ~     )  C4b   17.588 ( -0.56% ~     ) C4b vs C2  -0.86%  code B5/C4b same 
+  grtrep:g_fma3_half_sg32_ilp1       B5   18.997  C2   18.997 ( +0.00% ~     )  C4b   18.989 ( -0.04% ~     ) C4b vs C2  -0.04%  code B5/C4b same 
+  grtrep:g_fma3_half_sg32_ilp2       B5   29.956  C2   29.956 ( +0.00% ~     )  C4b   29.956 ( +0.00% ~     ) C4b vs C2  +0.00%  code B5/C4b same 
+  ilp1k:fma2                         B5  750.895  C2  579.075 (-22.88% slower)  C4b  750.545 ( -0.05% ~     ) C4b vs C2 +29.61%  code B5/C4b DIFF 
+  ilp2k:fma2                         B5  526.815  C2  451.090 (-14.37% slower)  C4b  548.355 ( +4.09% faster) C4b vs C2 +21.56%  code B5/C4b DIFF 
+
+C4b vs B5: 76 faster, 0 slower, 133 changed code, output mismatches 0
+  slower: 
+  faster (top 12): probe:k_half_sg32_ilp8_SV_pad +30.29%, probe:k_half_sg16_ilp8_SS +28.82%, probe:k_half_sg16_ilp8_VS +28.68%, grtrep:g_fma2_float_sg16_ilp1 +26.54%, grtrep:g_fma1_float_sg16_ilp1 +26.35%, variants:k_float_sg16_ilp4_SV +25.19%, grtrep:g_fma2_half_sg16_ilp2 +24.39%, probe:k_float_sg16_ilp4_SV +22.69%, probe:k_half_sg32_ilp16_SV_pad +21.90%, variants:k_float_sg32_ilp4_VS +18.93%, grtrep:g_fma1_half_sg16_ilp2 +18.17%, variants:k_half_sg16_ilp8_VS +16.69%
+  same-code kernels with a verdict: 
+  changed code, not flagged, delta <= -0.3%: grtrep:g_fma2_float_sg32_ilp1 -1.13% (A 20.277-21.649, B 20.440-20.773), variants:k_float_sg16_ilp4_SS -0.48% (A 22.810-22.810, B 22.700-22.700)
+
+C2 vs B5: 75 faster, 6 slower, 140 changed code, output mismatches 0
+  slower: ilp1k:fma2 -22.88%, grtrep:g_fma2_half_sg32_ilp1 -22.51%, ilp2k:fma2 -14.37%, grtrep:g_fma2_half_sg32_ilp2 -6.03%, fma2:fma2 -0.76%, variants:k_half_sg32_ilp8_SV -0.76%
+  faster (top 12): probe:k_half_sg32_ilp8_SV_pad +30.29%, probe:k_half_sg16_ilp8_SS +28.82%, probe:k_half_sg16_ilp8_VS +28.68%, grtrep:g_fma2_float_sg16_ilp1 +26.48%, variants:k_float_sg16_ilp4_SV +25.03%, grtrep:g_fma2_half_sg16_ilp2 +24.30%, probe:k_float_sg16_ilp4_SV +22.69%, probe:k_half_sg32_ilp16_SV_pad +21.90%, variants:k_float_sg32_ilp4_VS +18.93%, grtrep:g_fma1_half_sg16_ilp2 +18.17%, variants:k_half_sg16_ilp8_VS +16.69%, probe:k_float_sg32_ilp4_SV_pad +16.26%
+  same-code kernels with a verdict: 
+  changed code, not flagged, delta <= -0.3%: probe:k_half_sg16_ilp8_VV -2.76% (A 20.070-21.220, B 19.920-21.410), grtrep:g_fma2_float_sg32_ilp1 -1.08% (A 20.277-21.649, B 20.450-20.750), probe:k_half_sg16_ilp8_VV_pad -0.56% (A 19.910-21.410, B 20.080-21.220), variants:k_float_sg16_ilp4_SS -0.48% (A 22.810-22.810, B 22.700-22.700), variants2:h_float_sg16_ilp64_SV -0.35% (A 22.930-22.930, B 22.850-22.850)
+
+C4b vs C2: 11 faster, 2 slower, 42 changed code, output mismatches 0
+  slower: grtrep:g_fma3_half_sg16_ilp4 -7.70%, grtrep:g_fma3_half_sg16_ilp8 -1.34%
+  faster (top 12): grtrep:g_fma2_half_sg32_ilp1 +33.74%, ilp1k:fma2 +29.61%, ilp2k:fma2 +21.56%, grtrep:g_fma2_half_sg32_ilp2 +9.59%, grtrep:g_fma1_float_sg16_ilp1 +8.72%, grtrep:g_fma1_half_sg16_ilp1 +8.12%, variants:k_half_sg32_ilp8_VS +0.77%, variants:k_half_sg32_ilp8_SV +0.77%, fma2_vs:fma2 +0.77%, fma2:fma2 +0.77%, variants2:h_float_sg16_ilp48_VS +0.66%
+  same-code kernels with a verdict: 
+  changed code, not flagged, delta <= -0.3%: grtrep:g_fma3_half_sg16_ilp2 -0.86% (A 17.700-17.741, B 17.588-17.720)
+
+C4b vs C2, all changed-code rows:
+  fma2:fma2                                C2   45.520 C4b   45.870  +0.77% faster
+  fma2_vs:fma2                             C2   45.520 C4b   45.870  +0.77% faster
+  grtrep:g_fma1_float_sg16_ilp1            C2   10.767 C4b   11.706  +8.72% faster
+  grtrep:g_fma1_half_sg16_ilp1             C2    9.117 C4b    9.857  +8.12% faster
+  grtrep:g_fma2_half_sg32_ilp1             C2   16.253 C4b   21.737 +33.74% faster
+  grtrep:g_fma2_half_sg32_ilp16            C2   45.868 C4b   45.868  +0.00% ~
+  grtrep:g_fma2_half_sg32_ilp2             C2   30.769 C4b   33.720  +9.59% faster
+  grtrep:g_fma3_half_sg16_ilp2             C2   17.741 C4b   17.588  -0.86% ~
+  grtrep:g_fma3_half_sg16_ilp4             C2   22.325 C4b   20.605  -7.70% slower
+  grtrep:g_fma3_half_sg16_ilp8             C2   21.166 C4b   20.883  -1.34% slower
+  ilp1k:fma2                               C2  579.075 C4b  750.545 +29.61% faster
+  ilp2k:fma2                               C2  451.090 C4b  548.355 +21.56% faster
+  probe:k_float_sg32_ilp16_VS_pad          C2   22.910 C4b   22.930  +0.09% ~
+  probe:k_half_sg16_ilp16_VV               C2   22.410 C4b   22.405  -0.02% ~
+  probe:k_half_sg16_ilp16_VV_pad           C2   22.240 C4b   22.240  +0.00% ~
+  probe:k_half_sg16_ilp4_VV                C2   22.850 C4b   22.850  +0.00% ~
+  probe:k_half_sg16_ilp4_VV_pad            C2   22.850 C4b   22.850  +0.00% ~
+  probe:k_half_sg16_ilp8_VV                C2   20.635 C4b   21.220  +2.83% ~
+  probe:k_half_sg16_ilp8_VV_pad            C2   21.140 C4b   21.210  +0.33% ~
+  probe:k_half_sg32_ilp16_SV               C2   45.870 C4b   45.870  +0.00% ~
+  probe:k_half_sg32_ilp4_SV                C2   45.770 C4b   45.780  +0.02% ~
+  probe:k_half_sg32_ilp8_SV                C2   45.870 C4b   45.870  +0.00% ~
+  variants2:h_float_sg16_ilp48_SV          C2   22.930 C4b   22.930  +0.00% ~
+  variants2:h_float_sg16_ilp48_VS          C2   22.780 C4b   22.930  +0.66% faster
+  variants2:h_float_sg16_ilp64_SV          C2   22.850 C4b   22.930  +0.35% ~
+  variants2:h_float_sg16_ilp64_VS          C2   22.910 C4b   22.930  +0.09% ~
+  variants2:h_half_sg32_ilp32_SV           C2   45.870 C4b   45.870  +0.00% ~
+  variants2:h_half_sg32_ilp48_SV           C2   45.870 C4b   45.870  +0.00% ~
+  variants2:h_half_sg32_ilp64_SV           C2   45.870 C4b   45.870  +0.00% ~
+  variants2:h_half_sg32_ilp64_VS           C2   45.870 C4b   45.870  +0.00% ~
+  variants2:h_half_sg32_ilp96_SV           C2   45.870 C4b   45.870  +0.00% ~
+  variants2:h_half_sg32_ilp96_VS           C2   45.870 C4b   45.870  +0.00% ~
+  variants:k_float_sg16_ilp16_SV           C2   22.930 C4b   22.930  +0.00% ~
+  variants:k_float_sg16_ilp4_SV            C2   22.730 C4b   22.760  +0.13% ~
+  variants:k_float_sg32_ilp4_SV            C2   22.930 C4b   22.930  +0.00% ~
+  variants:k_float_sg32_ilp4_VS            C2   22.930 C4b   22.930  +0.00% ~
+  variants:k_half_sg16_ilp4_VS             C2   22.930 C4b   22.930  +0.00% ~
+  variants:k_half_sg32_ilp16_SV            C2   45.870 C4b   45.870  +0.00% ~
+  variants:k_half_sg32_ilp4_SV             C2   45.870 C4b   45.870  +0.00% ~
+  variants:k_half_sg32_ilp4_VS             C2   45.870 C4b   45.870  +0.00% ~
+  variants:k_half_sg32_ilp8_SV             C2   45.520 C4b   45.870  +0.77% faster
+  variants:k_half_sg32_ilp8_VS             C2   45.520 C4b   45.870  +0.77% faster
+
+faster vs B5 in C2 but not in C4b: [('grtrep:g_fma3_half_sg16_ilp4', 8.38, 0.03, '~'), ('grtrep:g_fma3_half_sg16_ilp8', 1.36, 0.0, '~')]
+faster vs B5 in C4b but not in C2: [('grtrep:g_fma2_half_sg32_ilp1', -22.51, 3.64, 'slower'), ('grtrep:g_fma2_half_sg32_ilp2', -6.03, 2.98, 'slower'), ('ilp2k:fma2', -14.37, 4.09, 'slower')]

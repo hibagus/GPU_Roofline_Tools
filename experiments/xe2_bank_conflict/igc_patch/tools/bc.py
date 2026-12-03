@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Xe2 GRF read-conflict counter for the hottest loop of an IGA .asm (generalizes ~/xbc/all3.py).
+"""Xe2 GRF read-conflict counter for the hottest loop of an IGA .asm (generalizes an earlier three-source counter).
 
 Hardware model (Xe2/BMG, 128-GRF mode; matches IGC visa/G4_BB.cpp emitBankConflictXe + GraphColor.h get_bundle/get_bank,
 confirmed on B70 by IGA-rename and synthetic-loop timing):

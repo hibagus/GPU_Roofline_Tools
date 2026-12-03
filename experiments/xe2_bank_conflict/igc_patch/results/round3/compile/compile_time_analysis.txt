@@ -1,0 +1,70 @@
+zebin kernels 1025 1025 changed 231
+ zebin grf_count diffs 0
+ zebin simd diffs 0
+ zebin spill_fill diffs 0
+ zebin private diffs 0
+ zebin scratch_total diffs 0
+ code bytes total 5378880 5378368 -512
+asm 1039 1039 common 1039
+ asm numGRF          kernels differ    0  total 132992 -> 132992 (+0)
+ asm grf_used        kernels differ    0  total 0 -> 0 (+0)
+ asm instCount       kernels differ    0  total 386589 -> 386589 (+0)
+ asm spill_size      kernels differ    0  total 538368 -> 538368 (+0)
+ asm spill_refs      kernels differ    0  total 139055 -> 139055 (+0)
+ asm flag_spill_st   kernels differ    0  total 149 -> 149 (+0)
+ asm flag_spill_ld   kernels differ    0  total 148 -> 148 (+0)
+ asm private_mem     kernels differ    0  total 525824 -> 525824 (+0)
+ asm bank_conflicts  kernels differ   81  total 3405 -> 3228 (-177)
+ asm numALUInst      kernels differ    0  total 306300 -> 306300 (+0)
+ asm syncInstCount   kernels differ    0  total 21025 -> 21025 (+0)
+ changed by group {'harness': 154, 'grt': 55, 'sycl': 22}
+verify coverage of changed kernels: {'whole-job ok': 213, 'NOT verified': 18}
+  uncovered ('grt/grt.11', '', 'raverify')
+  uncovered ('grt/grt.11', '', 'raverify')
+  uncovered ('grt/grt.11', '', 'raverify')
+  uncovered ('grt/grt.11', '', 'raverify')
+  uncovered ('grt/grt.11', '', 'raverify')
+  uncovered ('grt/grt.11', '', 'raverify')
+  uncovered ('grt/grt.11', '', 'raverify')
+  uncovered ('grt/grt.11', '', 'raverify')
+  uncovered ('grt/grt.13', '', 'raverify')
+  uncovered ('grt/grt.13', '', 'raverify')
+  uncovered ('grt/grt.13', '', 'raverify')
+  uncovered ('grt/grt.13', '', 'raverify')
+  uncovered ('grt/grt.13', '', 'raverify')
+  uncovered ('grt/grt.13', '', 'raverify')
+  uncovered ('grt/grt.13', '', 'raverify')
+  uncovered ('grt/grt.13', '', 'raverify')
+  uncovered ('grt/grt.13', '', 'raverify')
+  uncovered ('grt/grt.13', '', 'raverify')
+compile time stats (separate runs): jobs 337, jobs with >5% median growth (wall or CPU): 14
+   lit/SPIRV-extensions_SPV_INTEL_maximum_registers_Output_precedence-over-module-options.spvasm.09e205745d wall 0.014->0.017 (+27.9%) cpu 0.013->0.017 (+27.6%)
+   lit/SPIRV-extensions_SPV_INTEL_maximum_registers_Output_grf-count-512.spvasm.1e15874a02 wall 0.014->0.016 (+18.2%) cpu 0.013->0.016 (+19.4%)
+   lit/SIMD-selection_Output_indirect-functions-uniform-reqd-subgroup-size.ll.aa30f799ec wall 0.015->0.017 (+12.4%) cpu 0.015->0.017 (+13.3%)
+   grt/grt.15                                                   wall 0.013->0.015 (+9.6%) cpu 0.013->0.014 (+9.1%)
+   ocltests/features__implicit_args__assert_buffer_library_function wall 0.130->0.140 (+7.7%) cpu 0.130->0.140 (+7.5%)
+   ocltests/DebugInfo__subprogram-die                           wall 0.131->0.139 (+5.7%) cpu 0.131->0.139 (+5.7%)
+   ocltests/reset-rounding-mode                                 wall 0.132->0.139 (+5.6%) cpu 0.131->0.138 (+5.5%)
+   lit/Output_struct-args-by-value-vs-byval.ll.0d6f19d4d9       wall 0.030->0.032 (+5.6%) cpu 0.030->0.032 (+5.0%)
+   lit/reset-rounding-mode.cl.93257138e8                        wall 0.136->0.143 (+5.5%) cpu 0.135->0.142 (+5.0%)
+   lit/Builtins_bitselect.cl.96fe946eaf                         wall 0.142->0.149 (+5.4%) cpu 0.141->0.149 (+6.0%)
+   lit/features_large_grf_size_bmg_threads_per_eu.cl.98d7f58057 wall 0.134->0.141 (+5.4%) cpu 0.134->0.141 (+5.2%)
+   ocltests/features__efficient64bit__stateless_to_stateful     wall 0.132->0.140 (+5.4%) cpu 0.132->0.139 (+5.5%)
+   lit/SPIRV-extensions_SPV_INTEL_maximum_registers_Output_unknown-callees-module-grf.spvasm.a3421669e6 wall 0.024->0.025 (+5.1%) cpu 0.022->0.024 (+8.4%)
+   ocltests/Builtins__software_exception                        wall 0.128->0.134 (+4.5%) cpu 0.127->0.134 (+5.2%)
+compile time timepair r11: jobs 337, jobs with >5% median growth (wall or CPU): 14
+   lit/Output_i128-loop-versioning-guard.ll.886da03b09          wall 0.012->0.014 (+18.5%) cpu 0.011->0.014 (+20.0%)
+   lit/SPIRV-extensions_SPV_INTEL_maximum_registers_Output_named-auto.spvasm.eb2d0682e9 wall 0.014->0.016 (+16.3%) cpu 0.014->0.016 (+14.5%)
+   lit/SPIRV-extensions_SPV_INTEL_maximum_registers_Output_legalize-grf-count.spvasm.b4c6c3b71c wall 0.015->0.017 (+12.8%) cpu 0.014->0.016 (+13.9%)
+   lit/SPIRV-extensions_SPV_INTEL_maximum_registers_Output_per-kernel-grf-count.spvasm.ea6318d3de wall 0.017->0.018 (+8.3%) cpu 0.017->0.018 (+9.1%)
+   lit/Output_promote-constant-optnone.ll.51d7a5ecb8            wall 0.015->0.016 (+7.9%) cpu 0.015->0.016 (+7.5%)
+   lit/OpenCL-enabled-extensions_cl_khr_kernel_clock.cl.f0f64123b2 wall 0.090->0.096 (+7.2%) cpu 0.089->0.096 (+7.7%)
+   lit/OpenCL-enabled-extensions_cl_khr_kernel_clock.cl.47847ac3aa wall 0.089->0.096 (+7.1%) cpu 0.088->0.095 (+7.4%)
+   lit/Output_struct-args-by-value-vs-byval.ll.40b0ee21e6       wall 0.037->0.039 (+6.2%) cpu 0.037->0.039 (+6.5%)
+   grt/grt.14                                                   wall 0.020->0.022 (+5.9%) cpu 0.020->0.021 (+6.5%)
+   lit/SIMD-selection_Output_indirect-functions-uniform-reqd-subgroup-size.ll.42f5bcca71 wall 0.016->0.017 (+5.8%) cpu 0.015->0.016 (+5.9%)
+   lit/SPIRV-extensions_SPV_INTEL_maximum_registers_Output_unknown-callees-module-grf.spvasm.a3421669e6 wall 0.025->0.026 (+5.6%) cpu 0.025->0.026 (+6.1%)
+   ocltests/DebugInfo__debug-loc-scope                          wall 0.135->0.142 (+5.2%) cpu 0.135->0.141 (+4.9%)
+   ocltests/Options__incompatible_pointer_types_error           wall 0.132->0.138 (+4.9%) cpu 0.131->0.138 (+5.0%)
+   grt/grt.1                                                    wall 0.020->0.021 (+4.0%) cpu 0.019->0.020 (+5.2%)
+   max wall ratio 1.1848739495798317 median ratio 1.0148257968865826

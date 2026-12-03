@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# bc16.py ASM... : Xe2 GRF read-conflict counter for the main loop of an IGA .asm (generalizes ~/xbc/all3.py).
+# bc16.py ASM... : Xe2 GRF read-conflict counter for the main loop of an IGA .asm (generalizes an earlier three-source counter).
 # Model (from causal IGA-rename experiments on B70, see the per-test comments in ../results/rename/specs_half16/spec*.txt and ../results/rename/half_simd16.log):
 #  * GRF r has bank r%2 and bundle (r%16)//2, i.e. (bank,bundle) <=> r%16 (128-GRF mode).
 #  * A 3-source FPU instruction stalls +1 issue cycle when the GRFs it physically READS contain
