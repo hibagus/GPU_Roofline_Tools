@@ -7,6 +7,7 @@
 #include <GPU_Roofline_Tools/utils/common/optype.h>
 #include <GPU_Roofline_Tools/utils/common/ptype.h>
 #include <GPU_Roofline_Tools/utils/common/metrics.h>
+#include <GPU_Roofline_Tools/utils/common/global.h>
 
 int main(int argc, char *argv[])
 {
@@ -52,9 +53,27 @@ int main(int argc, char *argv[])
 
     // ================== Matrix data type (XMX / oneMKL) ==================
     program.add_argument("--matrix-mult-type")
-            .help("XMX multiply type: bf16, fp16, tf32, int8 (M_WMMA); fp32, fp16, bf16 (M_BLAS).")
+            .help("Multiply (A/B) type: bf16, fp16, tf32, int8 (M_WMMA); fp64, fp32, tf32, fp16, bf16, int8 (M_BLAS).")
             .default_value(std::string("bf16"))
             .metavar("m_multype");
+    program.add_argument("--matrix-accum-type")
+            .help("M_BLAS output (C) type, as in the ROCm benchmark: fp64, fp32, fp16, bf16, int32.")
+            .default_value(std::string("fp32"))
+            .metavar("m_acctype");
+    program.add_argument("--matrix-scale-type")
+            .help("M_BLAS alpha/beta type, as in the ROCm benchmark: fp64, fp32, fp16, int32 (int8 maps to fp32).")
+            .default_value(std::string("fp32"))
+            .metavar("m_scaletype");
+    program.add_argument("--blas-iters")
+            .help("M_BLAS: minimum number of timed GEMM calls (after one warm-up).")
+            .scan<'i', int>()
+            .default_value(NUM_LOOPS_BLAS)
+            .metavar("ITERS");
+    program.add_argument("--blas-min-time")
+            .help("M_BLAS: keep calling until the summed timed duration reaches this many seconds (0 = off).")
+            .scan<'g', double>()
+            .default_value(0.0)
+            .metavar("SECONDS");
 
     // ================== GEMM dimensions (M_BLAS only) ==================
     program.add_argument("--dim-M")
@@ -122,6 +141,10 @@ int main(int argc, char *argv[])
     std::string str_operations = program.get<std::string>("--operations");
     std::string str_v_dtype    = program.get<std::string>("--vector-data-type");
     std::string str_m_multype  = program.get<std::string>("--matrix-mult-type");
+    std::string str_m_acctype  = program.get<std::string>("--matrix-accum-type");
+    std::string str_m_scltype  = program.get<std::string>("--matrix-scale-type");
+    int         blas_iters     = program.get<int>("--blas-iters");
+    double      blas_min_time  = program.get<double>("--blas-min-time");
 
     uint64_t dim_M = program.get<uint64_t>("--dim-M");
     uint64_t dim_K = program.get<uint64_t>("--dim-K");
@@ -164,7 +187,8 @@ int main(int argc, char *argv[])
 
     // Matrix multiply type
     ptype m_multype;
-    if      (str_m_multype == "fp32") { m_multype = FP32; }
+    if      (str_m_multype == "fp64") { m_multype = FP64; }
+    else if (str_m_multype == "fp32") { m_multype = FP32; }
     else if (str_m_multype == "fp16") { m_multype = FP16; }
     else if (str_m_multype == "bf16") { m_multype = BF16; }
     else if (str_m_multype == "tf32") { m_multype = TF32; }
@@ -190,18 +214,13 @@ int main(int argc, char *argv[])
     if (operations == M_BLAS)
     {
         // oneMKL GEMM — no sub-group / work-group sweep
+        if (blas_iters < 1 || blas_min_time < 0) { std::cerr << "[ERR!] --blas-iters must be >= 1 and --blas-min-time >= 0!\n"; exit(1); }
         std::cout << "[INFO] (" << std::time(nullptr)
-                  << ") Running oneMKL GEMM " << dim_M << "×" << dim_N
-                  << "×" << dim_K << " (" << str_m_multype << "→fp32)\n";
+                  << ") Running oneMKL GEMM " << dim_M << "x" << dim_N << "x" << dim_K
+                  << " (mult/accum/scale " << str_m_multype << "/" << str_m_acctype << "/" << str_m_scltype << ")\n";
 
-        metrics run_metrics;
-        if      (m_multype == FP32) { run_metrics = onemkl_launch_fp32_fp32(dim_M, dim_N, dim_K); }
-        else if (m_multype == FP16) { run_metrics = onemkl_launch_fp16_fp32(dim_M, dim_N, dim_K); }
-        else if (m_multype == BF16) { run_metrics = onemkl_launch_bf16_fp32(dim_M, dim_N, dim_K); }
-        else {
-            std::cerr << "[ERR!] M_BLAS supports fp32, fp16, bf16 only on ARC Pro B70.\n";
-            exit(1);
-        }
+        metrics run_metrics = onemkl_launch_gemm(str_m_multype, str_m_acctype, str_m_scltype,
+                                                 dim_M, dim_N, dim_K, (uint32_t)blas_iters, blas_min_time);
         all_metrics.push_back(run_metrics);
     }
     else if (operations == M_WMMA)
@@ -277,6 +296,7 @@ int main(int argc, char *argv[])
     // ================== Print results ==================
     std::cout << "Result " << str_operations << " with "
               << (operations == M_WMMA || operations == M_BLAS ? str_m_multype : str_v_dtype);
+    if (operations == M_BLAS) std::cout << "/" << str_m_acctype << "/" << str_m_scltype;
     if (operations != M_BLAS) std::cout << " ILP " << ilp;
     std::cout << "\n";
     metrics::print_csv_header();

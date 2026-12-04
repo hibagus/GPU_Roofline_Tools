@@ -1,18 +1,13 @@
 #pragma once
 #include <GPU_Roofline_Tools/utils/common/metrics.h>
 #include <cstdint>
+#include <string>
 
-// oneMKL BLAS GEMM entry points for Intel ARC Pro B70.
-// Each function runs NUM_LOOPS_BLAS GEMM iterations on a M×N×K problem,
-// accumulating per-iteration timing with std::chrono (same pattern as rocBLAS).
-//
-// dim_M, dim_N, dim_K: GEMM dimensions (C[M×N] = A[M×K] × B[K×N])
-
-// FP32 multiply/accumulate (SGEMM)
-metrics onemkl_launch_fp32_fp32(uint64_t dim_M, uint64_t dim_N, uint64_t dim_K);
-
-// FP16 multiply, FP32 accumulate
-metrics onemkl_launch_fp16_fp32(uint64_t dim_M, uint64_t dim_N, uint64_t dim_K);
-
-// BF16 multiply, FP32 accumulate
-metrics onemkl_launch_bf16_fp32(uint64_t dim_M, uint64_t dim_N, uint64_t dim_K);
+// oneMKL BLAS GEMM entry point for Intel Arc Pro B70.
+// C[M x N] = A[M x K] x B[K x N], row-major, no transposes. A GEMV is run as N = 1 (as in the ROCm sweep).
+// mult/accum/scale use the ROCm benchmark's names: mult = A/B type, accum = C type, scale = alpha/beta type.
+// Runs one warm-up call, then at least `iters` timed calls, continuing until the summed time reaches
+// min_time_s; per-call std::chrono timing summed, as in the rocBLAS/hipBLASLt launchers.
+metrics onemkl_launch_gemm(const std::string& mult, const std::string& accum, const std::string& scale,
+                           uint64_t dim_M, uint64_t dim_N, uint64_t dim_K,
+                           uint32_t iters, double min_time_s);
