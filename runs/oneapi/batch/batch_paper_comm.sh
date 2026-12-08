@@ -62,7 +62,8 @@ done
 
 # ---- Part 3: GPU-aware MPI between the two GPUs
 # Intel MPI 2021.18 with compute-runtime 26.40 on B70: with GPU IPC on, PingPong/Sendrecv/Alltoall fail above the
-# eager size (MPI calls pidfd_open(-1): the peer pid is missing from the IPC handle; ptrace_scope is not the cause);
+# eager size (pidfd_getfd on the peer fails with EBADF: the fd number is not open in the peer; ptrace_scope is not
+# the cause; I_MPI_OFFLOAD_FAST_MEMCPY=0 avoids it);
 # with I_MPI_OFFLOAD_IPC=0 those work (host staging) but Allreduce fails in zexMemOpenIpcHandles. Run both ways.
 export I_MPI_OFFLOAD=1 I_MPI_DEBUG=3
 [[ " $PARTS " == *" 3 "* ]] && for b in $IMB_LIST; do
